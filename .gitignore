@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.pyc
+.env*
+!.env.example
+data/external/*
+!data/external/README.md
+artifacts/
+*.egg-info/
+data/research/
+data/private/
+output/research/
+!output/research/.gitkeep
+output/screenshots/

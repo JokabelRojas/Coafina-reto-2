@@ -1,0 +1,10 @@
+PREFIX wd: <http://www.wikidata.org/entity/>
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX wikibase: <http://wikiba.se/ontology#>
+PREFIX bd: <http://www.bigdata.com/rdf#>
+SELECT DISTINCT ?class ?classLabel ?root ?parent WHERE {
+  VALUES ?root { wd:Q588140 wd:Q148319 }
+  ?class wdt:P279* ?root .
+  OPTIONAL { ?class wdt:P279 ?parent }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "es,en". }
+}

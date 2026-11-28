@@ -1,0 +1,551 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Q122840060:0",
+      "properties": {
+        "qid": "Q122840060",
+        "name": "Museo de sitio La Florida",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.50736107920429,
+          -0.14696625626572288
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q126546688:0",
+      "properties": {
+        "qid": "Q126546688",
+        "name": "Palacio del Antiguo Círculo Militar",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.51059,
+          -0.21917
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q130397525:0",
+      "properties": {
+        "qid": "Q130397525",
+        "name": "Convento de San Diego",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.522299,
+          -0.223714
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q132860479:0",
+      "properties": {
+        "qid": "Q132860479",
+        "name": "Casa de los Marqueses de Miraflores",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.615128,
+          -0.930967
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q134729719:0",
+      "properties": {
+        "qid": "Q134729719",
+        "name": "Museo Nacional del Cacao - Guayaquil",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.87861111111111,
+          -2.1880555555555556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q136269032:0",
+      "properties": {
+        "qid": "Q136269032",
+        "name": "Q136269032",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.64863189289669,
+          -1.6700934598575947
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q136291371:0",
+      "properties": {
+        "qid": "Q136291371",
+        "name": "Museo de la Cultura Lojana",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.20151284680271,
+          -3.997196059147965
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q136291378:0",
+      "properties": {
+        "qid": "Q136291378",
+        "name": "Museo Etno-Arqueológico de Puyo",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.99774971307824,
+          -1.4867422910074721
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q15961584:0",
+      "properties": {
+        "qid": "Q15961584",
+        "name": "Museo Presley Norton",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.8953927,
+          -2.1876202
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q17374407:0",
+      "properties": {
+        "qid": "Q17374407",
+        "name": "Museo Nacional del Ecuador",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.495,
+          -0.21
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q18416960:0",
+      "properties": {
+        "qid": "Q18416960",
+        "name": "Museo Alberto Mena Caamaño",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.5131179,
+          -0.2198662
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q18416972:0",
+      "properties": {
+        "qid": "Q18416972",
+        "name": "Museo Casa de Sucre",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.5131,
+          -0.221667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q19896440:0",
+      "properties": {
+        "qid": "Q19896440",
+        "name": "Museo de la Ciudad (Quito)",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.515,
+          -0.223056
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q21869596:0",
+      "properties": {
+        "qid": "Q21869596",
+        "name": "Museo de sitio Intiñán",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.454411111111,
+          -0.00071380555555556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q22671183:0",
+      "properties": {
+        "qid": "Q22671183",
+        "name": "Cinemateca Nacional del Ecuador",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.50368,
+          -0.214816
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q23020418:0",
+      "properties": {
+        "qid": "Q23020418",
+        "name": "Museo Camilo Egas",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.5092339,
+          -0.2174143
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q23072880:0",
+      "properties": {
+        "qid": "Q23072880",
+        "name": "Museo Ecuadoriano de Ciencias Naturales",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.4855838,
+          -0.186143
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q23759598:0",
+      "properties": {
+        "qid": "Q23759598",
+        "name": "Panóptico de Quito",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.5207,
+          -0.2175
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q27450178:0",
+      "properties": {
+        "qid": "Q27450178",
+        "name": "Museo Paleontológico Megaterio",
+        "scope_roots": [
+          "Q588140"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.87804,
+          -2.23216
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q2822134:0",
+      "properties": {
+        "qid": "Q2822134",
+        "name": "Abya Yala",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.488920611111,
+          -0.20767319444444
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q41101318:0",
+      "properties": {
+        "qid": "Q41101318",
+        "name": "Museo de las Culturas Aborígenes",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.0023088,
+          -2.9026539
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q41101321:0",
+      "properties": {
+        "qid": "Q41101321",
+        "name": "Museo Pumapungo",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.9968199,
+          -2.9060782
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q48790709:0",
+      "properties": {
+        "qid": "Q48790709",
+        "name": "Museo y Archivo Histórico de Portoviejo",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.45095140007854,
+          -1.0570657365903917
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q50327423:0",
+      "properties": {
+        "qid": "Q50327423",
+        "name": "Catedral Vieja de Cuenca",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.00385,
+          -2.897837
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q55698489:0",
+      "properties": {
+        "qid": "Q55698489",
+        "name": "Museo Municipal de la Música Popular Julio Jaramillo",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.8741058,
+          -2.1818421
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q56324110:0",
+      "properties": {
+        "qid": "Q56324110",
+        "name": "Museo Numismático del Ecuador",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.51395763154713,
+          -0.22101718570891185
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q56383882:0",
+      "properties": {
+        "qid": "Q56383882",
+        "name": "Museo Amantes de Sumpa",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.86755295920157,
+          -2.2333689391512186
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q5640065:0",
+      "properties": {
+        "qid": "Q5640065",
+        "name": "La Capilla del Hombre",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.4695,
+          -0.1908
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q6033487:0",
+      "properties": {
+        "qid": "Q6033487",
+        "name": "Museo Luis Adolfo Noboa Naranjo",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.88111111111111,
+          -2.1908333333333334
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q6033890:0",
+      "properties": {
+        "qid": "Q6033890",
+        "name": "Museo de Arte Precolombino Casa del Alabado",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.515822,
+          -0.221258
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q6034022:0",
+      "properties": {
+        "qid": "Q6034022",
+        "name": "Museo de Historia Natural Gustavo Orcés V.",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.492844,
+          -0.210394
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q62057696:0",
+      "properties": {
+        "qid": "Q62057696",
+        "name": "Casa Museo Remigio Crespo Toral",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.003944444444,
+          -2.9025277777778
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q6940456:0",
+      "properties": {
+        "qid": "Q6940456",
+        "name": "Museo Antropológico y de Arte Contemporáneo",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.87605333333333,
+          -2.185586388888889
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q87759025:0",
+      "properties": {
+        "qid": "Q87759025",
+        "name": "Museo del Bombero Ecuatoriano",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.87674,
+          -2.182822
+        ]
+      }
+    }
+  ]
+}

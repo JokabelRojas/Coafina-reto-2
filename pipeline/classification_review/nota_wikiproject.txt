@@ -1,0 +1,27 @@
+Nota para el WikiProject Heritage institutions — Museos de ciencias y planetarios de Ecuador, Perú y Venezuela (borrador, 28-11-2026)
+Equipo Mapa Vivo · Hackatón CoAfina 2026, Reto 02. Borrador para revisión del equipo antes de publicarlo en la página de discusión del WikiProject.
+
+Resumen
+La consulta habitual de museos de ciencias (P31/P279* Q588140, más planetarios Q148319) devuelve hoy 2 fichas en Ecuador, 14 en Perú y 7 en Venezuela. Contrastamos esas cifras con tres fuentes oficiales: el Directorio de la Red Ecuatoriana de Museos 2019, la Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura) y directorios estatales de Venezuela. Encontramos instituciones científicas reales que no aparecen por cuatro motivos.
+
+Hallazgos
+1. Clasificación genérica: 21 fichas con P31 «museo» (Q33506) cuyo nombre o descripción indica ciencia. Ejemplos: Museo de Historia Natural Gustavo Orcés V. (Q6034022), Museo del Cerebro (Q17623108), Museo de Zoología Juan Ormea Rodríguez (Q137921910).
+2. Tipo institucional ausente: el Planetario Humboldt de Caracas (Q3791776) solo tiene P31 «bien cultural»; Venezuela queda con 0 planetarios en la consulta.
+3. Fichas sin P31: Q24886220 (Museo del Desierto y Mar de Ite, Perú), Q31871570 y Q106205136 (Venezuela) no salen en ninguna consulta de museos.
+4. Error de modelado: Museo Yavarí (Q133279031) tiene P279 «museo marítimo», por lo que funciona como clase dentro de la jerarquía de museos de ciencias.
+Además, 30 instituciones científicas documentadas en esas fuentes no tienen ficha (por ejemplo, Museo Interactivo de Ciencia de Quito, Planetario del Instituto Geográfico Militar, Museo de Historia Natural de la UNSA de Arequipa, Museo Paleontológico de Urumaco).
+
+Propuestas (10, con fuente independiente)
+MV-01 Q3791776 añadir P31 planetario · MV-02 Q24886220 añadir P31 museo y P131 · MV-03 Q133279031 eliminar P279 · MV-04 Q6034022 museo de historia natural · MV-05 Q5334343 museo médico · MV-06 Q2581892 modelar el museo del Observatorio Astronómico de Quito · MV-07 Q17623108 museo patológico · MV-08 Q96755274 museo de historia natural · MV-09 Q27866011 museo tecnológico · MV-10 Q137921910 museo zoológico.
+Detalle, valores actuales y fuentes: hoja «Propuestas» de la matriz y queries/audit/ del repositorio.
+
+Preguntas para la comunidad
+• Observatorio con museo (Q2581892): ¿añadir P31 museo astronómico o crear una ficha separada del museo con P276?
+• ¿Hay consenso para usar centro de ciencias (Q3499307) en museos interactivos de ciencia y tecnología?
+• Posible duplicado: Centro de Arte La Estancia (Q43008193 y Q5761575).
+
+Método y licencias
+Consultas WDQS ejecutadas el 28-11-2026 (UTC); las consultas están en queries/audit/. Datos de Wikidata CC0. Las fuentes externas se citan por título y página; no se copian sus textos. Ninguna edición se hizo de forma automática: cada cambio se hará a mano, con referencia (P248/P854) y revisión de otra persona del equipo.
+
+English summary
+Standard science-museum queries miss real science institutions in Ecuador, Peru and Venezuela because of generic P31 values (21 items), a planetarium typed only as cultural property (Q3791776), items without P31 (Q24886220, Q31871570, Q106205136) and an instance modelled as a class (Q133279031). We propose 10 sourced, manual edits and list 30 institutions without items. Feedback on modelling observatory museums and interactive science centres is welcome.

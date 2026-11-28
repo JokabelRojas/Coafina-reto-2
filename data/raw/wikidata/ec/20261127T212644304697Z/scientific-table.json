@@ -1,0 +1,59 @@
+{
+  "head" : {
+    "vars" : [ "item", "itemLabel", "type", "typeLabel", "root", "coord" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q27450178"
+      },
+      "itemLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Museo Paleontológico Megaterio"
+      },
+      "type" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q65611482"
+      },
+      "typeLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo paleontológico"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "coord" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-80.87804 -2.23216)"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q47113507"
+      },
+      "itemLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Museo de Zoología de la Universidad del Azuay"
+      },
+      "type" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1970365"
+      },
+      "typeLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo de historia natural"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      }
+    } ]
+  }
+}

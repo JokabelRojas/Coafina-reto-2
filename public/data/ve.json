@@ -1,0 +1,5542 @@
+{
+  "schema_version": "1.0",
+  "dataset_id": "ve-20261127T213604578390Z",
+  "generated_at": "2026-11-27T21:36:15.605483+00:00",
+  "country_qid": "Q717",
+  "source": "Wikidata",
+  "license": "CC0-1.0",
+  "manifest_path": "data/raw/wikidata/ve/20261127T213604578390Z/manifest.json",
+  "records": [
+    {
+      "qid": "Q106150017",
+      "labels": {
+        "es": "Museo Rafael Urdaneta",
+        "en": "Rafael Urdaneta Museum"
+      },
+      "descriptions": {
+        "es": "Museo de Maracaibo",
+        "en": null
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "no_statement"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "no_statement"
+        ],
+        "P571": [
+          "no_statement"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "no_statement"
+        ]
+      },
+      "revision_id": 2014216305,
+      "modified": "2023-11-19T17:15:55Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [],
+      "addresses": [],
+      "websites": [],
+      "images": [],
+      "inception": [],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q109476388",
+      "labels": {
+        "es": "Museo del Táchira",
+        "en": "Táchira History Museum"
+      },
+      "descriptions": {
+        "es": "principal museo del Estado Táchira",
+        "en": "Táchira State History Museum, Venezuela"
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [
+        {
+          "latitude": 7.798156,
+          "longitude": -72.200137,
+          "precision": 1e-06,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "no_statement"
+        ],
+        "P571": [
+          "no_statement"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 2539641370,
+      "modified": "2026-09-03T07:02:19Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q41144",
+          "label": "Táchira"
+        }
+      ],
+      "addresses": [],
+      "websites": [],
+      "images": [],
+      "inception": [],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q112859116",
+      "labels": {
+        "es": "Museo de Ciencia y Tecnología de Mérida",
+        "en": "Science and Technology Museum of  Merida"
+      },
+      "descriptions": {
+        "es": "Museo científico-tecnológico",
+        "en": "Museum of science and technology"
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [
+        {
+          "latitude": 8.563055555555556,
+          "longitude": -71.19008333333333,
+          "precision": 2.777777777777778e-05,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "value"
+        ],
+        "P18": [
+          "no_statement"
+        ],
+        "P571": [
+          "no_statement"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 2402980892,
+      "modified": "2025-09-09T22:12:31Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q165582",
+          "label": "Mérida"
+        }
+      ],
+      "addresses": [],
+      "websites": [
+        "https://museodecienciaytecnologia.negocio.site/"
+      ],
+      "images": [],
+      "inception": [],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q116766598",
+      "labels": {
+        "es": "Museo Jacobo Borges",
+        "en": "Jacobo Borges Museum"
+      },
+      "descriptions": {
+        "es": "museo en Caracas",
+        "en": null
+      },
+      "aliases": {
+        "es": [
+          "MUJABO"
+        ],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [
+        {
+          "latitude": 10.514611111111112,
+          "longitude": -66.93811111111111,
+          "precision": 2.777777777777778e-05,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "no_statement"
+        ],
+        "P571": [
+          "no_statement"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 1852167252,
+      "modified": "2023-03-14T16:36:08Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q1533",
+          "label": "Caracas"
+        }
+      ],
+      "addresses": [],
+      "websites": [],
+      "images": [],
+      "inception": [],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q117310347",
+      "labels": {
+        "es": "Museo Dimitrios Demu",
+        "en": null
+      },
+      "descriptions": {
+        "es": null,
+        "en": null
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "no_statement"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "no_statement"
+        ],
+        "P571": [
+          "no_statement"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "no_statement"
+        ]
+      },
+      "revision_id": 2390739698,
+      "modified": "2025-08-11T16:15:38Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [],
+      "addresses": [],
+      "websites": [],
+      "images": [],
+      "inception": [],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q134880477",
+      "labels": {
+        "es": "Museo de Zoología de la Universidad de Carabobo",
+        "en": "MZUCV"
+      },
+      "descriptions": {
+        "es": null,
+        "en": null
+      },
+      "aliases": {
+        "es": [
+          "MZUCV",
+          "MZUC"
+        ],
+        "en": []
+      },
+      "scope_roots": [
+        "Q588140"
+      ],
+      "coordinates": [],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "no_statement"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "no_statement"
+        ],
+        "P571": [
+          "no_statement"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "no_statement"
+        ]
+      },
+      "revision_id": 2565500080,
+      "modified": "2026-11-06T17:35:58Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q26959059",
+          "label": "museo zoológico"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [],
+      "addresses": [],
+      "websites": [],
+      "images": [],
+      "inception": [],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q137685071",
+      "labels": {
+        "es": null,
+        "en": null
+      },
+      "descriptions": {
+        "es": null,
+        "en": "museum in Caracas, Venezuela"
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [
+        {
+          "latitude": 10.460033929534408,
+          "longitude": -66.98755545100613,
+          "precision": 1e-08,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "value"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "no_statement"
+        ],
+        "P571": [
+          "no_statement"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 2451086747,
+      "modified": "2026-01-04T02:20:47Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        },
+        {
+          "qid": "Q41176",
+          "label": "edificio"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q1533",
+          "label": "Caracas"
+        }
+      ],
+      "addresses": [
+        {
+          "text": "Carretera Vieja de Los Teques, Caracas 1000, Distrito Capital, Venezuela",
+          "language": "es"
+        }
+      ],
+      "websites": [],
+      "images": [],
+      "inception": [],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q138868303",
+      "labels": {
+        "es": null,
+        "en": "Museo de la cultura de Carabobo"
+      },
+      "descriptions": {
+        "es": null,
+        "en": "Museo público ubicado en Valencia, estado Carabobo, Venezuela"
+      },
+      "aliases": {
+        "es": [],
+        "en": [
+          "Museo de la Cultura de Valencia"
+        ]
+      },
+      "scope_roots": [],
+      "coordinates": [],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "value"
+        ],
+        "P856": [
+          "value"
+        ],
+        "P18": [
+          "no_statement"
+        ],
+        "P571": [
+          "no_statement"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "value"
+        ],
+        "P625": [
+          "no_statement"
+        ]
+      },
+      "revision_id": 2481959728,
+      "modified": "2026-04-15T23:45:35Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        },
+        {
+          "qid": "Q207694",
+          "label": "museo de arte"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q191186",
+          "label": "Carabobo"
+        }
+      ],
+      "addresses": [
+        {
+          "text": "Av. Paseo Cabriales de Valencia",
+          "language": "es"
+        }
+      ],
+      "websites": [
+        "http://www.carabobo.gob.ve/museo-de-la-cultura-un-espacio-para-el-disfrute-de-los-carabobenos/"
+      ],
+      "images": [],
+      "inception": [],
+      "operators": [],
+      "subjects": [
+        {
+          "qid": "Q3007399",
+          "label": "cultura de Venezuela"
+        }
+      ],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q140106561",
+      "labels": {
+        "es": "Museo de la Estampa y del Diseño Carlos Cruz‑Diez",
+        "en": "Museo de la Estampa y del Diseño Carlos Cruz‑Diez"
+      },
+      "descriptions": {
+        "es": "Museo dedicado a las artes gráficas y el diseño, ubicado en Caracas, Venezuela.",
+        "en": "Museum of graphic arts and design in Caracas, Venezuela."
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "no_statement"
+        ],
+        "P571": [
+          "value"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "value"
+        ],
+        "P625": [
+          "no_statement"
+        ]
+      },
+      "revision_id": 2503187918,
+      "modified": "2026-06-07T21:15:23Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q1533",
+          "label": "Caracas"
+        }
+      ],
+      "addresses": [],
+      "websites": [],
+      "images": [],
+      "inception": [
+        {
+          "time": "+1997-12-17T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 11,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      ],
+      "operators": [],
+      "subjects": [
+        {
+          "qid": "Q911059",
+          "label": "artes gráficas"
+        },
+        {
+          "qid": "Q82604",
+          "label": "diseño"
+        }
+      ],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q140247757",
+      "labels": {
+        "es": "Museo de Ciencias Naturais de Caracas",
+        "en": "MCNC"
+      },
+      "descriptions": {
+        "es": null,
+        "en": null
+      },
+      "aliases": {
+        "es": [
+          "MCNC"
+        ],
+        "en": []
+      },
+      "scope_roots": [
+        "Q588140"
+      ],
+      "coordinates": [],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "no_statement"
+        ],
+        "P571": [
+          "no_statement"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "no_statement"
+        ]
+      },
+      "revision_id": 2511695340,
+      "modified": "2026-06-29T04:46:37Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q1970365",
+          "label": "museo de historia natural"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q1533",
+          "label": "Caracas"
+        }
+      ],
+      "addresses": [],
+      "websites": [],
+      "images": [],
+      "inception": [],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q16491682",
+      "labels": {
+        "es": "Museo Histórico Militar",
+        "en": "Museo Histórico Militar"
+      },
+      "descriptions": {
+        "es": "edificio histórico en Caracas, Venezuela",
+        "en": "historical building in Caracas, Venezuela"
+      },
+      "aliases": {
+        "es": [
+          "Cuartel de la Montaña",
+          "Cuartel de La Planicie"
+        ],
+        "en": [
+          "Cuartel de la Montaña",
+          "Cuartel de La Planicie"
+        ]
+      },
+      "scope_roots": [],
+      "coordinates": [
+        {
+          "latitude": 10.507222,
+          "longitude": -66.926667,
+          "precision": 0.0045681759169405,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "value"
+        ],
+        "P571": [
+          "no_statement"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 2552397905,
+      "modified": "2026-10-03T02:43:07Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q35112127",
+          "label": "edificio histórico"
+        },
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q6063325",
+          "label": "Parroquia 23 de Enero"
+        },
+        {
+          "qid": "Q1533",
+          "label": "Caracas"
+        }
+      ],
+      "addresses": [],
+      "websites": [],
+      "images": [
+        "4F Chavez Monument in Caracas (cropped).jpg"
+      ],
+      "inception": [],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q16494152",
+      "labels": {
+        "es": "Museo Alejandro Otero",
+        "en": "Museo Alejandro Otero"
+      },
+      "descriptions": {
+        "es": "museo en Caracas, Venezuela",
+        "en": "Venezuelan museum"
+      },
+      "aliases": {
+        "es": [],
+        "en": [
+          "Museo de Artes Visuales Alejandro Otero"
+        ]
+      },
+      "scope_roots": [],
+      "coordinates": [
+        {
+          "latitude": 10.433648470770803,
+          "longitude": -66.92825904907835,
+          "precision": 1e-08,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "value"
+        ],
+        "P571": [
+          "value"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 2500223189,
+      "modified": "2026-05-31T17:34:24Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q887222",
+          "label": "Municipio Libertador de Caracas"
+        }
+      ],
+      "addresses": [],
+      "websites": [],
+      "images": [
+        "Alejandro Otero Museum.jpg"
+      ],
+      "inception": [
+        {
+          "time": "+1990-08-14T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 11,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      ],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q18417000",
+      "labels": {
+        "es": "Museo de Arte Contemporáneo Mario Abreu",
+        "en": "Museo de Arte Contemporáneo de Maracay Mario Abreu"
+      },
+      "descriptions": {
+        "es": null,
+        "en": null
+      },
+      "aliases": {
+        "es": [
+          "Museo de Arte Contemporaneo Mario Abreu"
+        ],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [
+        {
+          "latitude": 10.248805555556,
+          "longitude": -67.610055555556,
+          "precision": 2.7777777777778e-05,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "value"
+        ],
+        "P571": [
+          "value"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 2242660692,
+      "modified": "2024-09-03T08:39:39Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q207694",
+          "label": "museo de arte"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q333928",
+          "label": "Maracay"
+        }
+      ],
+      "addresses": [],
+      "websites": [],
+      "images": [
+        "Obras de Mario Abreu.jpg"
+      ],
+      "inception": [
+        {
+          "time": "+1966-00-00T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 9,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      ],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q1876154",
+      "labels": {
+        "es": "Museo de Ciencias de Caracas",
+        "en": "Caracas Museum of Natural Sciences"
+      },
+      "descriptions": {
+        "es": "museo de ciencias en Caracas, Venezuela",
+        "en": "museum of natural sciences in Caracas, Venezuela"
+      },
+      "aliases": {
+        "es": [],
+        "en": [
+          "Museo de Ciencias"
+        ]
+      },
+      "scope_roots": [
+        "Q588140"
+      ],
+      "coordinates": [
+        {
+          "latitude": 10.500027777777778,
+          "longitude": -66.89747222222222,
+          "precision": 2.777777777777778e-05,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "value"
+        ],
+        "P571": [
+          "value"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 2569585133,
+      "modified": "2026-11-15T06:15:41Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q17431399",
+          "label": "museo nacional"
+        },
+        {
+          "qid": "Q1970365",
+          "label": "museo de historia natural"
+        },
+        {
+          "qid": "Q43229",
+          "label": "organización"
+        },
+        {
+          "qid": "Q2145117",
+          "label": "repositorio"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q1533",
+          "label": "Caracas"
+        }
+      ],
+      "addresses": [],
+      "websites": [],
+      "images": [
+        "Science Museum of Caracas.jpg"
+      ],
+      "inception": [
+        {
+          "time": "+1940-07-24T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 11,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      ],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q19368118",
+      "labels": {
+        "es": "Museo Gran Mariscal de Ayacucho",
+        "en": "Museo Gran Mariscal de Ayacucho"
+      },
+      "descriptions": {
+        "es": "museo de Venezuela",
+        "en": "national historical monument of Venezuela in Cumaná"
+      },
+      "aliases": {
+        "es": [
+          "Museo Gran Mariscal De Ayacucho"
+        ],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [
+        {
+          "latitude": 10.465698676703832,
+          "longitude": -64.17615451072827,
+          "precision": 1e-08,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "value"
+        ],
+        "P571": [
+          "value"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 2552397896,
+      "modified": "2026-10-03T02:43:07Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        },
+        {
+          "qid": "Q2065736",
+          "label": "bien cultural"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q319476",
+          "label": "Cumaná"
+        },
+        {
+          "qid": "Q2674191",
+          "label": "Municipio Sucre"
+        }
+      ],
+      "addresses": [],
+      "websites": [],
+      "images": [
+        "Museo Gran Mariscal de Ayacucho.JPG"
+      ],
+      "inception": [
+        {
+          "time": "+1974-00-00T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 9,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      ],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q212281",
+      "labels": {
+        "es": "Galería de Arte Nacional",
+        "en": "National Art Gallery"
+      },
+      "descriptions": {
+        "es": "museo de arte en Caracas, Venezuela",
+        "en": "art museum in Caracas, Venezuela"
+      },
+      "aliases": {
+        "es": [
+          "Galeria de Arte Nacional",
+          "Galería de Arte Nacional de Venezuela",
+          "Galeria de Arte Nacional de Venezuela",
+          "Galería de Arte Nacional de Caracas",
+          "Galeria de Arte Nacional de Caracas"
+        ],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [
+        {
+          "latitude": 10.50055556,
+          "longitude": -66.9025,
+          "precision": 0.00027777777777778,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "value"
+        ],
+        "P18": [
+          "value"
+        ],
+        "P571": [
+          "value"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 2561442474,
+      "modified": "2026-10-27T14:01:08Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q207694",
+          "label": "museo de arte"
+        },
+        {
+          "qid": "Q17431399",
+          "label": "museo nacional"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q492791",
+          "label": "Distrito Capital"
+        }
+      ],
+      "addresses": [],
+      "websites": [
+        "http://gan.fmn.gob.ve"
+      ],
+      "images": [
+        "Galería de Arte Nacional de Venezuela.jpg"
+      ],
+      "inception": [
+        {
+          "time": "+1974-10-01T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 11,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      ],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q21501387",
+      "labels": {
+        "es": null,
+        "en": "The Sephardic Museum of Caracas"
+      },
+      "descriptions": {
+        "es": null,
+        "en": "museum of Sephardic Jewish history"
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [
+        {
+          "latitude": 10.499,
+          "longitude": -66.8883,
+          "precision": 0.0001,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "no_statement"
+        ],
+        "P571": [
+          "no_statement"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 943646791,
+      "modified": "2019-05-17T15:02:46Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q16735822",
+          "label": "museo de historia"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q1533",
+          "label": "Caracas"
+        }
+      ],
+      "addresses": [],
+      "websites": [],
+      "images": [],
+      "inception": [],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q2184071",
+      "labels": {
+        "es": "Museo de Arte Contemporáneo de Caracas",
+        "en": "Contemporary Art Museum of Caracas"
+      },
+      "descriptions": {
+        "es": "museo en Caracas, Venezuela",
+        "en": "art museum in Caracas, Venezuela"
+      },
+      "aliases": {
+        "es": [
+          "MACC",
+          "Museo de Arte Contemporaneo de Caracas",
+          "Museo de Arte Contemporáneo de Caracas Armando Reverón",
+          "MACCAR"
+        ],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [
+        {
+          "latitude": 10.498527,
+          "longitude": -66.899623,
+          "precision": 1e-06,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "value"
+        ],
+        "P18": [
+          "value"
+        ],
+        "P571": [
+          "value"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 2557802392,
+      "modified": "2026-10-17T00:38:55Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q108860927",
+          "label": "museo de arte contemporáneo"
+        },
+        {
+          "qid": "Q207694",
+          "label": "museo de arte"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q1533",
+          "label": "Caracas"
+        }
+      ],
+      "addresses": [],
+      "websites": [
+        "http://mac.fmn.gob.ve/",
+        "https://www.fmn.gob.ve/museos/museo-arte-contemporaneo"
+      ],
+      "images": [
+        "Museo arte Caracas.JPG"
+      ],
+      "inception": [
+        {
+          "time": "+1973-00-00T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 9,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      ],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q22110634",
+      "labels": {
+        "es": "Museo del Instituto de Zoología Agrícola",
+        "en": "Museo del Instituto de Zoología Agrícola"
+      },
+      "descriptions": {
+        "es": null,
+        "en": "museum in Venezuela"
+      },
+      "aliases": {
+        "es": [
+          "Museo del Instituto de Zoología Agrícola \"Francisco Fernandez Yépez\"",
+          "MIZA"
+        ],
+        "en": [
+          "Museum of the Institute of Agricultural Zoology, Venezuela",
+          "Museo del Instituto de Zoología Agrícola, Maracay, Venezuela",
+          "MIZA",
+          "Museo del Instituto de Zoología Agrícola \"Francisco Fernandez Yépez\""
+        ]
+      },
+      "scope_roots": [
+        "Q588140"
+      ],
+      "coordinates": [],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "value"
+        ],
+        "P18": [
+          "no_statement"
+        ],
+        "P571": [
+          "no_statement"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "no_statement"
+        ]
+      },
+      "revision_id": 2539121158,
+      "modified": "2026-09-01T17:10:28Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q26959059",
+          "label": "museo zoológico"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q333928",
+          "label": "Maracay"
+        }
+      ],
+      "addresses": [],
+      "websites": [
+        "http://www.miza-ucv.org.ve/"
+      ],
+      "images": [],
+      "inception": [],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q2410611",
+      "labels": {
+        "es": "Biblioteca Bolivariana de Mérida",
+        "en": "Mérida Bolivarian Library"
+      },
+      "descriptions": {
+        "es": null,
+        "en": "library"
+      },
+      "aliases": {
+        "es": [
+          "Biblioteca Bolivariana de Merida"
+        ],
+        "en": [
+          "Merida Bolivarian Library"
+        ]
+      },
+      "scope_roots": [],
+      "coordinates": [],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "value"
+        ],
+        "P856": [
+          "value"
+        ],
+        "P18": [
+          "value"
+        ],
+        "P571": [
+          "value"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "no_statement"
+        ]
+      },
+      "revision_id": 2423991019,
+      "modified": "2025-10-31T12:50:29Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q7075",
+          "label": "biblioteca"
+        },
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q23551",
+          "label": "Mérida"
+        }
+      ],
+      "addresses": [
+        {
+          "text": "Avenida 4 con calles 19 y 20 - 5101 Mérida",
+          "language": "es"
+        }
+      ],
+      "websites": [
+        "http://ibime.gob.ve"
+      ],
+      "images": [
+        "Fachada de la biblioteca bolivariana de Mérida.JPG"
+      ],
+      "inception": [
+        {
+          "time": "+1983-00-00T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 9,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      ],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q24289299",
+      "labels": {
+        "es": "Casa de Las Primeras Letras",
+        "en": "Casa de Las Primeras Letras"
+      },
+      "descriptions": {
+        "es": null,
+        "en": "historic site and museum in Caracas"
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [
+        {
+          "latitude": 10.508055555555556,
+          "longitude": -66.91388888888889,
+          "precision": 0.0002777777777777778,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "no_statement"
+        ],
+        "P571": [
+          "value"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 2532234810,
+      "modified": "2026-08-17T07:49:24Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q1533",
+          "label": "Caracas"
+        }
+      ],
+      "addresses": [],
+      "websites": [],
+      "images": [],
+      "inception": [
+        {
+          "time": "+2013-00-00T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 9,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      ],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q25410785",
+      "labels": {
+        "es": "Museo Alberto Arvelo Torrealba",
+        "en": "Museo Alberto Arvelo Torrealba"
+      },
+      "descriptions": {
+        "es": "Museo de Barinas, Venezuela",
+        "en": null
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [
+        {
+          "latitude": 8.632888888888889,
+          "longitude": -70.21161111111111,
+          "precision": 2.777777777777778e-05,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "no_statement"
+        ],
+        "P571": [
+          "no_statement"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 1844999999,
+      "modified": "2023-03-04T09:57:39Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q695623",
+          "label": "Barinas"
+        }
+      ],
+      "addresses": [],
+      "websites": [],
+      "images": [],
+      "inception": [],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q25858365",
+      "labels": {
+        "es": "Museo de Arte Acarigua Araure",
+        "en": null
+      },
+      "descriptions": {
+        "es": "museo de Arte Acarigua Araure, ubicado en el estado Portuguesa, Venezuela",
+        "en": null
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "no_statement"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "value"
+        ],
+        "P571": [
+          "no_statement"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "no_statement"
+        ]
+      },
+      "revision_id": 1532501946,
+      "modified": "2021-11-23T02:10:52Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q207694",
+          "label": "museo de arte"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [],
+      "addresses": [],
+      "websites": [],
+      "images": [
+        "Museo de Arte Acarigua-Araure.JPG"
+      ],
+      "inception": [],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q2630111",
+      "labels": {
+        "es": "Museo de Bellas Artes de Caracas",
+        "en": "Caracas Museum of Fine Arts"
+      },
+      "descriptions": {
+        "es": "museo de arte en Venezuela",
+        "en": "art museum in Venezuela"
+      },
+      "aliases": {
+        "es": [],
+        "en": [
+          "Museum of Fine Arts"
+        ]
+      },
+      "scope_roots": [],
+      "coordinates": [
+        {
+          "latitude": 10.500638888888888,
+          "longitude": -66.89697222222222,
+          "precision": 2.777777777777778e-05,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "value"
+        ],
+        "P856": [
+          "value"
+        ],
+        "P18": [
+          "value"
+        ],
+        "P571": [
+          "value"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 2561421286,
+      "modified": "2026-10-27T12:34:57Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q207694",
+          "label": "museo de arte"
+        },
+        {
+          "qid": "Q3196771",
+          "label": "museo de arte"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q887222",
+          "label": "Municipio Libertador de Caracas"
+        },
+        {
+          "qid": "Q6063540",
+          "label": "Parroquia San Agustín"
+        }
+      ],
+      "addresses": [
+        {
+          "text": "Plaza de los Museos S/N°",
+          "language": "es"
+        }
+      ],
+      "websites": [
+        "http://mba.fmn.gob.ve"
+      ],
+      "images": [
+        "Museo de Arte contemporáneo de Caracas, Venezuela.jpg"
+      ],
+      "inception": [
+        {
+          "time": "+1917-07-24T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 11,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      ],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q26308703",
+      "labels": {
+        "es": "Museo de Arte Moderno de Caracas",
+        "en": "Museum of Modern Art in Caracas"
+      },
+      "descriptions": {
+        "es": null,
+        "en": "unbuilt museum"
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [
+        {
+          "latitude": 10.4805353,
+          "longitude": -66.8728497,
+          "precision": 0.0091355636378691,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "value"
+        ],
+        "P571": [
+          "no_statement"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 2335911746,
+      "modified": "2025-04-08T15:01:27Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q207694",
+          "label": "museo de arte"
+        },
+        {
+          "qid": "Q1570262",
+          "label": "edificio sin terminar"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q1533",
+          "label": "Caracas"
+        }
+      ],
+      "addresses": [],
+      "websites": [],
+      "images": [
+        "MAM Caracas.jpg"
+      ],
+      "inception": [],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q2920273",
+      "labels": {
+        "es": "Sinagoga de Coro",
+        "en": "Coro Synagogue"
+      },
+      "descriptions": {
+        "es": null,
+        "en": "synagogue in Falcón, Venezuela"
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [
+        {
+          "latitude": 11.407993,
+          "longitude": -69.676396,
+          "precision": 1e-06,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "value"
+        ],
+        "P571": [
+          "value"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 1981381839,
+      "modified": "2023-09-25T13:27:02Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q34627",
+          "label": "sinagoga"
+        },
+        {
+          "qid": "Q92755865",
+          "label": "museo religioso"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q1910828",
+          "label": "Municipio Miranda"
+        }
+      ],
+      "addresses": [],
+      "websites": [],
+      "images": [
+        "Casa de Francisco Campuzano Polanco en Coro.jpg"
+      ],
+      "inception": [
+        {
+          "time": "+1730-00-00T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 8,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      ],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q2944069",
+      "labels": {
+        "es": "Salón de la fama y Museo del béisbol de Venezuela, A.C.",
+        "en": "Venezuelan Baseball Hall of Fame and Museum"
+      },
+      "descriptions": {
+        "es": null,
+        "en": "Baseball hall of fame"
+      },
+      "aliases": {
+        "es": [
+          "Salón de la Fama y Museo de Béisbol de  Venezuela, A.C."
+        ],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "no_statement"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "no_statement"
+        ],
+        "P571": [
+          "value"
+        ],
+        "P137": [
+          "value"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "no_statement"
+        ]
+      },
+      "revision_id": 2574655077,
+      "modified": "2026-11-25T02:06:07Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [],
+      "addresses": [],
+      "websites": [],
+      "images": [],
+      "inception": [
+        {
+          "time": "+2003-00-00T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 9,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      ],
+      "operators": [
+        {
+          "qid": "Q1053005",
+          "label": "Liga Venezolana de Béisbol Profesional"
+        }
+      ],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q3816296",
+      "labels": {
+        "es": "Museo Aeronáutico Cnel. (AV) \"Luis Hernán Paredes\"",
+        "en": "Aeronautics Museum Cnel. (AV) \"Luis  Hernán Paredes\""
+      },
+      "descriptions": {
+        "es": "museo de aviación militar en Venezuela",
+        "en": "Aviation museum in Maracay, Venezuela"
+      },
+      "aliases": {
+        "es": [
+          "Museo Aeronautico de Maracay",
+          "Museo Aeronáutico de la Aviación Militar Bolivariana"
+        ],
+        "en": []
+      },
+      "scope_roots": [
+        "Q588140"
+      ],
+      "coordinates": [
+        {
+          "latitude": 10.252638888888889,
+          "longitude": -67.59444444444445,
+          "precision": 2.777777777777778e-05,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "value"
+        ],
+        "P571": [
+          "value"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 2369503639,
+      "modified": "2025-06-28T20:36:24Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q4828724",
+          "label": "museo de aviación"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q333928",
+          "label": "Maracay"
+        }
+      ],
+      "addresses": [],
+      "websites": [],
+      "images": [
+        "Museo Aeronáutico de Maracay.jpg"
+      ],
+      "inception": [
+        {
+          "time": "+1963-12-10T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 11,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      ],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q42901046",
+      "labels": {
+        "es": "Museo de Historia y Artesanía de la Colonia Tovar",
+        "en": null
+      },
+      "descriptions": {
+        "es": null,
+        "en": "national historical monument of Venezuela in Colonia Tovar"
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "no_statement"
+        ],
+        "P571": [
+          "no_statement"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "no_statement"
+        ]
+      },
+      "revision_id": 2085256298,
+      "modified": "2024-02-24T00:13:47Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q2065736",
+          "label": "bien cultural"
+        },
+        {
+          "qid": "Q1575307",
+          "label": "museo de artesanía"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q2421221",
+          "label": "Municipio Tovar"
+        }
+      ],
+      "addresses": [],
+      "websites": [],
+      "images": [],
+      "inception": [],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q42978223",
+      "labels": {
+        "es": "Museo de Barquisimeto",
+        "en": "Barquisimeto Museum"
+      },
+      "descriptions": {
+        "es": null,
+        "en": "national historical monument of Venezuela in Barquisimeto"
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [
+        {
+          "latitude": 10.061722222222222,
+          "longitude": -69.31630555555556,
+          "precision": 2.777777777777778e-05,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "value"
+        ],
+        "P571": [
+          "no_statement"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 2494945111,
+      "modified": "2026-05-20T14:15:28Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q2065736",
+          "label": "bien cultural"
+        },
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q2435584",
+          "label": "Municipio Iribarren"
+        }
+      ],
+      "addresses": [],
+      "websites": [],
+      "images": [
+        "Museo de Barquisimeto de día.JPG"
+      ],
+      "inception": [],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q43008193",
+      "labels": {
+        "es": "Centro de Arte La Estancia",
+        "en": null
+      },
+      "descriptions": {
+        "es": "sede en Altamira (Caracas) del Centro de Arte La Estancia",
+        "en": "national historical monument of Venezuela in Caracas"
+      },
+      "aliases": {
+        "es": [
+          "Centro de Arte La Estancia sede Caracas"
+        ],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [
+        {
+          "latitude": 10.4947963,
+          "longitude": -66.8472825,
+          "precision": 1e-07,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "value"
+        ],
+        "P571": [
+          "no_statement"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 2085311519,
+      "modified": "2024-02-24T01:24:28Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q2065736",
+          "label": "bien cultural"
+        },
+        {
+          "qid": "Q1399147",
+          "label": "hacienda colonial"
+        },
+        {
+          "qid": "Q167346",
+          "label": "jardín botánico"
+        },
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        },
+        {
+          "qid": "Q1329623",
+          "label": "centro cultural"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q374734",
+          "label": "Municipio Chacao"
+        }
+      ],
+      "addresses": [],
+      "websites": [],
+      "images": [
+        "Plaza de las Flores, Centro de Arte La Estancia.JPG"
+      ],
+      "inception": [],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q43017476",
+      "labels": {
+        "es": "Museo general en jefe Santiago Mariño",
+        "en": "Museo Santiago Mariño"
+      },
+      "descriptions": {
+        "es": "museo histórico en el Estado Nueva Esparta, Venezuela",
+        "en": "national historical monument of Venezuela in El Valle del Espíritu Santo"
+      },
+      "aliases": {
+        "es": [
+          "Museo Casa Natal del General en Jefe Santiago Mariño"
+        ],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "value"
+        ],
+        "P571": [
+          "no_statement"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "no_statement"
+        ]
+      },
+      "revision_id": 2085328335,
+      "modified": "2024-02-24T01:45:50Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q2065736",
+          "label": "bien cultural"
+        },
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q2029662",
+          "label": "Municipio García"
+        }
+      ],
+      "addresses": [],
+      "websites": [],
+      "images": [
+        "Casa de Mariño, 2.jpg"
+      ],
+      "inception": [],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q43018773",
+      "labels": {
+        "es": "Museo de Arte Contemporáneo Francisco Narváez",
+        "en": "Museo de Arte Contemporáneo Francisco Narváez"
+      },
+      "descriptions": {
+        "es": null,
+        "en": "museum in Porlamar, Venezuela"
+      },
+      "aliases": {
+        "es": [
+          "Museo de Arte Francisco Narváez"
+        ],
+        "en": [
+          "Museo de Arte Francisco Narváez"
+        ]
+      },
+      "scope_roots": [],
+      "coordinates": [
+        {
+          "latitude": 10.957206,
+          "longitude": -63.847466,
+          "precision": 1e-06,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "value"
+        ],
+        "P571": [
+          "no_statement"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 2085330000,
+      "modified": "2024-02-24T01:47:52Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q2065736",
+          "label": "bien cultural"
+        },
+        {
+          "qid": "Q207694",
+          "label": "museo de arte"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q2413769",
+          "label": "Municipio Mariño"
+        }
+      ],
+      "addresses": [],
+      "websites": [],
+      "images": [
+        "Entrada principal del museo.jpg"
+      ],
+      "inception": [],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q47067496",
+      "labels": {
+        "es": null,
+        "en": "Museo de Biología de La Universidad del Zulia"
+      },
+      "descriptions": {
+        "es": null,
+        "en": null
+      },
+      "aliases": {
+        "es": [],
+        "en": [
+          "MBLUZ"
+        ]
+      },
+      "scope_roots": [],
+      "coordinates": [],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "no_statement"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "no_statement"
+        ],
+        "P571": [
+          "no_statement"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "no_statement"
+        ]
+      },
+      "revision_id": 1933140531,
+      "modified": "2023-07-11T20:05:05Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [],
+      "addresses": [],
+      "websites": [],
+      "images": [],
+      "inception": [],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q47151399",
+      "labels": {
+        "es": null,
+        "en": "Centro Museo de Biología de la Universidad Central de Venezuela"
+      },
+      "descriptions": {
+        "es": null,
+        "en": null
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "no_statement"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "no_statement"
+        ],
+        "P571": [
+          "no_statement"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "no_statement"
+        ]
+      },
+      "revision_id": 1364358223,
+      "modified": "2021-02-18T15:58:21Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [],
+      "addresses": [],
+      "websites": [],
+      "images": [],
+      "inception": [],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q47164669",
+      "labels": {
+        "es": "Museo de Historia Natural La Salle",
+        "en": "Museo de Historia Natural La Salle (Caracas, Venezuela)"
+      },
+      "descriptions": {
+        "es": null,
+        "en": "natural history museum in Caracas, Venezuela"
+      },
+      "aliases": {
+        "es": [],
+        "en": [
+          "MHNLS",
+          "MUSEO DE HISTORIA NATURAL LA SALLE"
+        ]
+      },
+      "scope_roots": [
+        "Q588140"
+      ],
+      "coordinates": [
+        {
+          "latitude": 10.512219444444444,
+          "longitude": -66.88398333333333,
+          "precision": 2.777777777777778e-06,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "no_statement"
+        ],
+        "P571": [
+          "no_statement"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 2514931444,
+      "modified": "2026-07-07T23:01:42Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q1970365",
+          "label": "museo de historia natural"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q1533",
+          "label": "Caracas"
+        }
+      ],
+      "addresses": [],
+      "websites": [],
+      "images": [],
+      "inception": [],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q48785036",
+      "labels": {
+        "es": "Museo Nacional de Arte Popular",
+        "en": null
+      },
+      "descriptions": {
+        "es": null,
+        "en": null
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "no_statement"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "value"
+        ],
+        "P18": [
+          "no_statement"
+        ],
+        "P571": [
+          "value"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "no_statement"
+        ]
+      },
+      "revision_id": 1371509316,
+      "modified": "2021-02-27T15:21:41Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [],
+      "addresses": [],
+      "websites": [
+        "http://munap.fmn.gob.ve/el-museo-10"
+      ],
+      "images": [],
+      "inception": [
+        {
+          "time": "+2006-00-00T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 9,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      ],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q5037563",
+      "labels": {
+        "es": "Ateneo de Caracas",
+        "en": "Caracas Athenaeum"
+      },
+      "descriptions": {
+        "es": "teatro en Caracas",
+        "en": "Venezuelan theater in Caracas"
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [
+        {
+          "latitude": 10.5001,
+          "longitude": -66.8983,
+          "precision": 2.77777777778e-06,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "value"
+        ],
+        "P18": [
+          "value"
+        ],
+        "P571": [
+          "value"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 2477220597,
+      "modified": "2026-04-01T22:09:16Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        },
+        {
+          "qid": "Q24354",
+          "label": "teatro"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q1533",
+          "label": "Caracas"
+        },
+        {
+          "qid": "Q887222",
+          "label": "Municipio Libertador de Caracas"
+        }
+      ],
+      "addresses": [],
+      "websites": [
+        "http://www.mipunto.com/venezuelavirtual/temas/3er_trimestre03/ateneo.html"
+      ],
+      "images": [
+        "Caracas Athenaeum Building.jpg"
+      ],
+      "inception": [
+        {
+          "time": "+1931-08-08T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 11,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      ],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q51077695",
+      "labels": {
+        "es": "Museo de Arte de Coro",
+        "en": "Museo de Arte de Coro"
+      },
+      "descriptions": {
+        "es": null,
+        "en": null
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [
+        {
+          "latitude": 11.408138888889,
+          "longitude": -69.676833333333,
+          "precision": 2.7777777777778e-05,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "no_statement"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "value"
+        ],
+        "P571": [
+          "no_statement"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 2245113496,
+      "modified": "2024-09-07T19:43:27Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [],
+      "addresses": [],
+      "websites": [],
+      "images": [
+        "Museo de Arte Contemporaneo de Coro (2).JPG"
+      ],
+      "inception": [],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q54387174",
+      "labels": {
+        "es": "Colección Ornitológica William Phelps",
+        "en": "William Phelps Ornithological Collection"
+      },
+      "descriptions": {
+        "es": "museo ornitológico en Caracas, Venezuela",
+        "en": "ornithological museum in Caracas, Venezuela"
+      },
+      "aliases": {
+        "es": [
+          "Museo William Phelps",
+          "Colección William Phelps",
+          "Museo ornitológico William Phelps"
+        ],
+        "en": [
+          "William Phelps Ornithological Museum",
+          "William Phelps Collection",
+          "William Phelps Museum"
+        ]
+      },
+      "scope_roots": [
+        "Q588140"
+      ],
+      "coordinates": [
+        {
+          "latitude": 10.492694444444444,
+          "longitude": -66.87441666666666,
+          "precision": 2.777777777777778e-05,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "value"
+        ],
+        "P571": [
+          "value"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 2282799077,
+      "modified": "2024-12-02T19:12:50Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q588140",
+          "label": "museo científico"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q1533",
+          "label": "Caracas"
+        }
+      ],
+      "addresses": [],
+      "websites": [],
+      "images": [
+        "Edificio Gran Sabana, sede de la colección ornitológica más importante de América Latina.jpg"
+      ],
+      "inception": [
+        {
+          "time": "+1949-00-00T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 9,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      ],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q54826223",
+      "labels": {
+        "es": "Museo de Arte Valencia",
+        "en": null
+      },
+      "descriptions": {
+        "es": null,
+        "en": null
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "no_statement"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "no_statement"
+        ],
+        "P571": [
+          "no_statement"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "no_statement"
+        ]
+      },
+      "revision_id": 2015945552,
+      "modified": "2023-11-22T17:58:04Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [],
+      "addresses": [],
+      "websites": [],
+      "images": [],
+      "inception": [],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q55452107",
+      "labels": {
+        "es": "Museo Histórico militar de Caracas",
+        "en": "Historical museum in Caracas"
+      },
+      "descriptions": {
+        "es": "lugar donde reposan los restos de Hugo Chavez",
+        "en": null
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "no_statement"
+        ],
+        "P571": [
+          "no_statement"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "no_statement"
+        ]
+      },
+      "revision_id": 2395669963,
+      "modified": "2025-08-23T14:17:29Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q2772772",
+          "label": "museo militar"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q6063325",
+          "label": "Parroquia 23 de Enero"
+        }
+      ],
+      "addresses": [],
+      "websites": [],
+      "images": [],
+      "inception": [],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q56318322",
+      "labels": {
+        "es": "Museo de los Llanos",
+        "en": null
+      },
+      "descriptions": {
+        "es": "museo del estado Barinas, Venezuela",
+        "en": null
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "no_statement"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "no_statement"
+        ],
+        "P571": [
+          "no_statement"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "no_statement"
+        ]
+      },
+      "revision_id": 2269144280,
+      "modified": "2024-11-02T20:09:20Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [],
+      "addresses": [],
+      "websites": [],
+      "images": [],
+      "inception": [],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q5761575",
+      "labels": {
+        "es": "Centro de Arte La Estancia",
+        "en": "La Estancia Art Center"
+      },
+      "descriptions": {
+        "es": null,
+        "en": "art centre in Caracas, Venezuela"
+      },
+      "aliases": {
+        "es": [
+          "PDVSA Centro de Arte La Estancia"
+        ],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "value"
+        ],
+        "P18": [
+          "value"
+        ],
+        "P571": [
+          "value"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "no_statement"
+        ]
+      },
+      "revision_id": 2575579041,
+      "modified": "2026-11-27T20:39:37Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q1329623",
+          "label": "centro cultural"
+        },
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        },
+        {
+          "qid": "Q43229",
+          "label": "organización"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q374734",
+          "label": "Municipio Chacao"
+        },
+        {
+          "qid": "Q6063618",
+          "label": "Parroquia Cardón"
+        }
+      ],
+      "addresses": [],
+      "websites": [
+        "http://www.pdvsalaestancia.com"
+      ],
+      "images": [
+        "Centro de Arte La Estancia.jpg"
+      ],
+      "inception": [
+        {
+          "time": "+1990-00-00T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 9,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      ],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q5769657",
+      "labels": {
+        "es": "Cinemateca Nacional de Venezuela",
+        "en": "Cinemateca Nacional de Venezuela"
+      },
+      "descriptions": {
+        "es": null,
+        "en": "Venezuelan public institution"
+      },
+      "aliases": {
+        "es": [],
+        "en": [
+          "Fundación Cinemateca Nacional"
+        ]
+      },
+      "scope_roots": [],
+      "coordinates": [],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "value"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "value"
+        ],
+        "P571": [
+          "value"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "no_statement"
+        ]
+      },
+      "revision_id": 2564050644,
+      "modified": "2026-11-02T21:31:51Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q1352795",
+          "label": "filmoteca"
+        },
+        {
+          "qid": "Q41253",
+          "label": "cine"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q1533",
+          "label": "Caracas"
+        }
+      ],
+      "addresses": [
+        {
+          "text": "Centro Simón Bolívar, Torre Norte, Piso 19. Av. Lecuna, Caracas",
+          "language": "es"
+        }
+      ],
+      "websites": [],
+      "images": [
+        "Cinemateca Nacional de Venezuela.jpg"
+      ],
+      "inception": [
+        {
+          "time": "+1966-05-04T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 11,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      ],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q5798249",
+      "labels": {
+        "es": "Museo Sacro de Caracas",
+        "en": "Museo Sacro de Caracas"
+      },
+      "descriptions": {
+        "es": null,
+        "en": "national historical monument of Venezuela in Caracas"
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "value"
+        ],
+        "P571": [
+          "value"
+        ],
+        "P137": [
+          "value"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "no_statement"
+        ]
+      },
+      "revision_id": 2242439253,
+      "modified": "2024-09-02T23:24:08Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q887222",
+          "label": "Municipio Libertador de Caracas"
+        }
+      ],
+      "addresses": [],
+      "websites": [],
+      "images": [
+        "Museo Sacro y Palacio Arsobispal.JPG"
+      ],
+      "inception": [
+        {
+          "time": "+1993-00-00T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 9,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      ],
+      "operators": [
+        {
+          "qid": "Q540330",
+          "label": "Arquidiócesis de Caracas"
+        }
+      ],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q6033159",
+      "labels": {
+        "es": "Museo Arturo Michelena de Caracas",
+        "en": "Museo Arturo Michelena de Caracas"
+      },
+      "descriptions": {
+        "es": null,
+        "en": null
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "value"
+        ],
+        "P571": [
+          "value"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "no_statement"
+        ]
+      },
+      "revision_id": 1373319694,
+      "modified": "2021-03-01T20:33:02Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q1533",
+          "label": "Caracas"
+        }
+      ],
+      "addresses": [],
+      "websites": [],
+      "images": [
+        "Arturo Michelena Museum.jpg"
+      ],
+      "inception": [
+        {
+          "time": "+1963-06-16T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 11,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      ],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q6033185",
+      "labels": {
+        "es": "Museo Bolivariano",
+        "en": "Museo Bolivariano"
+      },
+      "descriptions": {
+        "es": "museo",
+        "en": "national historical monument of Venezuela in Caracas"
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [
+        {
+          "latitude": 10.504728644535717,
+          "longitude": -66.91318664085064,
+          "precision": 1e-08,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "value"
+        ],
+        "P571": [
+          "no_statement"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 2545053863,
+      "modified": "2026-09-13T14:03:23Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q887222",
+          "label": "Municipio Libertador de Caracas"
+        }
+      ],
+      "addresses": [],
+      "websites": [],
+      "images": [
+        "Museo Simón Bolívar.jpg"
+      ],
+      "inception": [],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q6033193",
+      "labels": {
+        "es": "Museo Carlos Cruz Díez",
+        "en": "Museo Carlos Cruz Díez"
+      },
+      "descriptions": {
+        "es": null,
+        "en": "Modern art museum in Caracas, Venezuela"
+      },
+      "aliases": {
+        "es": [
+          "Museo Carlos Cruz Diez"
+        ],
+        "en": [
+          "Museo Carlos Cruz Diez"
+        ]
+      },
+      "scope_roots": [],
+      "coordinates": [
+        {
+          "latitude": 10.500412462176358,
+          "longitude": -66.90782804645711,
+          "precision": 1e-08,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "value"
+        ],
+        "P571": [
+          "no_statement"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 1406043420,
+      "modified": "2021-04-21T19:46:51Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q1533",
+          "label": "Caracas"
+        }
+      ],
+      "addresses": [],
+      "websites": [],
+      "images": [
+        "Carlos Cruz-Díez Museum, Caracas.jpg"
+      ],
+      "inception": [],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q6033230",
+      "labels": {
+        "es": "Museo Casa de los Celis",
+        "en": null
+      },
+      "descriptions": {
+        "es": "museo en Venezuela",
+        "en": null
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [
+        {
+          "latitude": 10.180111111111112,
+          "longitude": -68.0075,
+          "precision": 2.777777777777778e-05,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "no_statement"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "value"
+        ],
+        "P571": [
+          "no_statement"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 2403240902,
+      "modified": "2025-09-10T16:12:48Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [],
+      "addresses": [],
+      "websites": [],
+      "images": [
+        "CasadelosCelisValencia.JPG"
+      ],
+      "inception": [],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q6033287",
+      "labels": {
+        "es": "Museo Diocesano de Coro Lucas Guillermo Castillo",
+        "en": "Museo Diocesano Monseñor Lucas Guillermo Castillo"
+      },
+      "descriptions": {
+        "es": null,
+        "en": null
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "value"
+        ],
+        "P571": [
+          "no_statement"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "no_statement"
+        ]
+      },
+      "revision_id": 2242748498,
+      "modified": "2024-09-03T12:52:00Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q92755865",
+          "label": "museo religioso"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q1910828",
+          "label": "Municipio Miranda"
+        }
+      ],
+      "addresses": [],
+      "websites": [],
+      "images": [
+        "Iglesia de San Francisco de Coro y Casa Campuzano Polanco.jpg"
+      ],
+      "inception": [],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q6033506",
+      "labels": {
+        "es": "Museo Mateo Manaure",
+        "en": null
+      },
+      "descriptions": {
+        "es": null,
+        "en": null
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "no_statement"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "value"
+        ],
+        "P571": [
+          "value"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "no_statement"
+        ]
+      },
+      "revision_id": 2015382526,
+      "modified": "2023-11-21T17:07:21Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [],
+      "addresses": [],
+      "websites": [],
+      "images": [
+        "Museo Mateo Manaure.jpg"
+      ],
+      "inception": [
+        {
+          "time": "+2008-11-19T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 11,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      ],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q6033820",
+      "labels": {
+        "es": "Museo de Antropología e Historia de Maracay",
+        "en": "Museo de Antropología de Maracay"
+      },
+      "descriptions": {
+        "es": "Museo en Maracay",
+        "en": null
+      },
+      "aliases": {
+        "es": [
+          "Museo de Antropologia e Historia de Maracay"
+        ],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "no_statement"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "value"
+        ],
+        "P571": [
+          "no_statement"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "no_statement"
+        ]
+      },
+      "revision_id": 1595042085,
+      "modified": "2022-03-15T14:53:13Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [],
+      "addresses": [],
+      "websites": [],
+      "images": [
+        "Museo antropologia mcy.jpg"
+      ],
+      "inception": [],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q6033823",
+      "labels": {
+        "es": "Museo de Anzoátegui",
+        "en": "Museo de Anzoátegui"
+      },
+      "descriptions": {
+        "es": null,
+        "en": null
+      },
+      "aliases": {
+        "es": [
+          "Museo de Anzoategui"
+        ],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [
+        {
+          "latitude": 10.13375,
+          "longitude": -64.68394444444445,
+          "precision": 2.777777777777778e-05,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "no_statement"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "no_statement"
+        ],
+        "P571": [
+          "no_statement"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 2452261042,
+      "modified": "2026-01-07T00:11:45Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [],
+      "addresses": [],
+      "websites": [],
+      "images": [],
+      "inception": [],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q6033872",
+      "labels": {
+        "es": "Museo de Arte Contemporáneo del Zulia",
+        "en": "Zulian Museum of Contemporary Art"
+      },
+      "descriptions": {
+        "es": null,
+        "en": "national historical monument of Venezuela in Maracaibo"
+      },
+      "aliases": {
+        "es": [
+          "Museo de Arte Contemporaneo del Zulia"
+        ],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [
+        {
+          "latitude": 10.6767288,
+          "longitude": -71.632404300009,
+          "precision": 1e-07,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "value"
+        ],
+        "P571": [
+          "no_statement"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 2407760862,
+      "modified": "2025-09-20T21:22:09Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q207694",
+          "label": "museo de arte"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q43269",
+          "label": "Zulia"
+        }
+      ],
+      "addresses": [],
+      "websites": [],
+      "images": [
+        "Museo de Arte Contemporaneo del Zulia.jpg"
+      ],
+      "inception": [],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q6034209",
+      "labels": {
+        "es": "Museo de la Ciudad (Calabozo)",
+        "en": null
+      },
+      "descriptions": {
+        "es": null,
+        "en": null
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "no_statement"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "no_statement"
+        ],
+        "P571": [
+          "value"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "no_statement"
+        ]
+      },
+      "revision_id": 1371382148,
+      "modified": "2021-02-27T10:19:58Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [],
+      "addresses": [],
+      "websites": [],
+      "images": [],
+      "inception": [
+        {
+          "time": "+2004-07-23T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 11,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      ],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q6062000",
+      "labels": {
+        "es": "Parque Arqueológico Piedra Pintada",
+        "en": "Parque arqueológico Piedra Pintada"
+      },
+      "descriptions": {
+        "es": null,
+        "en": "park in Venezuela"
+      },
+      "aliases": {
+        "es": [
+          "Parque Arqueologico Piedra Pintada"
+        ],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [
+        {
+          "latitude": 10.301,
+          "longitude": -67.887,
+          "precision": 1e-08,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "no_statement"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "no_statement"
+        ],
+        "P571": [
+          "no_statement"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 2555789891,
+      "modified": "2026-10-11T05:17:42Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q3363945",
+          "label": "parque arqueológico"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [],
+      "addresses": [],
+      "websites": [],
+      "images": [],
+      "inception": [],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q6188666",
+      "labels": {
+        "es": "Museo de Arte Moderno Jesús Soto",
+        "en": "Jesús Soto Museum of Modern Art"
+      },
+      "descriptions": {
+        "es": null,
+        "en": "museum of modern art in Ciudad Bolívar, Venezuela"
+      },
+      "aliases": {
+        "es": [
+          "Museo Jesús Soto",
+          "Museo de Arte Moderno Jesus Soto",
+          "Museo Jesus Soto"
+        ],
+        "en": [
+          "Jesus Soto Museum of Modern Art"
+        ]
+      },
+      "scope_roots": [],
+      "coordinates": [
+        {
+          "latitude": 8.1325,
+          "longitude": -63.536944444444444,
+          "precision": 0.0002777777777777778,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "value"
+        ],
+        "P18": [
+          "value"
+        ],
+        "P571": [
+          "value"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 2549851432,
+      "modified": "2026-09-27T01:57:58Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q207694",
+          "label": "museo de arte"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q26906",
+          "label": "Ciudad Bolívar"
+        }
+      ],
+      "addresses": [],
+      "websites": [
+        "https://www.venezuelatuya.com/guayana/soto.htm"
+      ],
+      "images": [
+        "Jesús Soto Museum of Modern Art facade.jpg"
+      ],
+      "inception": [
+        {
+          "time": "+1973-01-01T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 9,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      ],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q6940526",
+      "labels": {
+        "es": null,
+        "en": "Museo de Arte Acarigua-Araure"
+      },
+      "descriptions": {
+        "es": null,
+        "en": "art gallery in Venezuela"
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [
+        {
+          "latitude": 9.56214,
+          "longitude": -69.21481,
+          "precision": 2.7777777777777776e-07,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "no_statement"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "value"
+        ],
+        "P18": [
+          "value"
+        ],
+        "P571": [
+          "no_statement"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 2242576437,
+      "modified": "2024-09-03T04:39:35Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [],
+      "addresses": [],
+      "websites": [
+        "http://www.museoaaa.org"
+      ],
+      "images": [
+        "Museo de Arte Acarigua-Araure.JPG"
+      ],
+      "inception": [],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q73717610",
+      "labels": {
+        "es": "Salón de la Fama del Deporte Venezolano",
+        "en": "Salón de la Fama del Deporte Venezolano"
+      },
+      "descriptions": {
+        "es": null,
+        "en": null
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "no_statement"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "no_statement"
+        ],
+        "P571": [
+          "value"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "no_statement"
+        ]
+      },
+      "revision_id": 2140584897,
+      "modified": "2024-04-29T23:02:16Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q42245028",
+          "label": "Salón de la Fama del Deporte"
+        },
+        {
+          "qid": "Q17000324",
+          "label": "museo del deporte"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [],
+      "addresses": [],
+      "websites": [],
+      "images": [],
+      "inception": [
+        {
+          "time": "+1971-00-00T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 9,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      ],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    },
+    {
+      "qid": "Q87603947",
+      "labels": {
+        "es": "Museo de Arte Afroamericano de Caracas",
+        "en": "Afro-American Art museum in Caracas"
+      },
+      "descriptions": {
+        "es": "museo afro americano",
+        "en": "Afro American museum in Caracas, Venezuela"
+      },
+      "aliases": {
+        "es": [],
+        "en": [
+          "Museo de Arte Afroamericano"
+        ]
+      },
+      "scope_roots": [],
+      "coordinates": [
+        {
+          "latitude": 10.5138366,
+          "longitude": -66.8946898,
+          "precision": 1e-07,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "value"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "no_statement"
+        ],
+        "P571": [
+          "no_statement"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 1634510541,
+      "modified": "2022-05-08T10:12:23Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q717",
+      "types": [
+        {
+          "qid": "Q54934129",
+          "label": "museo afro-americano"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q717",
+          "label": "Venezuela"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q1533",
+          "label": "Caracas"
+        }
+      ],
+      "addresses": [
+        {
+          "text": "Avenida Occidente, Caracas 1011",
+          "language": "es"
+        }
+      ],
+      "websites": [],
+      "images": [],
+      "inception": [],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "declared"
+    }
+  ],
+  "counts": {
+    "total": 61,
+    "scientific": 7,
+    "with_coordinates": 34,
+    "without_coordinates": 27,
+    "generic_candidates": 36
+  },
+  "wdqs_links": {
+    "table": "https://query.wikidata.org/#%23defaultView%3ATable%0APREFIX%20wd%3A%20%3Chttp%3A%2F%2Fwww.wikidata.org%2Fentity%2F%3E%0APREFIX%20wdt%3A%20%3Chttp%3A%2F%2Fwww.wikidata.org%2Fprop%2Fdirect%2F%3E%0APREFIX%20wikibase%3A%20%3Chttp%3A%2F%2Fwikiba.se%2Fontology%23%3E%0APREFIX%20bd%3A%20%3Chttp%3A%2F%2Fwww.bigdata.com%2Frdf%23%3E%0ASELECT%20DISTINCT%20%3Fitem%20%3FitemLabel%20%3Ftype%20%3FtypeLabel%20%3Froot%20%3Fcoord%20WHERE%20%7B%0A%20%20VALUES%20%3Froot%20%7B%20wd%3AQ588140%20wd%3AQ148319%20%7D%0A%20%20%3Fitem%20wdt%3AP31%20%3Ftype%20.%0A%20%20%3Ftype%20wdt%3AP279%2A%20%3Froot%20.%0A%20%20%7B%20%3Fitem%20wdt%3AP17%20wd%3AQ717%20%7D%0A%20%20UNION%20%7B%20%3Fitem%20wdt%3AP131%2B%2Fwdt%3AP17%20wd%3AQ717%20%7D%0A%20%20OPTIONAL%20%7B%20%3Fitem%20wdt%3AP625%20%3Fcoord%20%7D%0A%20%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22es%2Cen%22.%20%7D%0A%7D%0AORDER%20BY%20%3Fitem%0A",
+    "map": "https://query.wikidata.org/#%23defaultView%3AMap%0APREFIX%20wd%3A%20%3Chttp%3A%2F%2Fwww.wikidata.org%2Fentity%2F%3E%0APREFIX%20wdt%3A%20%3Chttp%3A%2F%2Fwww.wikidata.org%2Fprop%2Fdirect%2F%3E%0APREFIX%20wikibase%3A%20%3Chttp%3A%2F%2Fwikiba.se%2Fontology%23%3E%0APREFIX%20bd%3A%20%3Chttp%3A%2F%2Fwww.bigdata.com%2Frdf%23%3E%0ASELECT%20DISTINCT%20%3Fitem%20%3FitemLabel%20%3Ftype%20%3FtypeLabel%20%3Froot%20%3Fcoord%20WHERE%20%7B%0A%20%20VALUES%20%3Froot%20%7B%20wd%3AQ588140%20wd%3AQ148319%20%7D%0A%20%20%3Fitem%20wdt%3AP31%20%3Ftype%20.%0A%20%20%3Ftype%20wdt%3AP279%2A%20%3Froot%20.%0A%20%20%7B%20%3Fitem%20wdt%3AP17%20wd%3AQ717%20%7D%0A%20%20UNION%20%7B%20%3Fitem%20wdt%3AP131%2B%2Fwdt%3AP17%20wd%3AQ717%20%7D%0A%20%20OPTIONAL%20%7B%20%3Fitem%20wdt%3AP625%20%3Fcoord%20%7D%0A%20%20SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22es%2Cen%22.%20%7D%0A%7D%0AORDER%20BY%20%3Fitem%0A"
+  },
+  "type_counts": [
+    {
+      "qid": "Q1970365",
+      "label": "museo de historia natural",
+      "count": 3
+    },
+    {
+      "qid": "Q26959059",
+      "label": "museo zoológico",
+      "count": 2
+    },
+    {
+      "qid": "Q4828724",
+      "label": "museo de aviación",
+      "count": 1
+    },
+    {
+      "qid": "Q588140",
+      "label": "museo científico",
+      "count": 1
+    }
+  ]
+}

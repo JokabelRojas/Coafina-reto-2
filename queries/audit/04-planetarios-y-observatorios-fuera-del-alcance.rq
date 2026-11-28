@@ -1,0 +1,13 @@
+# Mapa Vivo · Auditoría 04 — Planetarios y observatorios fuera de la consulta
+# Fichas cuyo nombre indica planetario u observatorio astronómico pero que no son
+# instancia de planetario (Q148319). Ejemplo hallado: Planetario Humboldt (Q3791776),
+# registrado solo como «bien cultural».
+SELECT DISTINCT ?item ?itemLabel ?countryLabel (GROUP_CONCAT(DISTINCT ?tl; separator="; ") AS ?tipos) WHERE {
+  VALUES ?country { wd:Q736 wd:Q419 wd:Q717 }
+  ?item wdt:P17 ?country ; rdfs:label ?l .
+  FILTER(LANG(?l) IN ("es", "en") && REGEX(LCASE(?l), "planetari|observatorio astron|astronomical observatory"))
+  FILTER NOT EXISTS { ?item wdt:P31/wdt:P279* wd:Q148319 }
+  OPTIONAL { ?item wdt:P31 ?t . ?t rdfs:label ?tl FILTER(LANG(?tl) = "es") }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "es,en". }
+}
+GROUP BY ?item ?itemLabel ?countryLabel

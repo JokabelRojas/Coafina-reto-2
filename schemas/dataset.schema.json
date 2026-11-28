@@ -1,0 +1,13 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"Wikidata snapshot v1", "type":"object",
+  "required":["schema_version","dataset_id","generated_at","country_qid","source","license","manifest_path","records","counts","wdqs_links","type_counts"],
+  "properties": {
+    "schema_version":{"const":"1.0"},"dataset_id":{"type":"string"},"generated_at":{"type":"string","format":"date-time"},
+    "country_qid":{"type":"string","pattern":"^Q[1-9][0-9]*$"},"source":{"const":"Wikidata"},"license":{"const":"CC0-1.0"},
+    "manifest_path":{"type":"string"},"records":{"type":"array","items":{"$ref":"institution.schema.json"}},
+    "counts":{"type":"object","required":["total","scientific","with_coordinates","without_coordinates","generic_candidates"],"additionalProperties":{"type":"integer","minimum":0}},
+    "wdqs_links":{"type":"object","required":["map","table"],"properties":{"map":{"type":"string","format":"uri"},"table":{"type":"string","format":"uri"}}},
+    "type_counts":{"type":"array","items":{"type":"object","required":["qid","label","count"],"properties":{"qid":{"type":"string"},"label":{"type":"string"},"count":{"type":"integer","minimum":0}}}}
+  }
+}

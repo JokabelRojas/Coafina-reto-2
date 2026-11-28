@@ -1,0 +1,68 @@
+{
+  "head" : {
+    "vars" : [ "type", "typeLabel", "count" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "type" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1970365"
+      },
+      "count" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "3"
+      },
+      "typeLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo de historia natural"
+      }
+    }, {
+      "type" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q26959059"
+      },
+      "count" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "2"
+      },
+      "typeLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo zoológico"
+      }
+    }, {
+      "type" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4828724"
+      },
+      "count" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1"
+      },
+      "typeLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo de aviación"
+      }
+    }, {
+      "type" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "count" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+        "type" : "literal",
+        "value" : "1"
+      },
+      "typeLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo científico"
+      }
+    } ]
+  }
+}

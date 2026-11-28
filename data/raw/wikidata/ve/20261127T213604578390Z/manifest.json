@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "dataset_id": "ve-20261127T213604578390Z",
+  "country_qid": "Q717",
+  "started_at": "2026-11-27T21:36:04.578783+00:00",
+  "endpoint": "https://query.wikidata.org/sparql",
+  "status": "success",
+  "finished_at": "2026-11-27T21:36:15.605483+00:00",
+  "counts": {
+    "total": 61,
+    "scientific": 7,
+    "with_coordinates": 34,
+    "without_coordinates": 27,
+    "generic_candidates": 36
+  },
+  "requests": [
+    {
+      "name": "scientific-table",
+      "url": "https://query.wikidata.org/sparql?query=%23defaultView%3ATable%0APREFIX+wd%3A+%3Chttp%3A%2F%2Fwww.wikidata.org%2Fentity%2F%3E%0APREFIX+wdt%3A+%3Chttp%3A%2F%2Fwww.wikidata.org%2Fprop%2Fdirect%2F%3E%0APREFIX+wikibase%3A+%3Chttp%3A%2F%2Fwikiba.se%2Fontology%23%3E%0APREFIX+bd%3A+%3Chttp%3A%2F%2Fwww.bigdata.com%2Frdf%23%3E%0ASELECT+DISTINCT+%3Fitem+%3FitemLabel+%3Ftype+%3FtypeLabel+%3Froot+%3Fcoord+WHERE+%7B%0A++VALUES+%3Froot+%7B+wd%3AQ588140+wd%3AQ148319+%7D%0A++%3Fitem+wdt%3AP31+%3Ftype+.%0A++%3Ftype+wdt%3AP279%2A+%3Froot+.%0A++%7B+%3Fitem+wdt%3AP17+wd%3AQ717+%7D%0A++UNION+%7B+%3Fitem+wdt%3AP131%2B%2Fwdt%3AP17+wd%3AQ717+%7D%0A++OPTIONAL+%7B+%3Fitem+wdt%3AP625+%3Fcoord+%7D%0A++SERVICE+wikibase%3Alabel+%7B+bd%3AserviceParam+wikibase%3Alanguage+%22es%2Cen%22.+%7D%0A%7D%0AORDER+BY+%3Fitem%0A&format=json",
+      "retrieved_at": "2026-11-27T21:36:04.925418+00:00",
+      "sha256": "ae764e6626758d5e1520200ee73ec4a6d74c688931d2af264fd870ddf9084662"
+    },
+    {
+      "name": "museum-inventory",
+      "url": "https://query.wikidata.org/sparql?query=%23+Inventario+de+investigaci%C3%B3n%3A+no+todos+estos+museos+son+cient%C3%ADficos.%0APREFIX+wd%3A+%3Chttp%3A%2F%2Fwww.wikidata.org%2Fentity%2F%3E%0APREFIX+wdt%3A+%3Chttp%3A%2F%2Fwww.wikidata.org%2Fprop%2Fdirect%2F%3E%0APREFIX+wikibase%3A+%3Chttp%3A%2F%2Fwikiba.se%2Fontology%23%3E%0APREFIX+bd%3A+%3Chttp%3A%2F%2Fwww.bigdata.com%2Frdf%23%3E%0ASELECT+DISTINCT+%3Fitem+%3FitemLabel+%3Ftype+%3FtypeLabel+%3Fcoord+WHERE+%7B%0A++%3Fitem+wdt%3AP31+%3Ftype+.%0A++%3Ftype+wdt%3AP279%2A+wd%3AQ33506+.%0A++%7B+%3Fitem+wdt%3AP17+wd%3AQ717+%7D%0A++UNION+%7B+%3Fitem+wdt%3AP131%2B%2Fwdt%3AP17+wd%3AQ717+%7D%0A++OPTIONAL+%7B+%3Fitem+wdt%3AP625+%3Fcoord+%7D%0A++SERVICE+wikibase%3Alabel+%7B+bd%3AserviceParam+wikibase%3Alanguage+%22es%2Cen%22.+%7D%0A%7D%0AORDER+BY+%3Fitem%0A&format=json",
+      "retrieved_at": "2026-11-27T21:36:06.260334+00:00",
+      "sha256": "e5565ddb29ded8ded089d4e085829e7aef6d57f8803e091c808b65c244be2920"
+    },
+    {
+      "name": "generic-museums",
+      "url": "https://query.wikidata.org/sparql?query=%23+Candidatos+para+revisi%C3%B3n%2C+nunca+clasificaci%C3%B3n+cient%C3%ADfica+autom%C3%A1tica.%0APREFIX+wd%3A+%3Chttp%3A%2F%2Fwww.wikidata.org%2Fentity%2F%3E%0APREFIX+wdt%3A+%3Chttp%3A%2F%2Fwww.wikidata.org%2Fprop%2Fdirect%2F%3E%0APREFIX+wikibase%3A+%3Chttp%3A%2F%2Fwikiba.se%2Fontology%23%3E%0APREFIX+bd%3A+%3Chttp%3A%2F%2Fwww.bigdata.com%2Frdf%23%3E%0ASELECT+DISTINCT+%3Fitem+%3FitemLabel+%3Ftype+%3FtypeLabel+%3Fcoord+WHERE+%7B%0A++%3Fitem+wdt%3AP31+wd%3AQ33506+.%0A++%7B+%3Fitem+wdt%3AP17+wd%3AQ717+%7D%0A++UNION+%7B+%3Fitem+wdt%3AP131%2B%2Fwdt%3AP17+wd%3AQ717+%7D%0A++FILTER+NOT+EXISTS+%7B%0A++++VALUES+%3Froot+%7B+wd%3AQ588140+wd%3AQ148319+%7D%0A++++%3Fitem+wdt%3AP31%2Fwdt%3AP279%2A+%3Froot+.%0A++%7D%0A++OPTIONAL+%7B+%3Fitem+wdt%3AP31+%3Ftype+%7D%0A++OPTIONAL+%7B+%3Fitem+wdt%3AP625+%3Fcoord+%7D%0A++SERVICE+wikibase%3Alabel+%7B+bd%3AserviceParam+wikibase%3Alanguage+%22es%2Cen%22.+%7D%0A%7D%0AORDER+BY+%3Fitem%0A&format=json",
+      "retrieved_at": "2026-11-27T21:36:07.421886+00:00",
+      "sha256": "8b298e176130671d36e40e8f71be1df6f438e1e3603e94edbb152713b4bdf6bf"
+    },
+    {
+      "name": "counts-by-type",
+      "url": "https://query.wikidata.org/sparql?query=PREFIX+wd%3A+%3Chttp%3A%2F%2Fwww.wikidata.org%2Fentity%2F%3E%0APREFIX+wdt%3A+%3Chttp%3A%2F%2Fwww.wikidata.org%2Fprop%2Fdirect%2F%3E%0APREFIX+wikibase%3A+%3Chttp%3A%2F%2Fwikiba.se%2Fontology%23%3E%0APREFIX+bd%3A+%3Chttp%3A%2F%2Fwww.bigdata.com%2Frdf%23%3E%0ASELECT+%3Ftype+%3FtypeLabel+%3Fcount+WHERE+%7B%0A++%7B+SELECT+%3Ftype+%28COUNT%28DISTINCT+%3Fitem%29+AS+%3Fcount%29+WHERE+%7B%0A++%23+Cohorte+cient%C3%ADfica+seleccionada+por+scientific-table.rq+para+Q717.%0A++%23+El+extractor+inserta+QID+reales%3B+no+se+consulta+todo+el+grafo+al+contar.%0A++VALUES+%3Fitem+%7B+wd%3AQ134880477+wd%3AQ140247757+wd%3AQ1876154+wd%3AQ22110634+wd%3AQ3816296+wd%3AQ47164669+wd%3AQ54387174+%7D%0A++VALUES+%3Froot+%7B+wd%3AQ588140+wd%3AQ148319+%7D%0A++%3Fitem+wdt%3AP31+%3Ftype+.%0A++%3Ftype+wdt%3AP279%2A+%3Froot+.%0A++%7D+GROUP+BY+%3Ftype+%7D%0A++SERVICE+wikibase%3Alabel+%7B+bd%3AserviceParam+wikibase%3Alanguage+%22es%2Cen%22.+%7D%0A%7D%0AORDER+BY+DESC%28%3Fcount%29%0A&format=json",
+      "retrieved_at": "2026-11-27T21:36:09.248085+00:00",
+      "sha256": "67d9dd76daeed113e7386294e96b7b538a9735868f82366d83d9ad6e35cf992c"
+    },
+    {
+      "name": "classifications",
+      "url": "https://query.wikidata.org/sparql?query=PREFIX+wd%3A+%3Chttp%3A%2F%2Fwww.wikidata.org%2Fentity%2F%3E%0APREFIX+wdt%3A+%3Chttp%3A%2F%2Fwww.wikidata.org%2Fprop%2Fdirect%2F%3E%0APREFIX+wikibase%3A+%3Chttp%3A%2F%2Fwikiba.se%2Fontology%23%3E%0APREFIX+bd%3A+%3Chttp%3A%2F%2Fwww.bigdata.com%2Frdf%23%3E%0ASELECT+DISTINCT+%3Fclass+%3FclassLabel+%3Froot+%3Fparent+WHERE+%7B%0A++VALUES+%3Froot+%7B+wd%3AQ588140+wd%3AQ148319+%7D%0A++%3Fclass+wdt%3AP279%2A+%3Froot+.%0A++OPTIONAL+%7B+%3Fclass+wdt%3AP279+%3Fparent+%7D%0A++SERVICE+wikibase%3Alabel+%7B+bd%3AserviceParam+wikibase%3Alanguage+%22es%2Cen%22.+%7D%0A%7D%0A&format=json",
+      "retrieved_at": "2026-11-27T21:36:09.882852+00:00",
+      "sha256": "26fe59174754106d0974d5b6747a026700f035bf0a55cb87075a9cc3e3f994a6"
+    },
+    {
+      "name": "institutions-000",
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q106150017%7CQ109476388%7CQ112859116%7CQ116766598%7CQ117310347%7CQ134880477%7CQ137685071%7CQ138868303%7CQ140106561%7CQ140247757%7CQ16491682%7CQ16494152%7CQ18417000%7CQ1876154%7CQ19368118%7CQ212281%7CQ21501387%7CQ2184071%7CQ22110634%7CQ2410611%7CQ24289299%7CQ25410785%7CQ25858365%7CQ2630111%7CQ26308703%7CQ2920273%7CQ2944069%7CQ3816296%7CQ42901046%7CQ42978223%7CQ43008193%7CQ43017476%7CQ43018773%7CQ47067496%7CQ47151399%7CQ47164669%7CQ48785036%7CQ5037563%7CQ51077695%7CQ54387174&format=json&languages=es%7Cen&props=labels%7Cdescriptions%7Caliases%7Cclaims%7Cinfo",
+      "retrieved_at": "2026-11-27T21:36:11.552523+00:00",
+      "sha256": "c3e494b91543dfcdaa034560b77d28e58fd89ea4b26af28db72fd0b587cc9f03"
+    },
+    {
+      "name": "institutions-001",
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q54826223%7CQ55452107%7CQ56318322%7CQ5761575%7CQ5769657%7CQ5798249%7CQ6033159%7CQ6033185%7CQ6033193%7CQ6033230%7CQ6033287%7CQ6033506%7CQ6033820%7CQ6033823%7CQ6033872%7CQ6034209%7CQ6062000%7CQ6188666%7CQ6940526%7CQ73717610%7CQ87603947&format=json&languages=es%7Cen&props=labels%7Cdescriptions%7Caliases%7Cclaims%7Cinfo",
+      "retrieved_at": "2026-11-27T21:36:12.521231+00:00",
+      "sha256": "b54251834e994bcd36631c0652e7d555bc3d303bd4bc54556440e9d852bdb3e6"
+    },
+    {
+      "name": "related-000",
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q1053005%7CQ108860927%7CQ1329623%7CQ1352795%7CQ1399147%7CQ1533%7CQ1570262%7CQ1575307%7CQ165582%7CQ167346%7CQ16735822%7CQ17000324%7CQ17431399%7CQ1910828%7CQ191186%7CQ1970365%7CQ2029662%7CQ2065736%7CQ207694%7CQ2145117%7CQ23551%7CQ2413769%7CQ2421221%7CQ24354%7CQ2435584%7CQ2674191%7CQ26906%7CQ26959059%7CQ2772772%7CQ3007399%7CQ319476%7CQ3196771%7CQ333928%7CQ33506%7CQ3363945%7CQ34627%7CQ35112127%7CQ374734%7CQ41144%7CQ41176&format=json&languages=es%7Cen&props=labels%7Cdescriptions%7Caliases%7Cclaims%7Cinfo",
+      "retrieved_at": "2026-11-27T21:36:14.260067+00:00",
+      "sha256": "01b9dfada3c9b3a1f35b5dcebdf72c0704a01262c3c8d6a258a652f671170c4a"
+    },
+    {
+      "name": "related-001",
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q41253%7CQ42245028%7CQ43229%7CQ43269%7CQ4828724%7CQ492791%7CQ540330%7CQ54934129%7CQ588140%7CQ6063325%7CQ6063540%7CQ6063618%7CQ695623%7CQ7075%7CQ717%7CQ82604%7CQ887222%7CQ911059%7CQ92755865&format=json&languages=es%7Cen&props=labels%7Cdescriptions%7Caliases%7Cclaims%7Cinfo",
+      "retrieved_at": "2026-11-27T21:36:15.603047+00:00",
+      "sha256": "ffa06fec4ea40ff685c6f7f94da7d36f0fd83f8a57bb5a83b00e19f28c7724f3"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "verified_at": "2026-11-27T21:41:41.209402+00:00",
+  "raw_directory": "data/raw/identifiers/20261127T214140428614Z",
+  "requests": [
+    {
+      "name": "identifiers",
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q736%7CQ717%7CQ419%7CQ33506%7CQ588140%7CQ148319%7CP31%7CP279%7CP17%7CP131%7CP625%7CP6375%7CP856%7CP18&format=json&languages=en%7Ces&props=labels%7Cdatatype%7Cinfo",
+      "retrieved_at": "2026-11-27T21:41:41.209331+00:00",
+      "sha256": "0e71c9399787b7f95717b80a2510b7875beea70bd7afdb9f242aaf24a74740fb"
+    }
+  ],
+  "checks": [
+    {
+      "id": "Q736",
+      "expected_en": "Ecuador",
+      "observed_en": "Ecuador",
+      "match": true,
+      "datatype": null,
+      "revision_id": 2575354936
+    },
+    {
+      "id": "Q717",
+      "expected_en": "Venezuela",
+      "observed_en": "Venezuela",
+      "match": true,
+      "datatype": null,
+      "revision_id": 2575562587
+    },
+    {
+      "id": "Q419",
+      "expected_en": "Peru",
+      "observed_en": "Peru",
+      "match": true,
+      "datatype": null,
+      "revision_id": 2575370181
+    },
+    {
+      "id": "Q33506",
+      "expected_en": "museum",
+      "observed_en": "museum",
+      "match": true,
+      "datatype": null,
+      "revision_id": 2573562632
+    },
+    {
+      "id": "Q588140",
+      "expected_en": "science museum",
+      "observed_en": "science museum",
+      "match": true,
+      "datatype": null,
+      "revision_id": 2574555905
+    },
+    {
+      "id": "Q148319",
+      "expected_en": "planetarium",
+      "observed_en": "planetarium",
+      "match": true,
+      "datatype": null,
+      "revision_id": 2549095939
+    },
+    {
+      "id": "P31",
+      "expected_en": "instance of",
+      "observed_en": "instance of",
+      "match": true,
+      "datatype": "wikibase-item",
+      "revision_id": 2574860006
+    },
+    {
+      "id": "P279",
+      "expected_en": "subclass of",
+      "observed_en": "subclass of",
+      "match": true,
+      "datatype": "wikibase-item",
+      "revision_id": 2575501432
+    },
+    {
+      "id": "P17",
+      "expected_en": "country",
+      "observed_en": "country",
+      "match": true,
+      "datatype": "wikibase-item",
+      "revision_id": 2570742513
+    },
+    {
+      "id": "P131",
+      "expected_en": "located in the administrative territorial entity",
+      "observed_en": "located in the administrative territorial entity",
+      "match": true,
+      "datatype": "wikibase-item",
+      "revision_id": 2572388407
+    },
+    {
+      "id": "P625",
+      "expected_en": "coordinate location",
+      "observed_en": "coordinate location",
+      "match": true,
+      "datatype": "globe-coordinate",
+      "revision_id": 2570361725
+    },
+    {
+      "id": "P6375",
+      "expected_en": "street address",
+      "observed_en": "street address",
+      "match": true,
+      "datatype": "monolingualtext",
+      "revision_id": 2546800726
+    },
+    {
+      "id": "P856",
+      "expected_en": "official website",
+      "observed_en": "official website",
+      "match": true,
+      "datatype": "url",
+      "revision_id": 2566226455
+    },
+    {
+      "id": "P18",
+      "expected_en": "image",
+      "observed_en": "image",
+      "match": true,
+      "datatype": "commonsMedia",
+      "revision_id": 2573212516
+    }
+  ]
+}

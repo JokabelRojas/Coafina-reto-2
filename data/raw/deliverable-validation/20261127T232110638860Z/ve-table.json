@@ -1,0 +1,189 @@
+{
+  "head" : {
+    "vars" : [ "item", "itemLabel", "type", "typeLabel", "root", "coord" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q134880477"
+      },
+      "itemLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Museo de Zoología de la Universidad de Carabobo"
+      },
+      "type" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q26959059"
+      },
+      "typeLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo zoológico"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q140247757"
+      },
+      "itemLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Museo de Ciencias Naturais de Caracas"
+      },
+      "type" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1970365"
+      },
+      "typeLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo de historia natural"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1876154"
+      },
+      "itemLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Museo de Ciencias de Caracas"
+      },
+      "type" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1970365"
+      },
+      "typeLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo de historia natural"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "coord" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-66.897472222 10.500027777)"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q22110634"
+      },
+      "itemLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Museo del Instituto de Zoología Agrícola"
+      },
+      "type" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q26959059"
+      },
+      "typeLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo zoológico"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3816296"
+      },
+      "itemLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Museo Aeronáutico Cnel. (AV) \"Luis Hernán Paredes\""
+      },
+      "type" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4828724"
+      },
+      "typeLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo de aviación"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "coord" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-67.594444444 10.252638888)"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q47164669"
+      },
+      "itemLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Museo de Historia Natural La Salle"
+      },
+      "type" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1970365"
+      },
+      "typeLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo de historia natural"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "coord" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-66.883983333 10.512219444)"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q54387174"
+      },
+      "itemLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Colección Ornitológica William Phelps"
+      },
+      "type" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "typeLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo científico"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "coord" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-66.874416666 10.492694444)"
+      }
+    } ]
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "inspected_at": "2026-11-27T21:41:45.621516+00:00",
+  "content_reviewed": false,
+  "redistribution_license": "not-verified",
+  "files": [
+    {
+      "name": "museos_ecuador_2019.xlsx",
+      "available": true,
+      "bytes": 41152,
+      "sha256": "8d7db49a4945dc18046c9cdcb6653fb032d4c289b88fe17def4373f37a2eb4ef",
+      "sheets": [
+        {
+          "name": "Museos Ecuador",
+          "max_rows": null,
+          "max_columns": null,
+          "observed_columns": 29,
+          "nonempty_rows": 176,
+          "data_rows_assuming_first_row_header": 175,
+          "headers": [
+            "ID interno",
+            "Nombre oficial",
+            "Clasificación original",
+            "País",
+            "Provincia o estado",
+            "Cantón o municipio",
+            "Ciudad",
+            "Dirección",
+            "Latitud",
+            "Longitud",
+            "Descripción",
+            "Temática",
+            "Tipo de colecciones",
+            "Página web",
+            "Fecha de fundación",
+            "Horarios",
+            "Fuente",
+            "Autor de la fuente",
+            "Año de publicación",
+            "Página del PDF",
+            "Observaciones",
+            "QID de la institución",
+            "Clasificación Wikidata actual",
+            "QID de clasificación actual",
+            "Clasificación Wikidata propuesta",
+            "QID de clasificación propuesta",
+            "Relevancia para el reto",
+            "Estado de verificación",
+            "Justificación"
+          ]
+        },
+        {
+          "name": "Control y notas",
+          "max_rows": null,
+          "max_columns": null,
+          "observed_columns": 2,
+          "nonempty_rows": 16,
+          "data_rows_assuming_first_row_header": 15,
+          "headers": [
+            "Control de extracción",
+            "Resultado"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "directorio-nacional-de-museos-2019-ecu.pdf",
+      "available": true,
+      "bytes": 5866363,
+      "sha256": "e981fcc8949bb906241775a909ff79ddbf4e8e6dc0aec5cb70514238fc357e37"
+    }
+  ]
+}

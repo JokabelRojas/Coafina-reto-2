@@ -1,0 +1,122 @@
+/* Mapa Vivo taxonomy: colors come from config/taxonomy.json through the --tx variable. */
+.lucide{flex-shrink:0;vertical-align:middle}
+
+/* Chips */
+.tx-chip{--tx:#64748b;display:inline-flex;align-items:center;gap:4px;max-width:100%;padding:2px 8px 2px 6px;border-radius:999px;border:1px solid color-mix(in srgb,var(--tx) 45%,white);background:color-mix(in srgb,var(--tx) 10%,white);color:#1f2933;font-size:.75rem;line-height:1.4;white-space:nowrap}
+.tx-chip .lucide{color:var(--tx)}
+.tx-chip .tx-code{font-weight:700;color:color-mix(in srgb,var(--tx) 75%,black)}
+.tx-chip .tx-name{overflow:hidden;text-overflow:ellipsis}
+.tx-chip .tx-role{font-size:.6875rem;color:#52606d;border-left:1px solid color-mix(in srgb,var(--tx) 35%,white);padding-left:5px;margin-left:2px}
+.tx-chip-small{font-size:.6875rem;padding:1px 6px 1px 4px}
+.tx-compact{display:flex;flex-wrap:wrap;gap:4px;margin:4px 0 2px}
+.tx-more{font-size:.6875rem;color:#52606d;align-self:center}
+.tx-roles{display:flex;flex-wrap:wrap;gap:6px}
+.tx-tags{font-size:.75rem;color:#52606d;margin:8px 0 0}
+.tx-tags span{margin-right:6px}
+
+/* Audit state */
+.tx-audit-tag{display:inline-block;font-size:.6875rem;font-weight:600;padding:2px 7px;border-radius:5px;background:#eef2f1;color:#3d4f4b}
+.tx-audit-tag.official{background:#e3f4e8;color:#14532d}
+.tx-audit-tag.outside{background:#fff1d6;color:#7a4a00}
+.tx-audit-tag.omission{background:#fde8e8;color:#8a1c1c}
+.tx-audit-tag.inventory{background:#edf0f4;color:#3e4c59}
+.record-row{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:3px}
+
+/* Card icon */
+.institution-icon.tx-card-icon{background:color-mix(in srgb,var(--tx) 14%,white);color:var(--tx)}
+.institution-icon.tx-card-icon svg{width:20px;height:20px}
+
+/* Markers: one per institution */
+.museum-marker.tx-marker>span{--tx:#64748b;background:var(--tx)!important;color:#fff!important;rotate:-45deg;transform:none;border:2px solid #fff;display:grid;place-items:center;width:34px;height:34px;border-radius:50% 50% 50% 8px}
+.museum-marker.tx-marker>span:after{display:none}
+.museum-marker.tx-marker>span>svg{rotate:45deg;transform:none;width:18px;height:18px;color:#fff}
+.museum-marker.tx-PL>span{border-radius:50%;box-shadow:0 0 0 3px color-mix(in srgb,var(--tx) 30%,transparent),0 2px 7px #163c3950}
+.museum-marker.tx-MD>span{border-radius:8px}
+.museum-marker.tx-PEND>span{border-style:dashed;border-color:#fff}
+.museum-marker.tx-audit>span{outline:2px dashed #b45309;outline-offset:2px}
+.tx-badge{position:absolute;top:-6px;right:-4px;width:17px;height:17px;border-radius:50%;background:#fff;color:#334155;display:grid;place-items:center;font-style:normal;font-weight:800;font-size:.6875rem;box-shadow:0 1px 3px #0004;border:1px solid #cbd5e1}
+.tx-badge.pending{color:#57534e}
+.tx-badge svg{width:10px;height:10px}
+
+/* Filter tree */
+.tx-filter-details,.tx-stats-details{margin:0 22px 10px;border:1px solid var(--border,#e1e9e6);border-radius:10px;background:#fbfdfc}
+.tx-filter-details>summary,.tx-stats-details>summary{padding:10px 12px;cursor:pointer;font-weight:700;font-size:.875rem;display:flex;gap:6px;align-items:center}
+.tx-filter{padding:0 12px 12px;max-height:46vh;overflow:auto}
+.tx-official{display:flex;gap:8px;align-items:flex-start;padding:8px;border-radius:8px;background:#e9f6ee;border:1px solid #b9e3c7;margin-bottom:8px;font-size:.8125rem;cursor:pointer}
+.tx-official small{display:block;color:#3d5a4c;font-size:.71875rem}
+.tx-mode{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;font-size:.75rem;color:#3e4c59;margin:4px 0 8px}
+.tx-mode>span{font-weight:700}
+.tx-mode label{display:inline-flex;gap:4px;align-items:center;cursor:pointer}
+.tx-tree,.tx-sub{list-style:none;margin:0;padding:0}
+.tx-tree>li{border-left:4px solid var(--tx);padding-left:6px;margin:4px 0}
+.tx-branch-row,.tx-sub li{display:flex;align-items:center;gap:6px;min-height:32px}
+.tx-sub{padding-left:22px}
+.tx-sub li{min-height:28px}
+.tx-check{display:flex;align-items:center;gap:6px;flex:1;font-size:.8125rem;cursor:pointer;line-height:1.3}
+.tx-check input{width:16px;height:16px;accent-color:var(--tx)}
+.tx-check b{color:color-mix(in srgb,var(--tx) 75%,black)}
+.tx-swatch{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:6px;background:var(--tx);color:#fff;flex-shrink:0}
+.tx-swatch.small{width:18px;height:18px;border-radius:5px}
+.tx-count{min-width:26px;text-align:right;font-variant-numeric:tabular-nums;font-size:.75rem;color:#3e4c59;font-weight:600}
+.tx-expand{border:0;background:transparent;width:30px;height:30px;border-radius:6px;cursor:pointer;color:#3e4c59;display:grid;place-items:center}
+.tx-expand:hover{background:#eef2f1}
+.tx-expand[aria-expanded=true] svg{rotate:180deg}
+.tx-note{font-size:.6875rem;color:#52606d;line-height:1.45;margin:8px 0 0}
+#tx-clear{margin-top:8px}
+
+/* Legend on the map */
+.tx-legend{position:absolute;left:22px;bottom:104px;z-index:410;background:#fffffff7;border:1px solid #dce6df;border-radius:11px;box-shadow:0 3px 18px #173c3912;width:430px;max-width:calc(100% - 110px);font-size:.75rem}
+.tx-legend>summary{padding:9px 12px;cursor:pointer;font-weight:700;font-size:.8125rem}
+.tx-legend>div{padding:0 10px 8px}
+.tx-legend-head{margin:0 0 4px;color:#52606d;font-size:.6875rem}
+.tx-legend ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:2px 8px}
+.tx-legend-item{display:flex;align-items:center;gap:7px;width:100%;border:0;background:transparent;border-radius:7px;padding:4px 5px;cursor:pointer;text-align:left;font:inherit;color:#1f2933}
+.tx-legend-item:hover{background:#f1f5f4}
+.tx-legend-item .tx-swatch{width:20px;height:20px}
+.tx-legend-item[aria-pressed=false]{opacity:.5}
+.tx-legend-item[aria-pressed=false] .tx-legend-name{text-decoration:line-through}
+.tx-legend-name{flex:1}
+.tx-legend-note{margin:6px 0 0;color:#52606d;font-size:.6875rem;display:flex;gap:4px;align-items:center}
+
+/* Statistics */
+.tx-stats-details>div{padding:0 12px 12px}
+.tx-stats-total{font-size:.8125rem;margin:0 0 8px}
+.tx-bars{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.tx-bars li{display:grid;grid-template-columns:minmax(0,1.4fr) 1fr 28px;gap:6px;align-items:center;font-size:.71875rem}
+.tx-bar-label{display:flex;gap:4px;align-items:center;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.tx-bar-label .lucide{color:var(--tx)}
+.tx-bar-track{height:9px;background:#eef2f1;border-radius:5px;overflow:hidden}
+.tx-bar{display:block;height:100%;background:var(--tx);border-radius:5px}
+.tx-bar-value{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+
+/* Detail */
+.tx-detail{margin:14px 0;padding:12px;border:1px solid var(--border,#e1e9e6);border-radius:10px;background:#fbfdfc}
+.tx-detail h3{margin-top:0}
+.tx-prov{border-top:1px solid #e6ecea;padding-top:8px;margin-top:8px}
+.tx-prov h4{margin:0 0 6px;font-size:.75rem;text-transform:uppercase;letter-spacing:.04em;color:#3e4c59}
+.tx-prov p{margin:4px 0;font-size:.8125rem}
+
+.tx-check input:focus-visible,.tx-expand:focus-visible,.tx-legend-item:focus-visible,.tx-official input:focus-visible{outline:3px solid #1d4ed8;outline-offset:2px}
+
+@media(max-width:760px){
+  .tx-legend{left:10px;right:auto;bottom:210px;width:min(260px,calc(100% - 70px));max-height:42vh;overflow:auto}
+  .tx-legend-note{display:none}
+  .tx-filter-details,.tx-stats-details{margin:0 14px 10px}
+  .tx-filter{max-height:none}
+  .tx-branch-row,.tx-sub li{min-height:40px}
+  .tx-expand{width:40px;height:40px}
+}
+
+/* The results panel scrolls as a whole so filters never cover the list */
+.results-panel{overflow-y:auto}
+.results-panel>*{flex-shrink:0}
+.results-panel .filters{max-height:none;overflow:visible}
+.results-panel .results-list{flex:none;overflow:visible;min-height:auto}
+.results-panel .results-heading{position:sticky;top:0;z-index:2;background:#fff}
+@media(max-width:760px){.tx-legend ul{grid-template-columns:1fr}}
+.tx-swatch svg,.tx-swatch .lucide{width:64%!important;height:64%!important;color:#fff;stroke:#fff}
+.tx-chip svg{width:1em!important;height:1em!important}
+.tx-bar-label svg{width:12px!important;height:12px!important}
+
+/* Table view: map overlays are hidden so the table stays readable */
+.explorer.table-mode .tx-legend,.explorer.table-mode .map-layers,.explorer.table-mode .map-tools,.explorer.table-mode .map-summary,.explorer.table-mode .area-controls{display:none}

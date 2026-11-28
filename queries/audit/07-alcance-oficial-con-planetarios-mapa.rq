@@ -1,0 +1,12 @@
+#defaultView:Map
+# Mapa Vivo · Alcance oficial del reto: museos de ciencias (y subclases) y
+# planetarios de Ecuador, Perú y Venezuela. Los registros sin coordenadas
+# siguen en la vista de tabla.
+SELECT DISTINCT ?lugar ?lugarLabel ?tipoLabel ?paisLabel ?coord WHERE {
+  VALUES ?pais { wd:Q736 wd:Q419 wd:Q717 }
+  { ?lugar wdt:P31/wdt:P279* wd:Q588140 } UNION { ?lugar wdt:P31/wdt:P279* wd:Q148319 }
+  ?lugar wdt:P17 ?pais .
+  OPTIONAL { ?lugar wdt:P31 ?tipo }
+  OPTIONAL { ?lugar wdt:P625 ?coord }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "es,en". }
+}

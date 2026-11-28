@@ -1,0 +1,2621 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Q105082710:0",
+      "properties": {
+        "qid": "Q105082710",
+        "name": "Museo Transformers",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.9819447,
+          -12.1557838
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q105440954:0",
+      "properties": {
+        "qid": "Q105440954",
+        "name": "Museo del Ejército Contemporáneo Chavín de Huantar",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.007221,
+          -12.1663498
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q105693367:0",
+      "properties": {
+        "qid": "Q105693367",
+        "name": "Museo de Artes y Ciencias Eduardo de Habich",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.04877,
+          -12.02344
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q107184324:0",
+      "properties": {
+        "qid": "Q107184324",
+        "name": "Museo Inkariy",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.99266461111111,
+          -13.317678611111111
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q107212750:0",
+      "properties": {
+        "qid": "Q107212750",
+        "name": "Museo Postal y Filatélico del Perú",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.03117847395237,
+          -12.044536282185044
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q108665142:0",
+      "properties": {
+        "qid": "Q108665142",
+        "name": "Museo Toé",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.1687922,
+          -6.0644463
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q109039698:0",
+      "properties": {
+        "qid": "Q109039698",
+        "name": "Museo de Santos Vera",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.8330304,
+          -6.5026052
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q111084212:0",
+      "properties": {
+        "qid": "Q111084212",
+        "name": "Museo de Sitio Arturo Jiménez Borja",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.93443,
+          -12.04808
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q111085287:0",
+      "properties": {
+        "qid": "Q111085287",
+        "name": "Museo de Sitio Pucllana",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.0333477,
+          -12.1110491
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q111085304:0",
+      "properties": {
+        "qid": "Q111085304",
+        "name": "Museo Regional de Arqueología de Junín",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.2880701,
+          -12.0604431
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q111085313:0",
+      "properties": {
+        "qid": "Q111085313",
+        "name": "Museo de los Pueblos de Paucartambo",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.5959343,
+          -13.3172672
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q111085819:0",
+      "properties": {
+        "qid": "Q111085819",
+        "name": "Museo de Sitio Huallamarca",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.040247,
+          -12.0968304
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q111234533:0",
+      "properties": {
+        "qid": "Q111234533",
+        "name": "Museo del Convento de Santo Domingo del Cusco - Qorikancha",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.9759671,
+          -13.5210213
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q111367421:0",
+      "properties": {
+        "qid": "Q111367421",
+        "name": "Museo de Arte Popular del Instituto Americano de Arte",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.9783396,
+          -13.5182236
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q111367444:0",
+      "properties": {
+        "qid": "Q111367444",
+        "name": "Museo de Sitio Puca Marka",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.9763051,
+          -13.5185315
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q111733579:0",
+      "properties": {
+        "qid": "Q111733579",
+        "name": "Planetario Nacional Peruano Japonés Mutsumi Ishitsuka",
+        "scope_roots": [
+          "Q148319"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.9444,
+          -12.05514
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q112961429:0",
+      "properties": {
+        "qid": "Q112961429",
+        "name": "Museo de Arte Contemporáneo de Cusco",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.97831039464805,
+          -13.518184840747386
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q115653436:0",
+      "properties": {
+        "qid": "Q115653436",
+        "name": "Museo Arqueológico Josefina Ramos de Cox",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.03779355700901,
+          -12.05282695725202
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q12220580:0",
+      "properties": {
+        "qid": "Q12220580",
+        "name": "Sinagoga Sharón",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.05008639820721,
+          -12.09346701730567
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q123438759:0",
+      "properties": {
+        "qid": "Q123438759",
+        "name": "Museo de Sitio Andrés Avelino Cáceres",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.02254611111111,
+          -12.126245
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q123440101:0",
+      "properties": {
+        "qid": "Q123440101",
+        "name": "Museo Casa de La Respuesta",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.9816388888889,
+          -12.132194444444444
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q124966813:0",
+      "properties": {
+        "qid": "Q124966813",
+        "name": "Casa de La Cultura Criolla",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.0368781956418,
+          -12.048030829431651
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q124967140:0",
+      "properties": {
+        "qid": "Q124967140",
+        "name": "Hospital del Espíritu Santo",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.03529755664994,
+          -12.043542016322135
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q125154704:0",
+      "properties": {
+        "qid": "Q125154704",
+        "name": "Museo de Arqueología Catalina Huanca",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.24031,
+          -12.05459
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q128790800:0",
+      "properties": {
+        "qid": "Q128790800",
+        "name": "Casa de la Gastronomía Peruana",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.031218075484,
+          -12.044700949242396
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q129886564:0",
+      "properties": {
+        "qid": "Q129886564",
+        "name": "Museo de Sitio Manuel Chávez Ballón",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.53943733574441,
+          -13.160677814892294
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q130393719:0",
+      "properties": {
+        "qid": "Q130393719",
+        "name": "Museo de Sitio de Wari Willka",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.2064017,
+          -12.1172772
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q131946846:0",
+      "properties": {
+        "qid": "Q131946846",
+        "name": "Museo de Sitio El Mirador del Cerro San Cristóbal",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.0176779,
+          -12.0343259
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q131987447:0",
+      "properties": {
+        "qid": "Q131987447",
+        "name": "Museo Arqueológico y Etnográfico del Conjunto Monumental Belén",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.5170769,
+          -7.1593416
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q131987487:0",
+      "properties": {
+        "qid": "Q131987487",
+        "name": "Sala de Exhibición de Pikillaqta",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.7153371,
+          -13.6173086
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q131987516:0",
+      "properties": {
+        "qid": "Q131987516",
+        "name": "Museo Amazónico Andino Qhapaq Ñan Quillabamba",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.6978693,
+          -12.8566162
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q131987532:0",
+      "properties": {
+        "qid": "Q131987532",
+        "name": "Museo de Sitio de Chinchero",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.0482781,
+          -13.3906115
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q131987540:0",
+      "properties": {
+        "qid": "Q131987540",
+        "name": "Sala de Exhibición de la Zona Arqueológica Monumental de Kotosh",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.280316,
+          -9.9302623
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q131987551:0",
+      "properties": {
+        "qid": "Q131987551",
+        "name": "Sala de Exhibición del Sitio Arqueológico Tambo Colorado",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.8304947,
+          -13.7061864
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q131987576:0",
+      "properties": {
+        "qid": "Q131987576",
+        "name": "Museo de Sitio de Narihualá",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.6868604,
+          -5.2938907
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q136405824:0",
+      "properties": {
+        "qid": "Q136405824",
+        "name": "Museo de Sitio Qorikancha",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.97591562486366,
+          -13.520956170675827
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q137917225:0",
+      "properties": {
+        "qid": "Q137917225",
+        "name": "Museo de Artes y Tradiciones Populares «Luis Repetto Málaga»",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.03334835656406,
+          -12.047040777871187
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q137917347:0",
+      "properties": {
+        "qid": "Q137917347",
+        "name": "Museo Machupicchu - Casa Concha",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.9768818,
+          -13.5172066
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q137921872:0",
+      "properties": {
+        "qid": "Q137921872",
+        "name": "Museo de Arqueología, Antropología e Historia de la Universidad Nacional de Trujillo",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.02424307646889,
+          -8.110893413432121
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q137921910:0",
+      "properties": {
+        "qid": "Q137921910",
+        "name": "Museo de Zoología Juan Ormea Rodríguez",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.03059338753513,
+          -8.111407882119712
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q138358383:0",
+      "properties": {
+        "qid": "Q138358383",
+        "name": "Museo de Sitio de Ancón",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.17393156560188,
+          -11.775207550016676
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q141644483:0",
+      "properties": {
+        "qid": "Q141644483",
+        "name": "Museo de Sitio Las Juntas",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.550973,
+          -5.643542
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q141644556:0",
+      "properties": {
+        "qid": "Q141644556",
+        "name": "Museo Susana Meneses",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.5311988,
+          -5.6373508
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q141644613:0",
+      "properties": {
+        "qid": "Q141644613",
+        "name": "Museo INC Bagua",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.53423780431785,
+          -5.642361373015609
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q141943015:0",
+      "properties": {
+        "qid": "Q141943015",
+        "name": "Parque de la Imaginación",
+        "scope_roots": [
+          "Q588140"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.0821926951535,
+          -12.068446783743813
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q142074956:0",
+      "properties": {
+        "qid": "Q142074956",
+        "name": "Museo de Qespiwanka",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.11366123201807,
+          -13.300075195484629
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q142151919:0",
+      "properties": {
+        "qid": "Q142151919",
+        "name": "Museo Casual de Bagua",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.55238,
+          -5.5900335
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q1568821:0",
+      "properties": {
+        "qid": "Q1568821",
+        "name": "Museo Nacional de Arqueología, Antropología e Historia del Perú",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.0621388888889,
+          -12.07725
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q16609778:0",
+      "properties": {
+        "qid": "Q16609778",
+        "name": "Museo Histórico de Ciencias Físicas",
+        "scope_roots": [
+          "Q588140"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.0817,
+          -12.0601
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q16609821:0",
+      "properties": {
+        "qid": "Q16609821",
+        "name": "Museo Nacional de Chavín",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.1775,
+          -9.5766944444444
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q16609830:0",
+      "properties": {
+        "qid": "Q16609830",
+        "name": "Museo Naval del Perú",
+        "scope_roots": [
+          "Q588140"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.14883333333333,
+          -12.060194444444445
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q16609839:0",
+      "properties": {
+        "qid": "Q16609839",
+        "name": "Museo Regional de Ica",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.73392694444445,
+          -14.072426111111112
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q16609845:0",
+      "properties": {
+        "qid": "Q16609845",
+        "name": "Museo Santuarios Andinos",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.537594,
+          -16.39987
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q1684512:0",
+      "properties": {
+        "qid": "Q1684512",
+        "name": "Museo de Historia Natural",
+        "scope_roots": [
+          "Q588140"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.037334,
+          -12.077436
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q1684512:1",
+      "properties": {
+        "qid": "Q1684512",
+        "name": "Museo de Historia Natural",
+        "scope_roots": [
+          "Q588140"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.08333333333333,
+          -12.058333333333334
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q17232523:0",
+      "properties": {
+        "qid": "Q17232523",
+        "name": "Casa Zela",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.2498,
+          -18.0119
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q17623104:0",
+      "properties": {
+        "qid": "Q17623104",
+        "name": "Museo de Leymebamba",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.7984338888889,
+          -6.724381944444445
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q17623108:0",
+      "properties": {
+        "qid": "Q17623108",
+        "name": "Museo del Cerebro",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.01589,
+          -12.046176
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q18417014:0",
+      "properties": {
+        "qid": "Q18417014",
+        "name": "Museo de los Descalzos",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.02426111111112,
+          -12.03335
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q1954240:0",
+      "properties": {
+        "qid": "Q1954240",
+        "name": "Museo Arqueológico Rafael Larco Herrera",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.070862,
+          -12.072496
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q1954293:0",
+      "properties": {
+        "qid": "Q1954293",
+        "name": "Museo de la Nación",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.00188888888889,
+          -12.086805555555555
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q19844565:0",
+      "properties": {
+        "qid": "Q19844565",
+        "name": "Museo Nacional del Perú",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.91052194444444,
+          -12.254115
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q20013372:0",
+      "properties": {
+        "qid": "Q20013372",
+        "name": "BAP América",
+        "scope_roots": [
+          "Q588140"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.239326,
+          -3.732555
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q20015171:0",
+      "properties": {
+        "qid": "Q20015171",
+        "name": "Fundación Biblioteca Museo Temple Radicati",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.053891,
+          -12.102329
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q20017265:0",
+      "properties": {
+        "qid": "Q20017265",
+        "name": "Museo de la Inmigración Japonesa al Perú",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.05532,
+          -12.087729
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q20021894:0",
+      "properties": {
+        "qid": "Q20021894",
+        "name": "Museo de Arte Contemporáneo de Lima",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.02325,
+          -12.13693
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q20021983:0",
+      "properties": {
+        "qid": "Q20021983",
+        "name": "Museo Metropolitano de Lima",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.03691666666667,
+          -12.063583333333334
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q20021984:0",
+      "properties": {
+        "qid": "Q20021984",
+        "name": "Museo Señor de los Milagros",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.037436,
+          -12.045564
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q20021999:0",
+      "properties": {
+        "qid": "Q20021999",
+        "name": "Pinacoteca Municipal Ignacio Merino",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.03805555555556,
+          -12.053027777777778
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q21706096:0",
+      "properties": {
+        "qid": "Q21706096",
+        "name": "Museo de los Combatientes del Morro de Arica",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.0329476,
+          -12.0444159
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q24960211:0",
+      "properties": {
+        "qid": "Q24960211",
+        "name": "Catacumbas de Lima",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.02743,
+          -12.04531
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q25053829:0",
+      "properties": {
+        "qid": "Q25053829",
+        "name": "Museo Mario Testino",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.02287730555555,
+          -12.15409038888889
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q26205244:0",
+      "properties": {
+        "qid": "Q26205244",
+        "name": "Museo de Sitio Julio C. Tello",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.2729612,
+          -13.8683901
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q26205260:0",
+      "properties": {
+        "qid": "Q26205260",
+        "name": "Museo Túcume",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.847459,
+          -6.513472
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q26206557:0",
+      "properties": {
+        "qid": "Q26206557",
+        "name": "Museo de sitio Pachacamac",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.9070072,
+          -12.2556204
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q26813166:0",
+      "properties": {
+        "qid": "Q26813166",
+        "name": "Museo Huacas de Moche",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.99215,
+          -8.141562
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q26939715:0",
+      "properties": {
+        "qid": "Q26939715",
+        "name": "Museo de Sitio Huaca Chotuna-Chornancap",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.956044,
+          -6.721825
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q27033313:0",
+      "properties": {
+        "qid": "Q27033313",
+        "name": "iglesia de Nuestra Señora de la Asunción",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.4572508,
+          -16.2151176
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q27051143:0",
+      "properties": {
+        "qid": "Q27051143",
+        "name": "Museo Nacional de la Cultura Peruana",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.04304361111112,
+          -12.047878194444445
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q27051248:0",
+      "properties": {
+        "qid": "Q27051248",
+        "name": "Museo Huaca Rajada-Sipán",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.6002859,
+          -6.7997964
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q27051250:0",
+      "properties": {
+        "qid": "Q27051250",
+        "name": "Museo Contisuyo",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.9346607869233,
+          -17.193150060223196
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q27866011:0",
+      "properties": {
+        "qid": "Q27866011",
+        "name": "Museo de la Electricidad",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.0217185,
+          -12.150385194444445
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q27886448:0",
+      "properties": {
+        "qid": "Q27886448",
+        "name": "Museo Amazónico",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.24418650307982,
+          -3.7522344872152913
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q27888295:0",
+      "properties": {
+        "qid": "Q27888295",
+        "name": "Museo de Antropología, Arqueología e Historia Natural de Ranrahirca",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.7222968,
+          -9.1730717
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q28074889:0",
+      "properties": {
+        "qid": "Q28074889",
+        "name": "Museo Municipal Vicús",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.6298124,
+          -5.1924793
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q28158264:0",
+      "properties": {
+        "qid": "Q28158264",
+        "name": "Museo Chiribaya",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.26876738888889,
+          -17.623074111111112
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q28343927:0",
+      "properties": {
+        "qid": "Q28343927",
+        "name": "Museo Municipal de Andahuaylas",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.38972,
+          -13.655948
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q28734919:0",
+      "properties": {
+        "qid": "Q28734919",
+        "name": "Museo Arqueológico de Áncash \"Augusto Soriano Infante\"",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.529555555556,
+          -9.5303527777778
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q28756569:0",
+      "properties": {
+        "qid": "Q28756569",
+        "name": "Museo de Sitio Las Peañas",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.2169669,
+          -17.9986526
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q29018989:0",
+      "properties": {
+        "qid": "Q29018989",
+        "name": "Museo Arqueológico Zonal de Cabana",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.0094112,
+          -8.3928098
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q30137534:0",
+      "properties": {
+        "qid": "Q30137534",
+        "name": "Museo Arqueológico \"Samuel Humberto Espinoza Lozano\"",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.3541,
+          -13.6044
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q30902688:0",
+      "properties": {
+        "qid": "Q30902688",
+        "name": "Sala Luis Miró Quesada Garland",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.02921504727503,
+          -12.122122699090871
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q3330149:0",
+      "properties": {
+        "qid": "Q3330149",
+        "name": "Museo Tumbas Reales de Sipán",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.9,
+          -6.71
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q34563982:0",
+      "properties": {
+        "qid": "Q34563982",
+        "name": "Casa Museo Almirante Miguel Grau",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.62728,
+          -5.197871
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q40159162:0",
+      "properties": {
+        "qid": "Q40159162",
+        "name": "Museo Inka",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.9782,
+          -13.5152
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q42311532:0",
+      "properties": {
+        "qid": "Q42311532",
+        "name": "Museo Amano",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.0407487,
+          -12.1140411
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q42829300:0",
+      "properties": {
+        "qid": "Q42829300",
+        "name": "Casa de Garcilaso de la Vega",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.980313,
+          -13.517553
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q42829804:0",
+      "properties": {
+        "qid": "Q42829804",
+        "name": "Casa de los cuatro bustos",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.975064,
+          -13.518877
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q42833930:0",
+      "properties": {
+        "qid": "Q42833930",
+        "name": "Casa Concha",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.97688,
+          -13.517326
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q42849114:0",
+      "properties": {
+        "qid": "Q42849114",
+        "name": "Casa donde nació San Martín de Porres",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.0358868,
+          -12.0434022
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q42849962:0",
+      "properties": {
+        "qid": "Q42849962",
+        "name": "Museo del Banco Central de Reserva del Perú",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.0301079,
+          -12.0482134
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q4306262:0",
+      "properties": {
+        "qid": "Q4306262",
+        "name": "Museo de Arte Precolombino Cusco",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.9775,
+          -13.515
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q4306271:0",
+      "properties": {
+        "qid": "Q4306271",
+        "name": "Museo Oro del Perú y Armas del Mundo",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.96388888888889,
+          -12.109166666666667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q46973551:0",
+      "properties": {
+        "qid": "Q46973551",
+        "name": "Museo Lítico de Pukara",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.3686339,
+          -15.0425251
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q4834615:0",
+      "properties": {
+        "qid": "Q4834615",
+        "name": "BAP Abtao",
+        "scope_roots": [
+          "Q588140"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.150597,
+          -12.059547
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q48661670:0",
+      "properties": {
+        "qid": "Q48661670",
+        "name": "Museo Histórico Regional Hipólito Unanue",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.22331303477692,
+          -13.147371228285733
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q49044976:0",
+      "properties": {
+        "qid": "Q49044976",
+        "name": "Museo Carlos Dreyer",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.0290183,
+          -15.8405177
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q4981940:0",
+      "properties": {
+        "qid": "Q4981940",
+        "name": "Museo Arqueológico Nacional Brüning",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.90382236214982,
+          -6.704294015735906
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q50366988:0",
+      "properties": {
+        "qid": "Q50366988",
+        "name": "Museo de Sitio de Cabeza de Vaca “Gran Chilimasa”",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.4827,
+          -3.59836
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q50366993:0",
+      "properties": {
+        "qid": "Q50366993",
+        "name": "Museo Regional \"Daniel Hernández Morillo\"",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.9740998,
+          -12.7877434
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q50379961:0",
+      "properties": {
+        "qid": "Q50379961",
+        "name": "Museo Departamental San Martín",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.971446,
+          -6.0329998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q50683338:0",
+      "properties": {
+        "qid": "Q50683338",
+        "name": "Museo de Santa Teresa",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.5310812,
+          -16.3966071
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q5075650:0",
+      "properties": {
+        "qid": "Q5075650",
+        "name": "Museo del Congreso y de la Inquisición",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.02636111111111,
+          -12.048
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q5391233:0",
+      "properties": {
+        "qid": "Q5391233",
+        "name": "Museo Nacional Afroperuano",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.025796,
+          -12.046749
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q54800990:0",
+      "properties": {
+        "qid": "Q54800990",
+        "name": "Museo Histórico Regional de Cusco",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.9803759,
+          -13.5176008
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q5695736:0",
+      "properties": {
+        "qid": "Q5695736",
+        "name": "Museo de Arqueología y Antropología",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.032305555556,
+          -12.054611111111
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q58362246:0",
+      "properties": {
+        "qid": "Q58362246",
+        "name": "Museo de Sitio de Wari",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.197936,
+          -13.061464
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q5910558:0",
+      "properties": {
+        "qid": "Q5910558",
+        "name": "iglesia de San Juan de Letrán",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.45833333,
+          -16.21055556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q5982529:0",
+      "properties": {
+        "qid": "Q5982529",
+        "name": "Lugar de la Memoria del Perú",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.0538379,
+          -12.1101194
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q6033122:0",
+      "properties": {
+        "qid": "Q6033122",
+        "name": "Museo Arqueológico Antonini",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.93056694444445,
+          -14.825145
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q6033496:0",
+      "properties": {
+        "qid": "Q6033496",
+        "name": "Museo Maria Reiche",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.13711944444445,
+          -14.681930555555555
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q6033665:0",
+      "properties": {
+        "qid": "Q6033665",
+        "name": "Museo Pedro de Osma",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.022954,
+          -12.154654
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q6033913:0",
+      "properties": {
+        "qid": "Q6033913",
+        "name": "Museo de Arte de Lima",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.03696961111112,
+          -12.060445694444445
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q6077638:0",
+      "properties": {
+        "qid": "Q6077638",
+        "name": "Planetario Morro Solar",
+        "scope_roots": [
+          "Q148319"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.033528,
+          -12.169333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q60853550:0",
+      "properties": {
+        "qid": "Q60853550",
+        "name": "Museo de Arte Moderno Gerardo Chávez",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.99513139848712,
+          -8.109804026516837
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q63390417:0",
+      "properties": {
+        "qid": "Q63390417",
+        "name": "Museo de los Colli",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.02605555555556,
+          -11.91136111111111
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q65161201:0",
+      "properties": {
+        "qid": "Q65161201",
+        "name": "Museo Paleontológico de Sacaco",
+        "scope_roots": [
+          "Q588140"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.73209921777993,
+          -15.54448677698739
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q65502098:0",
+      "properties": {
+        "qid": "Q65502098",
+        "name": "Museo Afroperuano de Zaña",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.5848008,
+          -6.9229792
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q65923025:0",
+      "properties": {
+        "qid": "Q65923025",
+        "name": "Museo Municipal de Caraz",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.81049278698053,
+          -9.047917955902266
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q6975186:0",
+      "properties": {
+        "qid": "Q6975186",
+        "name": "Museo Ferroviario Nacional de Tacna",
+        "scope_roots": [
+          "Q588140"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.25447898294163,
+          -18.01291818349299
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q7309110:0",
+      "properties": {
+        "qid": "Q7309110",
+        "name": "Museo de la Universidad Nacional de San Martín",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.35943400259629,
+          -6.488749683345571
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q7419157:0",
+      "properties": {
+        "qid": "Q7419157",
+        "name": "iglesia de Santa Ana",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.8738037,
+          -6.2263181
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q7507716:0",
+      "properties": {
+        "qid": "Q7507716",
+        "name": "Museo Nacional Sicán",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.78607916059686,
+          -6.623982580216264
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q776515:0",
+      "properties": {
+        "qid": "Q776515",
+        "name": "Museo de Arte Italiano",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.0368,
+          -12.05846111111111
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q83979604:0",
+      "properties": {
+        "qid": "Q83979604",
+        "name": "Museo Electoral y de La Democracia",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.0335,
+          -12.052555555555555
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q84518938:0",
+      "properties": {
+        "qid": "Q84518938",
+        "name": "Museo Arqueológico Regional De Las Tierras Bajas",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -54.614089,
+          -26.017613
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q84520414:0",
+      "properties": {
+        "qid": "Q84520414",
+        "name": "Museo Y Archivo Histórico Municipal",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.153232,
+          -38.82983
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q9046762:0",
+      "properties": {
+        "qid": "Q9046762",
+        "name": "Museo Elba Aranda de Sarango",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.95555375552922,
+          -4.914385611502318
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q91588975:0",
+      "properties": {
+        "qid": "Q91588975",
+        "name": "Museo Naval Casa Grau",
+        "scope_roots": [
+          "Q588140"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.03341666666667,
+          -12.047527777777777
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q93138510:0",
+      "properties": {
+        "qid": "Q93138510",
+        "name": "Museo Bolivariano de Pativilca",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.7804615,
+          -10.6954207
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q93893642:0",
+      "properties": {
+        "qid": "Q93893642",
+        "name": "Museo de Arte Religioso del Cusco",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.97642911167864,
+          -13.516194279386296
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q94954807:0",
+      "properties": {
+        "qid": "Q94954807",
+        "name": "Museo Monumental de la Municipalidad Distrital de Huaura",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.59880555555556,
+          -11.070361111111112
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q94984926:0",
+      "properties": {
+        "qid": "Q94984926",
+        "name": "Museo de Sitio del Campo de la Alianza",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.29388888888889,
+          -18.000222222222224
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q94994702:0",
+      "properties": {
+        "qid": "Q94994702",
+        "name": "Museo de sitio de Quinua",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1393205235511,
+          -13.049234604781304
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q96206877:0",
+      "properties": {
+        "qid": "Q96206877",
+        "name": "Sala de exhibición Gilberto Tenorio Ruiz",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.872084,
+          -6.228918
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q96207040:0",
+      "properties": {
+        "qid": "Q96207040",
+        "name": "Sala de exposición Jalca Grande, Historia, Naturaleza y Cultura Viva",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.8159,
+          -6.4846
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q96313769:0",
+      "properties": {
+        "qid": "Q96313769",
+        "name": "Museo Olímpico del Deporte Peruano",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.03456,
+          -12.06759
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q96632008:0",
+      "properties": {
+        "qid": "Q96632008",
+        "name": "Museo de la DIRCOTE",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.04097,
+          -12.057945
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q96684686:0",
+      "properties": {
+        "qid": "Q96684686",
+        "name": "Sala de exhibición del Monumento Arqueológico de Willkawaín",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.51129,
+          -9.48332
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q96686079:0",
+      "properties": {
+        "qid": "Q96686079",
+        "name": "Museo Arqueológico y Antropológico de Apurímac",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.90145833333334,
+          -13.650927777777778
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q96738688:0",
+      "properties": {
+        "qid": "Q96738688",
+        "name": "Museo de Sitio Bodega y Quadra",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.02866666666667,
+          -12.044833333333333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q96738887:0",
+      "properties": {
+        "qid": "Q96738887",
+        "name": "Museo Histórico Mariscal Andrés A. Cáceres",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.22775,
+          -13.16575
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q96743195:0",
+      "properties": {
+        "qid": "Q96743195",
+        "name": "Museo de la Memoria \"Para que no se repita\"",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.22747222222222,
+          -13.152416666666667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q96743496:0",
+      "properties": {
+        "qid": "Q96743496",
+        "name": "Museo Huauco",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.13561111111112,
+          -6.942666666666667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q96743542:0",
+      "properties": {
+        "qid": "Q96743542",
+        "name": "Museo Kuntur Wasi",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -78.8416111111111,
+          -7.125666666666667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q96745940:0",
+      "properties": {
+        "qid": "Q96745940",
+        "name": "Museo de Bomberos Voluntarios del Perú “Brigadier C.B.P. Ezio Massa Capurro”",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.11741666666667,
+          -12.059277777777778
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q96748204:0",
+      "properties": {
+        "qid": "Q96748204",
+        "name": "Museo de Sitio Flotante B.A.P. Abtao",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.151,
+          -12.060083333333333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q96755059:0",
+      "properties": {
+        "qid": "Q96755059",
+        "name": "Museo Municipal de Teatro",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.03508333333333,
+          -12.046416666666667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q96755524:0",
+      "properties": {
+        "qid": "Q96755524",
+        "name": "Museo Chanka y de la Diversidad Lamista",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.518207,
+          -6.4204
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q96756082:0",
+      "properties": {
+        "qid": "Q96756082",
+        "name": "Museo Etno Arqueológico de Pachiza",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.7731111111111,
+          -7.297555555555555
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q96991761:0",
+      "properties": {
+        "qid": "Q96991761",
+        "name": "Museo de Chancay",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.27058333333333,
+          -11.562888888888889
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q98602298:0",
+      "properties": {
+        "qid": "Q98602298",
+        "name": "Casa Museo Marina Núñez Del Prado",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.03397,
+          -12.100988
+        ]
+      }
+    }
+  ]
+}

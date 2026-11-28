@@ -1,0 +1,16 @@
+PREFIX wd: <http://www.wikidata.org/entity/>
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX wikibase: <http://wikiba.se/ontology#>
+PREFIX bd: <http://www.bigdata.com/rdf#>
+SELECT ?type ?typeLabel ?count WHERE {
+  { SELECT ?type (COUNT(DISTINCT ?item) AS ?count) WHERE {
+  # Cohorte científica seleccionada por scientific-table.rq para Q419.
+  # El extractor inserta QID reales; no se consulta todo el grafo al contar.
+  VALUES ?item { wd:Q111733579 wd:Q133279031 wd:Q141943015 wd:Q16609778 wd:Q16609830 wd:Q1684512 wd:Q20013372 wd:Q4834615 wd:Q6077638 wd:Q65161201 wd:Q68736714 wd:Q6975186 wd:Q91588975 wd:Q96748166 }
+  VALUES ?root { wd:Q588140 wd:Q148319 }
+  ?item wdt:P31 ?type .
+  ?type wdt:P279* ?root .
+  } GROUP BY ?type }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "es,en". }
+}
+ORDER BY DESC(?count)

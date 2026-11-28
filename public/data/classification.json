@@ -1,0 +1,2053 @@
+{
+ "schema_version": "1.0",
+ "generated_at": "2026-11-28T04:54:25+00:00",
+ "wdqs_run": "2026-11-28T04:30:00Z",
+ "taxonomy_note": "Taxonomía educativa propia de Mapa Vivo. No es una clasificación oficial de UNESCO ni de Wikimedia.",
+ "overrides": {
+  "Q6034022": {
+   "primary_discipline": "CN07",
+   "secondary_disciplines": [
+    "CN03",
+    "CN05"
+   ],
+   "branches": [],
+   "tags": [
+    "historia natural",
+    "colecciones científicas"
+   ],
+   "multidisciplinary": false,
+   "institution_type": null,
+   "evidence": [
+    {
+     "source": "Directorio Red Ecuatoriana de Museos 2019 (Ministerio de Cultura y Patrimonio del Ecuador)",
+     "detail": "p. 170: tipología «Ciencias e Historia Natural»; EPN"
+    }
+   ],
+   "reviewed_on": "2026-11-27"
+  },
+  "Q23072880": {
+   "primary_discipline": "CN07",
+   "secondary_disciplines": [
+    "CN03"
+   ],
+   "branches": [],
+   "tags": [
+    "ciencias naturales"
+   ],
+   "multidisciplinary": false,
+   "institution_type": null,
+   "evidence": [
+    {
+     "source": "Wikidata",
+     "detail": "nombre oficial «Museo Ecuatoriano de Ciencias Naturales»; sucesión INABIO por verificar"
+    }
+   ],
+   "reviewed_on": "2026-11-27"
+  },
+  "Q22111683": {
+   "primary_discipline": "CN03",
+   "secondary_disciplines": [
+    "CN07"
+   ],
+   "branches": [],
+   "tags": [
+    "zoología",
+    "colección QCAZ"
+   ],
+   "multidisciplinary": false,
+   "institution_type": null,
+   "evidence": [
+    {
+     "source": "Segovia et al., Colecciones biológicas en el Ecuador",
+     "detail": "colección QCAZ de la PUCE, 1973"
+    }
+   ],
+   "reviewed_on": "2026-11-27"
+  },
+  "Q5334343": {
+   "primary_discipline": "CA01",
+   "secondary_disciplines": [
+    "CS06"
+   ],
+   "branches": [],
+   "tags": [
+    "historia de la medicina"
+   ],
+   "multidisciplinary": false,
+   "institution_type": null,
+   "evidence": [
+    {
+     "source": "Directorio Red Ecuatoriana de Museos 2019 (Ministerio de Cultura y Patrimonio del Ecuador)",
+     "detail": "p. 199: «Historia / Ciencia y Tecnología»; Ministerio de Salud Pública"
+    }
+   ],
+   "reviewed_on": "2026-11-27"
+  },
+  "Q2581892": {
+   "primary_discipline": "CN04",
+   "secondary_disciplines": [
+    "CS06"
+   ],
+   "branches": [],
+   "tags": [
+    "observatorio",
+    "astronomía"
+   ],
+   "multidisciplinary": false,
+   "institution_type": null,
+   "evidence": [
+    {
+     "source": "Directorio Red Ecuatoriana de Museos 2019 (Ministerio de Cultura y Patrimonio del Ecuador)",
+     "detail": "p. 179: «Museo del Observatorio Astronómico», Ciencia y Tecnología"
+    }
+   ],
+   "reviewed_on": "2026-11-27"
+  },
+  "Q47113507": {
+   "primary_discipline": "CN03",
+   "secondary_disciplines": [
+    "CN07"
+   ],
+   "branches": [],
+   "tags": [
+    "zoología"
+   ],
+   "multidisciplinary": false,
+   "institution_type": null,
+   "evidence": [
+    {
+     "source": "Wikidata",
+     "detail": "museo de historia natural; nombre «Museo de Zoología»"
+    }
+   ],
+   "reviewed_on": "2026-11-27"
+  },
+  "Q17623108": {
+   "primary_discipline": "CA01",
+   "secondary_disciplines": [
+    "CN03"
+   ],
+   "branches": [],
+   "tags": [
+    "neuropatología",
+    "anatomía"
+   ],
+   "multidisciplinary": false,
+   "institution_type": null,
+   "evidence": [
+    {
+     "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+     "detail": "p. 294: «Museo de Neuropatología», Ciencia y tecnología; INCN"
+    }
+   ],
+   "reviewed_on": "2026-11-27"
+  },
+  "Q96755274": {
+   "primary_discipline": "CN07",
+   "secondary_disciplines": [
+    "CN03"
+   ],
+   "branches": [],
+   "tags": [
+    "historia natural",
+    "museo universitario"
+   ],
+   "multidisciplinary": false,
+   "institution_type": null,
+   "evidence": [
+    {
+     "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+     "detail": "p. 235: Historia natural; Universidad Nacional Pedro Ruiz Gallo"
+    }
+   ],
+   "reviewed_on": "2026-11-27"
+  },
+  "Q27866011": {
+   "primary_discipline": "CA05",
+   "secondary_disciplines": [
+    "CN01",
+    "CA02"
+   ],
+   "branches": [],
+   "tags": [
+    "electricidad",
+    "energía"
+   ],
+   "multidisciplinary": false,
+   "institution_type": null,
+   "evidence": [
+    {
+     "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+     "detail": "p. 289: Ciencia y tecnología; Electroperú"
+    }
+   ],
+   "reviewed_on": "2026-11-27"
+  },
+  "Q137921910": {
+   "primary_discipline": "CN03",
+   "secondary_disciplines": [
+    "CN07"
+   ],
+   "branches": [],
+   "tags": [
+    "zoología",
+    "museo universitario"
+   ],
+   "multidisciplinary": false,
+   "institution_type": null,
+   "evidence": [
+    {
+     "source": "Gutiérrez Ramos, Sciéndo (UNT)",
+     "detail": "Museo de Zoología fundado en 1938 en la Universidad Nacional de Trujillo"
+    }
+   ],
+   "reviewed_on": "2026-11-27"
+  },
+  "Q16609778": {
+   "primary_discipline": "CN01",
+   "secondary_disciplines": [
+    "CS06"
+   ],
+   "branches": [],
+   "tags": [
+    "historia de la ciencia",
+    "instrumentos"
+   ],
+   "multidisciplinary": false,
+   "institution_type": null,
+   "evidence": [
+    {
+     "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+     "detail": "p. 316: Gabinete de Física de la UNMSM; Ciencia y tecnología"
+    }
+   ],
+   "reviewed_on": "2026-11-27"
+  },
+  "Q105693367": {
+   "primary_discipline": null,
+   "secondary_disciplines": [
+    "CA02",
+    "CN05"
+   ],
+   "branches": [
+    "CA",
+    "CN"
+   ],
+   "tags": [
+    "artes y ciencias",
+    "museo universitario UNI"
+   ],
+   "multidisciplinary": true,
+   "institution_type": null,
+   "evidence": [
+    {
+     "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+     "detail": "p. 280: museo de la Universidad Nacional de Ingeniería; artes y ciencias"
+    }
+   ],
+   "reviewed_on": "2026-11-27"
+  },
+  "Q141943015": {
+   "primary_discipline": null,
+   "secondary_disciplines": [
+    "CN01",
+    "CN03",
+    "CA02"
+   ],
+   "branches": [
+    "CN",
+    "CA"
+   ],
+   "tags": [
+    "museo interactivo",
+    "acuario"
+   ],
+   "multidisciplinary": true,
+   "institution_type": null,
+   "evidence": [
+    {
+     "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+     "detail": "p. 318: primer museo interactivo de ciencia y tecnología del país"
+    }
+   ],
+   "reviewed_on": "2026-11-27"
+  },
+  "Q68736714": {
+   "primary_discipline": "CN05",
+   "secondary_disciplines": [
+    "CS05"
+   ],
+   "branches": [],
+   "tags": [
+    "mineralogía"
+   ],
+   "multidisciplinary": false,
+   "institution_type": null,
+   "evidence": [
+    {
+     "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+     "detail": "p. 256: Arqueológica y ciencias naturales"
+    }
+   ],
+   "reviewed_on": "2026-11-27"
+  },
+  "Q27888295": {
+   "primary_discipline": "CS02",
+   "secondary_disciplines": [
+    "CS05",
+    "CN07"
+   ],
+   "branches": [
+    "CS",
+    "CN"
+   ],
+   "tags": [
+    "antropología",
+    "historia natural"
+   ],
+   "multidisciplinary": true,
+   "institution_type": null,
+   "evidence": [
+    {
+     "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+     "detail": "Histórica y ciencias naturales (Ranrahirca)"
+    }
+   ],
+   "reviewed_on": "2026-11-27"
+  },
+  "Q24886220": {
+   "primary_discipline": null,
+   "secondary_disciplines": [
+    "CS05",
+    "CS06",
+    "CN08"
+   ],
+   "branches": [
+    "CS",
+    "CN"
+   ],
+   "tags": [
+    "humedales de Ite",
+    "desierto y mar"
+   ],
+   "multidisciplinary": true,
+   "institution_type": null,
+   "evidence": [
+    {
+     "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+     "detail": "p. 430: Arqueológica, histórica y ciencias naturales"
+    }
+   ],
+   "reviewed_on": "2026-11-27"
+  },
+  "Q112859116": {
+   "primary_discipline": null,
+   "secondary_disciplines": [
+    "CN01",
+    "CA02"
+   ],
+   "branches": [
+    "CN",
+    "CA"
+   ],
+   "tags": [
+    "ciencia y tecnología",
+    "museo interactivo"
+   ],
+   "multidisciplinary": true,
+   "institution_type": null,
+   "evidence": [
+    {
+     "source": "VTV / DPL News 2023",
+     "detail": "16 áreas temáticas de ciencia y tecnología; Fundacite-Mérida"
+    }
+   ],
+   "reviewed_on": "2026-11-27"
+  },
+  "Q3791776": {
+   "primary_discipline": "CN04",
+   "secondary_disciplines": [],
+   "branches": [],
+   "tags": [
+    "planetario"
+   ],
+   "multidisciplinary": false,
+   "institution_type": "PL",
+   "evidence": [
+    {
+     "source": "La Patilla, 14-10-2023",
+     "detail": "observación pública del eclipse en el Planetario Humboldt"
+    }
+   ],
+   "reviewed_on": "2026-11-27"
+  },
+  "Q47067496": {
+   "primary_discipline": "CN03",
+   "secondary_disciplines": [
+    "CN07"
+   ],
+   "branches": [],
+   "tags": [
+    "biología"
+   ],
+   "multidisciplinary": false,
+   "institution_type": null,
+   "evidence": [
+    {
+     "source": "Wikidata",
+     "detail": "catálogo de tipos del Museo de Biología de LUZ (MBLUZ)"
+    }
+   ],
+   "reviewed_on": "2026-11-27"
+  },
+  "Q47151399": {
+   "primary_discipline": "CN03",
+   "secondary_disciplines": [],
+   "branches": [],
+   "tags": [
+    "biología"
+   ],
+   "multidisciplinary": false,
+   "institution_type": null,
+   "evidence": [
+    {
+     "source": "Wikidata",
+     "detail": "nombre «Centro Museo de Biología de la UCV»"
+    }
+   ],
+   "reviewed_on": "2026-11-27"
+  },
+  "Q65161205": {
+   "primary_discipline": "CN07",
+   "secondary_disciplines": [
+    "CN05"
+   ],
+   "branches": [],
+   "tags": [
+    "paleontología"
+   ],
+   "multidisciplinary": false,
+   "institution_type": null,
+   "evidence": [
+    {
+     "source": "Wikidata",
+     "detail": "nombre «Museo de Paleontología de la UNMSM»"
+    }
+   ],
+   "reviewed_on": "2026-11-27"
+  },
+  "Q47067834": {
+   "primary_discipline": "CN07",
+   "secondary_disciplines": [
+    "CN03"
+   ],
+   "branches": [],
+   "tags": [
+    "historia natural"
+   ],
+   "multidisciplinary": false,
+   "institution_type": null,
+   "evidence": [
+    {
+     "source": "Wikidata",
+     "detail": "nombre: Museo de Historia Natural de la UNSAAC"
+    }
+   ],
+   "reviewed_on": "2026-11-27"
+  },
+  "Q47163995": {
+   "primary_discipline": "CN03",
+   "secondary_disciplines": [
+    "CN08"
+   ],
+   "branches": [],
+   "tags": [
+    "biodiversidad"
+   ],
+   "multidisciplinary": false,
+   "institution_type": null,
+   "evidence": [
+    {
+     "source": "Wikidata",
+     "detail": "nombre «Museo de Biodiversidad del Perú»; sitio mubi-peru.org"
+    }
+   ],
+   "reviewed_on": "2026-11-27"
+  },
+  "Q18417005": {
+   "primary_discipline": "CN07",
+   "secondary_disciplines": [],
+   "branches": [],
+   "tags": [
+    "ciencias naturales"
+   ],
+   "multidisciplinary": false,
+   "institution_type": null,
+   "evidence": [
+    {
+     "source": "Wikidata",
+     "detail": "nombre «Museo de Ciencias Naturales de Chiclayo»"
+    }
+   ],
+   "reviewed_on": "2026-11-27"
+  },
+  "Q15528948": {
+   "primary_discipline": "CN03",
+   "secondary_disciplines": [
+    "CA01",
+    "CS02"
+   ],
+   "branches": [],
+   "tags": [
+    "etnobotánica"
+   ],
+   "multidisciplinary": false,
+   "institution_type": null,
+   "evidence": [
+    {
+     "source": "Wikidata",
+     "detail": "descripción «museo etnobotánico en Cusco»"
+    }
+   ],
+   "reviewed_on": "2026-11-27"
+  },
+  "Q5098175": {
+   "primary_discipline": null,
+   "secondary_disciplines": [
+    "CN01",
+    "CA02"
+   ],
+   "branches": [
+    "CN",
+    "CA"
+   ],
+   "tags": [
+    "museo de niños",
+    "ciencia y tecnología"
+   ],
+   "multidisciplinary": true,
+   "institution_type": null,
+   "evidence": [
+    {
+     "source": "Revista de la Fundación Museo de los Niños (Dialnet)",
+     "detail": "museo de ciencia y tecnología para niños, Caracas"
+    }
+   ],
+   "reviewed_on": "2026-11-27"
+  },
+  "Q133279031": {
+   "primary_discipline": "CA06",
+   "secondary_disciplines": [
+    "CS06"
+   ],
+   "branches": [],
+   "tags": [
+    "buque museo",
+    "lago Titicaca"
+   ],
+   "multidisciplinary": false,
+   "institution_type": null,
+   "evidence": [
+    {
+     "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+     "detail": "p. 396: Buque Museo Yavarí"
+    }
+   ],
+   "reviewed_on": "2026-11-27"
+  },
+  "Q1876154": {
+   "primary_discipline": "CN07",
+   "secondary_disciplines": [
+    "CN03",
+    "CS02"
+   ],
+   "branches": [],
+   "tags": [
+    "historia natural"
+   ],
+   "multidisciplinary": false,
+   "institution_type": null,
+   "evidence": [
+    {
+     "source": "Wikidata",
+     "detail": "museo de historia natural"
+    }
+   ],
+   "reviewed_on": "2026-11-27"
+  }
+ },
+ "external_links": {
+  "Q27450178": [
+   {
+    "id": "EC065",
+    "name": "Museo Paleontológico Megaterio",
+    "original_classification": "Ciencias e Historia Natural",
+    "source": "Directorio Red Ecuatoriana de Museos 2019 (Ministerio de Cultura y Patrimonio del Ecuador)",
+    "page": 96,
+    "confidence": "alta",
+    "note": ""
+   }
+  ],
+  "Q6034022": [
+   {
+    "id": "EC130",
+    "name": "Museo de Historia Natural Gustavo Orcés V.",
+    "original_classification": "Ciencias e Historia Natural",
+    "source": "Directorio Red Ecuatoriana de Museos 2019 (Ministerio de Cultura y Patrimonio del Ecuador)",
+    "page": 170,
+    "confidence": "alta",
+    "note": "Misma institución: EPN, Ladrón de Guevara E11-253."
+   }
+  ],
+  "Q5334343": [
+   {
+    "id": "EC159",
+    "name": "Museo Nacional de la Historia de la Medicina Eduardo Estrella",
+    "original_classification": "Historia / Ciencia y Tecnología",
+    "source": "Directorio Red Ecuatoriana de Museos 2019 (Ministerio de Cultura y Patrimonio del Ecuador)",
+    "page": 199,
+    "confidence": "alta",
+    "note": "Alias en Wikidata: Museo Nacional de Medicina Eduardo Estrella."
+   }
+  ],
+  "Q2581892": [
+   {
+    "id": "EC139",
+    "name": "Museo del Observatorio Astronómico",
+    "original_classification": "Ciencia y Tecnología",
+    "source": "Directorio Red Ecuatoriana de Museos 2019 (Ministerio de Cultura y Patrimonio del Ecuador)",
+    "page": 179,
+    "confidence": "media",
+    "note": "La ficha Wikidata describe el observatorio; el directorio registra el museo que funciona en él."
+   }
+  ],
+  "Q56569631": [
+   {
+    "id": "EC150",
+    "name": "Instituto Nacional de Biodiversidad",
+    "original_classification": "Ciencias e Historia Natural",
+    "source": "Directorio Red Ecuatoriana de Museos 2019 (Ministerio de Cultura y Patrimonio del Ecuador)",
+    "page": 190,
+    "confidence": "media",
+    "note": "Instituto de investigación; comparte dirección con Q23072880 (Museo Ecuatoriano de Ciencias Naturales). Posible sucesión institucional."
+   }
+  ],
+  "Q27888295": [
+   {
+    "id": "PE010",
+    "name": "Museo de Antropología, Arqueología e Historia Natural de Ranrahirca",
+    "original_classification": "Histórica y ciencias naturales",
+    "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+    "page": 35,
+    "confidence": "alta",
+    "note": ""
+   }
+  ],
+  "Q65161201": [
+   {
+    "id": "PE038",
+    "name": "Museo de Sitio Paleontológico de Sacaco Roque",
+    "original_classification": "Paleontológica",
+    "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+    "page": 66,
+    "confidence": "alta",
+    "note": ""
+   }
+  ],
+  "Q12184935": [
+   {
+    "id": "PE170",
+    "name": "Museo Salesiano “Vicente Rasetto”",
+    "original_classification": "Arqueológica e historia natural",
+    "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+    "page": 208,
+    "confidence": "alta",
+    "note": ""
+   }
+  ],
+  "Q96755274": [
+   {
+    "id": "PE194",
+    "name": "Museo de Historia Natural “Víctor F. Baca Aguinaga”",
+    "original_classification": "Historia natural",
+    "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+    "page": 235,
+    "confidence": "alta",
+    "note": ""
+   }
+  ],
+  "Q68736714": [
+   {
+    "id": "PE214",
+    "name": "Museo Andrés del Castillo",
+    "original_classification": "Arqueológica y ciencias naturales",
+    "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+    "page": 256,
+    "confidence": "alta",
+    "note": "Misma sede: Jr. de la Unión 1030."
+   }
+  ],
+  "Q105693367": [
+   {
+    "id": "PE237",
+    "name": "Museo de Artes y Ciencias “Ingeniero Eduardo de Habich”",
+    "original_classification": "Artística",
+    "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+    "page": 280,
+    "confidence": "alta",
+    "note": ""
+   }
+  ],
+  "Q1684512": [
+   {
+    "id": "PE242",
+    "name": "Museo de Historia Natural Javier Prado de la Universidad Nacional Mayor de San Marcos",
+    "original_classification": "Historia natural",
+    "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+    "page": 285,
+    "confidence": "alta",
+    "note": ""
+   }
+  ],
+  "Q27866011": [
+   {
+    "id": "PE246",
+    "name": "Museo de la Electricidad de Electroperú",
+    "original_classification": "Ciencia y tecnología",
+    "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+    "page": 289,
+    "confidence": "alta",
+    "note": ""
+   }
+  ],
+  "Q17623108": [
+   {
+    "id": "PE251",
+    "name": "Museo de Neuropatología - Museo del Cerebro",
+    "original_classification": "Ciencia y tecnología",
+    "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+    "page": 294,
+    "confidence": "alta",
+    "note": ""
+   }
+  ],
+  "Q16609778": [
+   {
+    "id": "PE273",
+    "name": "Museo Histórico de Ciencias Físicas de la Universidad Nacional Mayor de San Marcos",
+    "original_classification": "Ciencia y tecnología",
+    "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+    "page": 316,
+    "confidence": "alta",
+    "note": ""
+   }
+  ],
+  "Q141943015": [
+   {
+    "id": "PE275",
+    "name": "Museo Interactivo de Lima - Parque de la Imaginación - Ciencia y Tecnología",
+    "original_classification": "Ciencia y tecnología",
+    "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+    "page": 318,
+    "confidence": "alta",
+    "note": ""
+   }
+  ],
+  "Q6077638": [
+   {
+    "id": "PE293",
+    "name": "Museo Planetario y Observatorio de Lima Morro Solar",
+    "original_classification": "Ciencia y tecnología",
+    "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+    "page": 337,
+    "confidence": "alta",
+    "note": ""
+   }
+  ],
+  "Q6975186": [
+   {
+    "id": "PE375",
+    "name": "Museo Ferroviario de Tacna",
+    "original_classification": "Histórica",
+    "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+    "page": 431,
+    "confidence": "alta",
+    "note": ""
+   }
+  ],
+  "Q96748204": [
+   {
+    "id": "PE085",
+    "name": "Museo de Sitio Naval Submarino Abtao",
+    "original_classification": "Histórica e industrial",
+    "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+    "page": 117,
+    "confidence": "alta",
+    "note": ""
+   }
+  ],
+  "Q16609830": [
+   {
+    "id": "PE087",
+    "name": "Museo Naval del Perú Sede Callao Capitán de Navío “Julio José Elías Murguía”",
+    "original_classification": "Arqueológica, histórico-artística, histórica e industrial",
+    "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+    "page": 120,
+    "confidence": "media",
+    "note": "Sede Callao del Museo Naval."
+   }
+  ],
+  "Q91588975": [
+   {
+    "id": "PE289",
+    "name": "Museo Naval Casa Grau de Lima",
+    "original_classification": "Histórica",
+    "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+    "page": 332,
+    "confidence": "alta",
+    "note": ""
+   }
+  ],
+  "Q9046762": [
+   {
+    "id": "PE341",
+    "name": "Museo Polivalente Elba Aranda de Sarango",
+    "original_classification": "Arqueológica y paleontológica",
+    "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+    "page": 392,
+    "confidence": "alta",
+    "note": ""
+   }
+  ],
+  "Q50379961": [
+   {
+    "id": "PE366",
+    "name": "Museo Departamental San Martín",
+    "original_classification": "Arqueológica, artística, etnográfica, histórica y paleontológica",
+    "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+    "page": 420,
+    "confidence": "alta",
+    "note": ""
+   }
+  ],
+  "Q96743496": [
+   {
+    "id": "PE066",
+    "name": "Museo Cultural Huauco",
+    "original_classification": "Paleontológica, arqueológica, histórica y etnográfica",
+    "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+    "page": 97,
+    "confidence": "alta",
+    "note": ""
+   }
+  ],
+  "Q131987487": [
+   {
+    "id": "PE113",
+    "name": "Sala de Exposición de Pikillaqta",
+    "original_classification": "Paleontológica y arqueológica",
+    "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+    "page": 147,
+    "confidence": "alta",
+    "note": ""
+   }
+  ],
+  "Q96207040": [
+   {
+    "id": "PE002",
+    "name": "Museo Jalca Grande, Historia, Naturaleza y Cultura Viva",
+    "original_classification": "Arqueológica y etnográfica",
+    "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+    "page": 25,
+    "confidence": "alta",
+    "note": ""
+   }
+  ],
+  "Q28946327": [
+   {
+    "id": "PE007",
+    "name": "Museo Arqueológico de las Tecnologías Andinas",
+    "original_classification": "Arqueológica",
+    "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+    "page": 32,
+    "confidence": "alta",
+    "note": ""
+   }
+  ],
+  "Q24886220": [
+   {
+    "id": "PE374",
+    "name": "Museo del Desierto y Mar de Ite",
+    "original_classification": "Arqueológica, histórica y ciencias naturales",
+    "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+    "page": 430,
+    "confidence": "alta",
+    "note": "Ficha sin P31: invisible para cualquier consulta de museos."
+   }
+  ],
+  "Q117252713": [
+   {
+    "id": "PE311",
+    "name": "Museo Herbario Amazonense",
+    "original_classification": "Historia natural",
+    "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+    "page": 357,
+    "confidence": "media",
+    "note": "Ficha del herbario como organización."
+   }
+  ],
+  "Q6063110": [
+   {
+    "id": "PE385",
+    "name": "Museo Regional de Ucayali Zoológico Parque Natural de Pucallpa",
+    "original_classification": "Etnográfica e historia natural",
+    "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+    "page": 444,
+    "confidence": "media",
+    "note": "Ficha del zoológico; el museo regional no tiene ficha propia."
+   }
+  ],
+  "Q42903146": [
+   {
+    "id": "VE024",
+    "name": "Museo Taller “Ángel Segundo López”",
+    "original_classification": "Colecciones naturales",
+    "source": "Directorios estatales de museos de Venezuela (Falcón, Carabobo, Guárico), extracción ICOM del equipo",
+    "page": 2,
+    "confidence": "media",
+    "note": "Ficha como bien cultural, sin P31 museo."
+   }
+  ],
+  "Q3514036": [
+   {
+    "id": "VE026",
+    "name": "TAIMA-TAIMA",
+    "original_classification": "Colecciones naturales",
+    "source": "Directorios estatales de museos de Venezuela (Falcón, Carabobo, Guárico), extracción ICOM del equipo",
+    "page": 2,
+    "confidence": "media",
+    "note": "Ficha del yacimiento; el directorio lo registra como colección natural."
+   }
+  ]
+ },
+ "outside_records": {
+  "ve": [
+   {
+    "qid": "Q3791776",
+    "labels": {
+     "es": "Planetario Humboldt",
+     "en": "Planetario Humboldt"
+    },
+    "descriptions": {
+     "es": null,
+     "en": "national historical monument of Venezuela in Caracas"
+    },
+    "aliases": {
+     "es": [],
+     "en": []
+    },
+    "scope_roots": [],
+    "types": [
+     {
+      "qid": "Q2065736",
+      "label": "bien cultural"
+     }
+    ],
+    "countries": [
+     {
+      "qid": "Q717",
+      "label": "Venezuela"
+     }
+    ],
+    "territories": [
+     {
+      "qid": "Q1533",
+      "label": "Caracas"
+     }
+    ],
+    "operators": [],
+    "subjects": [],
+    "addresses": [],
+    "websites": [],
+    "images": [],
+    "inception": [],
+    "coordinates": [
+     {
+      "latitude": 10.4925,
+      "longitude": -66.8375,
+      "precision": null,
+      "globe": "http://www.wikidata.org/entity/Q2"
+     }
+    ],
+    "claim_states": {},
+    "revision_id": null,
+    "modified": null,
+    "review_status": "unreviewed",
+    "country_membership": "search-unconfirmed",
+    "selection_country_qid": "Q717",
+    "audit_status": "outside-query",
+    "audit_note": "Planetario sin P31 planetario: fuera de la consulta oficial (propuesta MV-01)."
+   },
+   {
+    "qid": "Q5098175",
+    "labels": {
+     "es": "Museo de los Niños",
+     "en": "Children's Museum of Caracas"
+    },
+    "descriptions": {
+     "es": null,
+     "en": "museum in Caracas, Venezuela"
+    },
+    "aliases": {
+     "es": [],
+     "en": []
+    },
+    "scope_roots": [],
+    "types": [
+     {
+      "qid": "Q157031",
+      "label": "fundación"
+     }
+    ],
+    "countries": [
+     {
+      "qid": "Q717",
+      "label": "Venezuela"
+     }
+    ],
+    "territories": [
+     {
+      "qid": "Q1533",
+      "label": "Caracas"
+     }
+    ],
+    "operators": [],
+    "subjects": [],
+    "addresses": [],
+    "websites": [
+     "http://www.maravillosarealidad.com/"
+    ],
+    "images": [],
+    "inception": [],
+    "coordinates": [
+     {
+      "latitude": 10.499127,
+      "longitude": -66.90245,
+      "precision": null,
+      "globe": "http://www.wikidata.org/entity/Q2"
+     }
+    ],
+    "claim_states": {},
+    "revision_id": null,
+    "modified": null,
+    "review_status": "unreviewed",
+    "country_membership": "search-unconfirmed",
+    "selection_country_qid": "Q717",
+    "audit_status": "outside-query",
+    "audit_note": "Museo de ciencia y tecnología modelado solo como «fundación»."
+   },
+   {
+    "qid": "Q42903146",
+    "labels": {
+     "es": "Museo Angel Segundo López",
+     "en": null
+    },
+    "descriptions": {
+     "es": null,
+     "en": "national historical monument of Venezuela in Taratara"
+    },
+    "aliases": {
+     "es": [],
+     "en": []
+    },
+    "scope_roots": [],
+    "types": [
+     {
+      "qid": "Q2065736",
+      "label": "bien cultural"
+     }
+    ],
+    "countries": [
+     {
+      "qid": "Q717",
+      "label": "Venezuela"
+     }
+    ],
+    "territories": [],
+    "operators": [],
+    "subjects": [],
+    "addresses": [],
+    "websites": [],
+    "images": [],
+    "inception": [],
+    "coordinates": [],
+    "claim_states": {},
+    "revision_id": null,
+    "modified": null,
+    "review_status": "unreviewed",
+    "country_membership": "search-unconfirmed",
+    "selection_country_qid": "Q717",
+    "audit_status": "outside-query",
+    "audit_note": "Registrado como colección natural en el directorio de Falcón; sin P31 museo."
+   }
+  ],
+  "pe": [
+   {
+    "qid": "Q24886220",
+    "labels": {
+     "es": "Museo del Desierto y Mar de Ite",
+     "en": null
+    },
+    "descriptions": {
+     "es": null,
+     "en": null
+    },
+    "aliases": {
+     "es": [],
+     "en": []
+    },
+    "scope_roots": [],
+    "types": [],
+    "countries": [
+     {
+      "qid": "Q419",
+      "label": "Perú"
+     }
+    ],
+    "territories": [],
+    "operators": [],
+    "subjects": [],
+    "addresses": [],
+    "websites": [],
+    "images": [],
+    "inception": [],
+    "coordinates": [],
+    "claim_states": {},
+    "revision_id": null,
+    "modified": null,
+    "review_status": "unreviewed",
+    "country_membership": "search-unconfirmed",
+    "selection_country_qid": "Q419",
+    "audit_status": "outside-query",
+    "audit_note": "Ficha sin P31 (propuesta MV-02)."
+   }
+  ],
+  "ec": [
+   {
+    "qid": "Q2581892",
+    "labels": {
+     "es": "Observatorio Astronómico de Quito",
+     "en": "Quito Astronomical Observatory"
+    },
+    "descriptions": {
+     "es": null,
+     "en": null
+    },
+    "aliases": {
+     "es": [],
+     "en": []
+    },
+    "scope_roots": [],
+    "types": [
+     {
+      "qid": "Q1254933",
+      "label": "observatorio astronómico"
+     }
+    ],
+    "countries": [
+     {
+      "qid": "Q736",
+      "label": "Ecuador"
+     }
+    ],
+    "territories": [
+     {
+      "qid": "Q2900",
+      "label": "Quito"
+     }
+    ],
+    "operators": [],
+    "subjects": [],
+    "addresses": [],
+    "websites": [
+     "https://oaq.epn.edu.ec/"
+    ],
+    "images": [],
+    "inception": [],
+    "coordinates": [
+     {
+      "latitude": -0.214944444,
+      "longitude": -78.502583333,
+      "precision": null,
+      "globe": "http://www.wikidata.org/entity/Q2"
+     }
+    ],
+    "claim_states": {},
+    "revision_id": null,
+    "modified": null,
+    "review_status": "unreviewed",
+    "country_membership": "search-unconfirmed",
+    "selection_country_qid": "Q736",
+    "audit_status": "outside-query",
+    "audit_note": "El directorio registra su museo; la ficha no es de museo (propuesta MV-06)."
+   }
+  ]
+ },
+ "omissions": [
+  {
+   "id": "EC151",
+   "country": "ec",
+   "country_qid": "Q736",
+   "name": "Museo Interactivo de Ciencia (MIC)",
+   "province": "Pichincha",
+   "city": "Quito",
+   "original_classification": "Ciencia y Tecnología",
+   "source": "Directorio Red Ecuatoriana de Museos 2019 (Ministerio de Cultura y Patrimonio del Ecuador)",
+   "page": 191,
+   "website": "www.museo-ciencia.gob.ec / www.fundacionmuseoquito.gob.ec",
+   "primary_discipline": "CA02",
+   "secondary_disciplines": [
+    "CN01"
+   ],
+   "multidisciplinary": true,
+   "proposed_wikidata_class": "centro de ciencias (Q3499307)",
+   "qid": null,
+   "status": "possible-omission",
+   "identity_note": "Sin ficha tras búsqueda por etiqueta y texto completo."
+  },
+  {
+   "id": "EC162",
+   "country": "ec",
+   "country_qid": "Q736",
+   "name": "Centro Cultural - Planetario del Instituto Geográfico Militar",
+   "province": "Pichincha",
+   "city": "Quito",
+   "original_classification": "Ciencia y Tecnología",
+   "source": "Directorio Red Ecuatoriana de Museos 2019 (Ministerio de Cultura y Patrimonio del Ecuador)",
+   "page": 202,
+   "website": "www.igm.gob.ec",
+   "primary_discipline": "CN04",
+   "secondary_disciplines": [],
+   "multidisciplinary": false,
+   "proposed_wikidata_class": "planetario (Q148319)",
+   "qid": null,
+   "status": "possible-omission",
+   "identity_note": "Sin ficha tras búsqueda por etiqueta y texto completo."
+  },
+  {
+   "id": "EC168",
+   "country": "ec",
+   "country_qid": "Q736",
+   "name": "Yaku Parque Museo del Agua",
+   "province": "Pichincha",
+   "city": "Quito",
+   "original_classification": "Ciencias e Historia Natural",
+   "source": "Directorio Red Ecuatoriana de Museos 2019 (Ministerio de Cultura y Patrimonio del Ecuador)",
+   "page": 208,
+   "website": "www.yakumuseoagua.gob.ec / www.fundacionmuseoquito.gob.ec",
+   "primary_discipline": "CN08",
+   "secondary_disciplines": [
+    "CN05"
+   ],
+   "multidisciplinary": false,
+   "proposed_wikidata_class": "museo científico (Q588140)",
+   "qid": null,
+   "status": "possible-omission",
+   "identity_note": "Sin ficha tras búsqueda por etiqueta y texto completo."
+  },
+  {
+   "id": "EC169",
+   "country": "ec",
+   "country_qid": "Q736",
+   "name": "Museo Zoológico",
+   "province": "Pichincha",
+   "city": "Quito",
+   "original_classification": "Ciencias e Historia Natural",
+   "source": "Directorio Red Ecuatoriana de Museos 2019 (Ministerio de Cultura y Patrimonio del Ecuador)",
+   "page": 209,
+   "website": "www.uce.edu.ec/museo",
+   "primary_discipline": "CN03",
+   "secondary_disciplines": [
+    "CN07"
+   ],
+   "multidisciplinary": false,
+   "proposed_wikidata_class": "museo zoológico (Q26959059)",
+   "qid": null,
+   "status": "possible-omission",
+   "identity_note": "Museo de la Universidad Central; no confundir con QCAZ (PUCE, Q22111683)."
+  },
+  {
+   "id": "EC129",
+   "country": "ec",
+   "country_qid": "Q736",
+   "name": "Museo de Ciencias Naturales",
+   "province": "Pichincha",
+   "city": "Quito",
+   "original_classification": "Ciencias e Historia Natural",
+   "source": "Directorio Red Ecuatoriana de Museos 2019 (Ministerio de Cultura y Patrimonio del Ecuador)",
+   "page": 169,
+   "website": "www.imejia.edu.ec",
+   "primary_discipline": "CN07",
+   "secondary_disciplines": [
+    "CN03"
+   ],
+   "multidisciplinary": false,
+   "proposed_wikidata_class": "museo de historia natural (Q1970365)",
+   "qid": null,
+   "status": "possible-omission",
+   "identity_note": "Museo del Instituto Nacional Mejía; no confundir con Q23072880."
+  },
+  {
+   "id": "EC022",
+   "country": "ec",
+   "country_qid": "Q736",
+   "name": "Museo de Ciencias Naturales",
+   "province": "Chimborazo",
+   "city": "Riobamba",
+   "original_classification": "Ciencias e Historia Natural",
+   "source": "Directorio Red Ecuatoriana de Museos 2019 (Ministerio de Cultura y Patrimonio del Ecuador)",
+   "page": 46,
+   "website": "www.colegiomaldonado.edu.ec",
+   "primary_discipline": "CN07",
+   "secondary_disciplines": [
+    "CN03"
+   ],
+   "multidisciplinary": false,
+   "proposed_wikidata_class": "museo de historia natural (Q1970365)",
+   "qid": null,
+   "status": "possible-omission",
+   "identity_note": "Sin ficha tras búsqueda por etiqueta y texto completo."
+  },
+  {
+   "id": "EC020",
+   "country": "ec",
+   "country_qid": "Q736",
+   "name": "Museo Zoológico Rafael Betancourt",
+   "province": "Cotopaxi",
+   "city": "Latacunga",
+   "original_classification": "Arqueología / Ciencias e Historia Natural / Ciencia y Tecnología",
+   "source": "Directorio Red Ecuatoriana de Museos 2019 (Ministerio de Cultura y Patrimonio del Ecuador)",
+   "page": 43,
+   "website": null,
+   "primary_discipline": "CN03",
+   "secondary_disciplines": [
+    "CS05"
+   ],
+   "multidisciplinary": false,
+   "proposed_wikidata_class": "museo zoológico (Q26959059)",
+   "qid": null,
+   "status": "possible-omission",
+   "identity_note": "Sin ficha tras búsqueda por etiqueta y texto completo."
+  },
+  {
+   "id": "EC061",
+   "country": "ec",
+   "country_qid": "Q736",
+   "name": "Museo de Ballenas",
+   "province": "Santa Elena",
+   "city": "Salinas",
+   "original_classification": "Ciencias e Historia Natural",
+   "source": "Directorio Red Ecuatoriana de Museos 2019 (Ministerio de Cultura y Patrimonio del Ecuador)",
+   "page": 92,
+   "website": "www.museodeballenas.org",
+   "primary_discipline": "CN03",
+   "secondary_disciplines": [
+    "CN06"
+   ],
+   "multidisciplinary": false,
+   "proposed_wikidata_class": "museo de historia natural (Q1970365)",
+   "qid": null,
+   "status": "possible-omission",
+   "identity_note": "Sin ficha tras búsqueda por etiqueta y texto completo."
+  },
+  {
+   "id": "EC095",
+   "country": "ec",
+   "country_qid": "Q736",
+   "name": "Museo Mineralógico Magner Turner",
+   "province": "El Oro",
+   "city": "Portovelo",
+   "original_classification": "Ciencias e Historia Natural",
+   "source": "Directorio Red Ecuatoriana de Museos 2019 (Ministerio de Cultura y Patrimonio del Ecuador)",
+   "page": 130,
+   "website": null,
+   "primary_discipline": "CN05",
+   "secondary_disciplines": [],
+   "multidisciplinary": false,
+   "proposed_wikidata_class": "museo de mineralogía (Q4294133)",
+   "qid": null,
+   "status": "possible-omission",
+   "identity_note": "Sin ficha tras búsqueda por etiqueta y texto completo."
+  },
+  {
+   "id": "EC003",
+   "country": "ec",
+   "country_qid": "Q736",
+   "name": "Museo Paleontológico",
+   "province": "Carchi",
+   "city": "Bolívar",
+   "original_classification": "Arqueología / Ciencias e Historia Natural",
+   "source": "Directorio Red Ecuatoriana de Museos 2019 (Ministerio de Cultura y Patrimonio del Ecuador)",
+   "page": 19,
+   "website": "www.museopaleotologicodebolivar",
+   "primary_discipline": "CN07",
+   "secondary_disciplines": [
+    "CS05"
+   ],
+   "multidisciplinary": false,
+   "proposed_wikidata_class": "museo paleontológico (Q65611482)",
+   "qid": null,
+   "status": "possible-omission",
+   "identity_note": "No es el Megaterio (Santa Elena); museo de Bolívar, Carchi sin ficha."
+  },
+  {
+   "id": "EC070",
+   "country": "ec",
+   "country_qid": "Q736",
+   "name": "Museo de la Medicina Guillermo Aguilar Maldonado",
+   "province": "Azuay",
+   "city": "Cuenca",
+   "original_classification": "Historia / Ciencia y Tecnología",
+   "source": "Directorio Red Ecuatoriana de Museos 2019 (Ministerio de Cultura y Patrimonio del Ecuador)",
+   "page": 102,
+   "website": null,
+   "primary_discipline": "CA01",
+   "secondary_disciplines": [
+    "CS06"
+   ],
+   "multidisciplinary": false,
+   "proposed_wikidata_class": "museo médico (Q3329663)",
+   "qid": null,
+   "status": "possible-omission",
+   "identity_note": "Sin ficha tras búsqueda por etiqueta y texto completo."
+  },
+  {
+   "id": "EC166",
+   "country": "ec",
+   "country_qid": "Q736",
+   "name": "Museo Universitario (MUCE)",
+   "province": "Pichincha",
+   "city": "Quito",
+   "original_classification": "Ciencia y Tecnología",
+   "source": "Directorio Red Ecuatoriana de Museos 2019 (Ministerio de Cultura y Patrimonio del Ecuador)",
+   "page": 206,
+   "website": "www.uce.edu.ec/museo",
+   "primary_discipline": null,
+   "secondary_disciplines": [
+    "CN03",
+    "CS05"
+   ],
+   "multidisciplinary": true,
+   "proposed_wikidata_class": "museo universitario (por definir)",
+   "qid": null,
+   "status": "possible-omission",
+   "identity_note": "Sin ficha tras búsqueda por etiqueta y texto completo."
+  },
+  {
+   "id": "PE036",
+   "country": "pe",
+   "country_qid": "Q419",
+   "name": "Museo de Historia Natural (MUSA), Universidad Nacional de San Agustín de Arequipa",
+   "province": "Arequipa",
+   "city": "Arequipa",
+   "original_classification": "Historia natural",
+   "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+   "page": 64,
+   "website": null,
+   "primary_discipline": "CN07",
+   "secondary_disciplines": [
+    "CN03"
+   ],
+   "multidisciplinary": false,
+   "proposed_wikidata_class": "museo de historia natural (Q1970365)",
+   "qid": null,
+   "status": "possible-omission",
+   "identity_note": "Sin ficha tras búsqueda por etiqueta y texto completo."
+  },
+  {
+   "id": "PE065",
+   "country": "pe",
+   "country_qid": "Q419",
+   "name": "Museo Botánico Herbario CPUN “Isidoro Sánchez Vega-UNC”",
+   "province": "Cajamarca",
+   "city": "Cajamarca",
+   "original_classification": "Ciencias naturales",
+   "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+   "page": 96,
+   "website": null,
+   "primary_discipline": "CN03",
+   "secondary_disciplines": [],
+   "multidisciplinary": false,
+   "proposed_wikidata_class": "museo botánico (Q26959050)",
+   "qid": null,
+   "status": "possible-omission",
+   "identity_note": "Sin ficha tras búsqueda por etiqueta y texto completo."
+  },
+  {
+   "id": "PE070",
+   "country": "pe",
+   "country_qid": "Q419",
+   "name": "Museo de Entomología de la Facultad de Ciencias Agrarias de la Universidad Nacional de Cajamarca",
+   "province": "Cajamarca",
+   "city": "Cajamarca",
+   "original_classification": "Ciencias naturales",
+   "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+   "page": 101,
+   "website": null,
+   "primary_discipline": "CN03",
+   "secondary_disciplines": [
+    "CA07"
+   ],
+   "multidisciplinary": false,
+   "proposed_wikidata_class": "museo entomológico (Q63161001)",
+   "qid": null,
+   "status": "possible-omission",
+   "identity_note": "Sin ficha tras búsqueda por etiqueta y texto completo."
+  },
+  {
+   "id": "PE074",
+   "country": "pe",
+   "country_qid": "Q419",
+   "name": "Museo de Zoología de la Universidad Nacional de Cajamarca",
+   "province": "Cajamarca",
+   "city": "Cajamarca",
+   "original_classification": "Ciencias Naturales",
+   "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+   "page": 105,
+   "website": null,
+   "primary_discipline": "CN03",
+   "secondary_disciplines": [],
+   "multidisciplinary": false,
+   "proposed_wikidata_class": "museo zoológico (Q26959059)",
+   "qid": null,
+   "status": "possible-omission",
+   "identity_note": "Sin ficha tras búsqueda por etiqueta y texto completo."
+  },
+  {
+   "id": "PE128",
+   "country": "pe",
+   "country_qid": "Q419",
+   "name": "Museo de Zoología de la Universidad Agraria de la Selva",
+   "province": "Huánuco",
+   "city": "Rupa",
+   "original_classification": "Ciencias naturales y entomológicas",
+   "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+   "page": 164,
+   "website": null,
+   "primary_discipline": "CN03",
+   "secondary_disciplines": [
+    "CA07"
+   ],
+   "multidisciplinary": false,
+   "proposed_wikidata_class": "museo zoológico (Q26959059)",
+   "qid": null,
+   "status": "possible-omission",
+   "identity_note": "Sin ficha tras búsqueda por etiqueta y texto completo."
+  },
+  {
+   "id": "PE142",
+   "country": "pe",
+   "country_qid": "Q419",
+   "name": "Museo Paleontológico de Ocucaje",
+   "province": "Ica",
+   "city": "Ocucaje",
+   "original_classification": "Historia natural",
+   "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+   "page": 179,
+   "website": null,
+   "primary_discipline": "CN07",
+   "secondary_disciplines": [
+    "CN05"
+   ],
+   "multidisciplinary": false,
+   "proposed_wikidata_class": "museo paleontológico (Q65611482)",
+   "qid": null,
+   "status": "possible-omission",
+   "identity_note": "Sin ficha tras búsqueda por etiqueta y texto completo."
+  },
+  {
+   "id": "PE167",
+   "country": "pe",
+   "country_qid": "Q419",
+   "name": "Museo Paleontológico de Huacrapuquio",
+   "province": "Junín",
+   "city": "Huacrapuquio",
+   "original_classification": "Historia natural",
+   "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+   "page": 205,
+   "website": null,
+   "primary_discipline": "CN07",
+   "secondary_disciplines": [
+    "CN05"
+   ],
+   "multidisciplinary": false,
+   "proposed_wikidata_class": "museo paleontológico (Q65611482)",
+   "qid": null,
+   "status": "possible-omission",
+   "identity_note": "Sin ficha tras búsqueda por etiqueta y texto completo."
+  },
+  {
+   "id": "PE180",
+   "country": "pe",
+   "country_qid": "Q419",
+   "name": "Museo de Historia Natural y Cultural UPAO",
+   "province": "La Libertad",
+   "city": "Trujillo",
+   "original_classification": "Arqueológica e historia natural",
+   "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+   "page": 220,
+   "website": "https://upao.edu.pe/investigacion/museo/",
+   "primary_discipline": "CN07",
+   "secondary_disciplines": [
+    "CS05"
+   ],
+   "multidisciplinary": false,
+   "proposed_wikidata_class": "museo de historia natural (Q1970365)",
+   "qid": null,
+   "status": "possible-omission",
+   "identity_note": "Sin ficha tras búsqueda por etiqueta y texto completo."
+  },
+  {
+   "id": "PE240",
+   "country": "pe",
+   "country_qid": "Q419",
+   "name": "Museo de Historia Natural “Vera Alleman H.” de la Universidad Ricardo Palma",
+   "province": "Lima",
+   "city": "Santiago de Surco",
+   "original_classification": "Historia natural",
+   "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+   "page": 283,
+   "website": "www.urp.edu.pe/museo",
+   "primary_discipline": "CN07",
+   "secondary_disciplines": [
+    "CN03"
+   ],
+   "multidisciplinary": false,
+   "proposed_wikidata_class": "museo de historia natural (Q1970365)",
+   "qid": null,
+   "status": "possible-omission",
+   "identity_note": "Sin ficha tras búsqueda por etiqueta y texto completo."
+  },
+  {
+   "id": "PE241",
+   "country": "pe",
+   "country_qid": "Q419",
+   "name": "Museo de Historia Natural FCCNM Universidad Nacional Federico Villareal",
+   "province": "Lima",
+   "city": "El Agustino",
+   "original_classification": "Historia natural",
+   "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+   "page": 284,
+   "website": null,
+   "primary_discipline": "CN07",
+   "secondary_disciplines": [
+    "CN03"
+   ],
+   "multidisciplinary": false,
+   "proposed_wikidata_class": "museo de historia natural (Q1970365)",
+   "qid": null,
+   "status": "possible-omission",
+   "identity_note": "Sin ficha tras búsqueda por etiqueta y texto completo."
+  },
+  {
+   "id": "PE250",
+   "country": "pe",
+   "country_qid": "Q419",
+   "name": "Museo de Mineralogía y Paleontología - UNI",
+   "province": "Lima",
+   "city": "Rímac",
+   "original_classification": "Historia natural",
+   "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+   "page": 293,
+   "website": null,
+   "primary_discipline": "CN05",
+   "secondary_disciplines": [
+    "CN07"
+   ],
+   "multidisciplinary": false,
+   "proposed_wikidata_class": "museo de mineralogía (Q4294133)",
+   "qid": null,
+   "status": "possible-omission",
+   "identity_note": "Sin ficha tras búsqueda por etiqueta y texto completo."
+  },
+  {
+   "id": "PE253",
+   "country": "pe",
+   "country_qid": "Q419",
+   "name": "Museo de Robótica y Tecnología del Perú",
+   "province": "Lima",
+   "city": "Lima",
+   "original_classification": "Ciencia y tecnología",
+   "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+   "page": 296,
+   "website": "http://museoderoboticadelpe.wix.com/jimcaf",
+   "primary_discipline": "CA04",
+   "secondary_disciplines": [
+    "CA03"
+   ],
+   "multidisciplinary": false,
+   "proposed_wikidata_class": "museo tecnológico (Q2398990)",
+   "qid": null,
+   "status": "possible-omission",
+   "identity_note": "Sin ficha tras búsqueda por etiqueta y texto completo."
+  },
+  {
+   "id": "PE266",
+   "country": "pe",
+   "country_qid": "Q419",
+   "name": "Museo del Petróleo",
+   "province": "Lima",
+   "city": "San Miguel",
+   "original_classification": "Ciencia y tecnología",
+   "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+   "page": 309,
+   "website": "https://www.petroperu.com.pe/museo/",
+   "primary_discipline": "CA05",
+   "secondary_disciplines": [],
+   "multidisciplinary": false,
+   "proposed_wikidata_class": "museo tecnológico (Q2398990)",
+   "qid": null,
+   "status": "possible-omission",
+   "identity_note": "Sin ficha tras búsqueda por etiqueta y texto completo."
+  },
+  {
+   "id": "PE381",
+   "country": "pe",
+   "country_qid": "Q419",
+   "name": "Museo Entomológico de la Facultad de Ciencias Agrarias de la Universidad Nacional de Tumbes",
+   "province": "Tumbes",
+   "city": "Corrales",
+   "original_classification": "Historia natural",
+   "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+   "page": 439,
+   "website": "http://www.untumbes.edu.pe/vinvestigacion/paginas/museo-de-entomologia.php",
+   "primary_discipline": "CN03",
+   "secondary_disciplines": [
+    "CA07"
+   ],
+   "multidisciplinary": false,
+   "proposed_wikidata_class": "museo entomológico (Q63161001)",
+   "qid": null,
+   "status": "possible-omission",
+   "identity_note": "Sin ficha tras búsqueda por etiqueta y texto completo."
+  },
+  {
+   "id": "PE054",
+   "country": "pe",
+   "country_qid": "Q419",
+   "name": "Museo de Sitio de la Reserva Nacional Pampa Galeras Bárbara D’Achille",
+   "province": "Ayacucho",
+   "city": "Lucanas",
+   "original_classification": "Historia natural",
+   "source": "Guía de Museos e Instituciones Museales del Perú 2023 (Ministerio de Cultura del Perú)",
+   "page": 84,
+   "website": "https://old.sernanp.gob.pe/sernanp/baselegal.jsp?ID=30",
+   "primary_discipline": "CN08",
+   "secondary_disciplines": [
+    "CN03"
+   ],
+   "multidisciplinary": false,
+   "proposed_wikidata_class": "museo de historia natural (Q1970365)",
+   "qid": null,
+   "status": "possible-omission",
+   "identity_note": "Existe la reserva (Q2423025), no el museo de sitio."
+  },
+  {
+   "id": "VE025",
+   "country": "ve",
+   "country_qid": "Q717",
+   "name": "Museo Paleontológico de Urumaco",
+   "province": "Falcón",
+   "city": null,
+   "original_classification": "Colecciones naturales",
+   "source": "Directorios estatales de museos de Venezuela (Falcón, Carabobo, Guárico), extracción ICOM del equipo",
+   "page": 2,
+   "website": null,
+   "primary_discipline": "CN07",
+   "secondary_disciplines": [
+    "CN05"
+   ],
+   "multidisciplinary": false,
+   "proposed_wikidata_class": "museo paleontológico (Q65611482)",
+   "qid": null,
+   "status": "possible-omission",
+   "identity_note": "Existe la Formación Urumaco (Q28812423), no el museo."
+  },
+  {
+   "id": "VE023",
+   "country": "ve",
+   "country_qid": "Q717",
+   "name": "Museo de Anatomía Animal “Quiterio N",
+   "province": "Falcón",
+   "city": null,
+   "original_classification": "Museos de Ciencia",
+   "source": "Directorios estatales de museos de Venezuela (Falcón, Carabobo, Guárico), extracción ICOM del equipo",
+   "page": 2,
+   "website": null,
+   "primary_discipline": "CA01",
+   "secondary_disciplines": [
+    "CN03"
+   ],
+   "multidisciplinary": false,
+   "proposed_wikidata_class": "museo anatómico (Q26958703)",
+   "qid": null,
+   "status": "possible-omission",
+   "identity_note": "Sin ficha tras búsqueda por etiqueta y texto completo."
+  },
+  {
+   "id": "VE022",
+   "country": "ve",
+   "country_qid": "Q717",
+   "name": "Museo de Arte y Ciencia “José María Cr",
+   "province": "Falcón",
+   "city": null,
+   "original_classification": "Museos de Ciencia",
+   "source": "Directorios estatales de museos de Venezuela (Falcón, Carabobo, Guárico), extracción ICOM del equipo",
+   "page": 2,
+   "website": null,
+   "primary_discipline": null,
+   "secondary_disciplines": [
+    "CN07",
+    "CS05"
+   ],
+   "multidisciplinary": true,
+   "proposed_wikidata_class": "museo científico (Q588140)",
+   "qid": null,
+   "status": "possible-omission",
+   "identity_note": "Sin ficha tras búsqueda por etiqueta y texto completo."
+  }
+ ],
+ "proposals": [
+  {
+   "id": "MV-01",
+   "qid": "Q3791776",
+   "country": "ve",
+   "name": "Planetario Humboldt",
+   "prop": "P31 (instancia de)",
+   "current": "bien cultural (Q2065736)",
+   "proposed": "añadir planetario (Q148319)",
+   "problem": "Planetario real fuera de la consulta oficial: P31 solo «bien cultural».",
+   "source": "La Patilla (14-10-2023): «Cientos de caraqueños acudieron… al Planetario Humboldt para observar el eclipse».",
+   "url": "https://www.lapatilla.com/2023/10/14/cientos-de-caraquenos-acudieron-emocionados-al-planetario-humboldt-para-observar-el-eclipse-solar-anular/",
+   "why": "La función de planetario está documentada; conservar «bien cultural» y añadir el tipo. Venezuela pasaría de 0 a 1 planetario en el alcance oficial.",
+   "mv": "PL · CN04",
+   "impact": "Entra al alcance oficial",
+   "priority": "Alta",
+   "status": "draft-ready-for-manual-edit",
+   "consulted_on": "2026-11-27"
+  },
+  {
+   "id": "MV-02",
+   "qid": "Q24886220",
+   "country": "pe",
+   "name": "Museo del Desierto y Mar de Ite",
+   "prop": "P31, P131, descripción",
+   "current": "sin P31 (solo P17 Perú); etiqueta «El museo del desierto y el mar /Museo de ITE»",
+   "proposed": "P31 museo (Q33506); P131 distrito de Ite; etiqueta «Museo del Desierto y Mar de Ite»; descripción es/en",
+   "problem": "Ficha sin «instancia de»: ninguna consulta de museos la encuentra.",
+   "source": "Guía de Museos e Instituciones Museales del Perú 2023, p. 430 (Arqueológica, histórica y ciencias naturales; Carretera Costanera km 92, Ite).",
+   "url": "",
+   "why": "La guía oficial documenta el museo y su temática mixta. Sin P31 la ficha no cuenta en ningún inventario.",
+   "mv": "MD · CS05, CS06, CN08",
+   "impact": "Entra al inventario de museos",
+   "priority": "Alta",
+   "status": "draft-ready-for-manual-edit",
+   "consulted_on": "2026-11-27"
+  },
+  {
+   "id": "MV-03",
+   "qid": "Q133279031",
+   "country": "pe",
+   "name": "Museo Yavarí",
+   "prop": "P279 (subclase de), P131",
+   "current": "P31 barco museo + P279 museo marítimo",
+   "proposed": "eliminar P279 (es un objeto, no una clase); añadir P131 Puno",
+   "problem": "Modelado como clase: aparece como subclase de museo científico y distorsiona las consultas con P279*.",
+   "source": "Guía de Museos e Instituciones Museales del Perú 2023, p. 396 (Buque Museo Yavarí, muelle del lago Titicaca, Puno).",
+   "url": "",
+   "why": "Un buque museo concreto es una instancia (P31). Mantener P279 lo convierte en clase de toda la jerarquía.",
+   "mv": "CA06 · CS06",
+   "impact": "Corrige la jerarquía de clases",
+   "priority": "Alta",
+   "status": "draft-ready-for-manual-edit",
+   "consulted_on": "2026-11-27"
+  },
+  {
+   "id": "MV-04",
+   "qid": "Q6034022",
+   "country": "ec",
+   "name": "Museo de Historia Natural Gustavo Orcés V.",
+   "prop": "P31, P131, descripción es",
+   "current": "museo (Q33506)",
+   "proposed": "museo de historia natural (Q1970365); P131 Quito (Q2900); descripción es",
+   "problem": "Museo científico con clasificación genérica; queda fuera del alcance oficial.",
+   "source": "Directorio Red Ecuatoriana de Museos 2019, p. 170 (Ciencias e Historia Natural, EPN). Carta oficial EPN (2021).",
+   "url": "https://www.epn.edu.ec/wp-content/uploads/2021/06/CARTA-INVITACION.pdf",
+   "why": "Dos fuentes independientes de Wikidata documentan su carácter de historia natural.",
+   "mv": "CN07 · CN03, CN05",
+   "impact": "Entra al alcance oficial",
+   "priority": "Alta",
+   "status": "draft-ready-for-manual-edit",
+   "consulted_on": "2026-11-27"
+  },
+  {
+   "id": "MV-05",
+   "qid": "Q5334343",
+   "country": "ec",
+   "name": "Museo Nacional de Medicina Eduardo Estrella",
+   "prop": "P31, P131, P6375",
+   "current": "museo nacional (Q17431399); sin coordenadas",
+   "proposed": "añadir museo médico (Q3329663); P131 Quito; P6375 «Calles Sodiro y Valparaíso, antiguo Hospital Eugenio Espejo»",
+   "problem": "Clasificación genérica y sin dirección ni coordenadas.",
+   "source": "Directorio Red Ecuatoriana de Museos 2019, p. 199 (Historia / Ciencia y Tecnología; Ministerio de Salud Pública).",
+   "url": "",
+   "why": "La temática médica consta en el directorio oficial. Coordenadas: verificar en sitio antes de añadirlas.",
+   "mv": "CA01 · CS06",
+   "impact": "Entra al alcance oficial",
+   "priority": "Media",
+   "status": "draft-ready-for-manual-edit",
+   "consulted_on": "2026-11-27"
+  },
+  {
+   "id": "MV-06",
+   "qid": "Q2581892",
+   "country": "ec",
+   "name": "Observatorio Astronómico de Quito",
+   "prop": "P31, descripción es",
+   "current": "observatorio astronómico (Q1254933); sin descripción",
+   "proposed": "añadir museo astronómico (Q26958712) o crear ficha del museo enlazada (P276); descripción es/en",
+   "problem": "El museo del observatorio existe pero no está modelado como museo.",
+   "source": "Directorio Red Ecuatoriana de Museos 2019, p. 179 (Museo del Observatorio Astronómico, Ciencia y Tecnología).",
+   "url": "https://oaq.epn.edu.ec/",
+   "why": "Proponer al WikiProject la opción de modelado (tipo adicional o ficha separada).",
+   "mv": "CN04 · CS06",
+   "impact": "Entra al alcance oficial",
+   "priority": "Media",
+   "status": "draft-ready-for-manual-edit",
+   "consulted_on": "2026-11-27"
+  },
+  {
+   "id": "MV-07",
+   "qid": "Q17623108",
+   "country": "pe",
+   "name": "Museo del Cerebro",
+   "prop": "P31, P856, P6375",
+   "current": "museo (Q33506)",
+   "proposed": "museo patológico (Q26959029); P856 https://www.incn.gob.pe/museo-del-cerebro/; P6375 «Jr. Áncash 1271, Lima»",
+   "problem": "Museo de neuropatología con clasificación genérica.",
+   "source": "Guía de Museos e Instituciones Museales del Perú 2023, p. 294 (Museo de Neuropatología; INCN).",
+   "url": "https://www.incn.gob.pe/museo-del-cerebro/",
+   "why": "La guía y el sitio del INCN documentan la colección de neuropatología.",
+   "mv": "CA01 · CN03",
+   "impact": "Entra al alcance oficial",
+   "priority": "Alta",
+   "status": "draft-ready-for-manual-edit",
+   "consulted_on": "2026-11-27"
+  },
+  {
+   "id": "MV-08",
+   "qid": "Q96755274",
+   "country": "pe",
+   "name": "Museo de Historia Natural Víctor Baca Aguinaga",
+   "prop": "P31, P6375, P571",
+   "current": "museo (Q33506); sin coordenadas",
+   "proposed": "museo de historia natural (Q1970365); P6375 «Calle Juan XXIII 391, Chiclayo»; P571 1995-09-21",
+   "problem": "Clasificación genérica, sin dirección ni coordenadas.",
+   "source": "Guía de Museos e Instituciones Museales del Perú 2023, p. 235 (Historia natural; Universidad Nacional Pedro Ruiz Gallo).",
+   "url": "",
+   "why": "Fuente oficial con fecha de inauguración y dirección.",
+   "mv": "CN07 · CN03",
+   "impact": "Entra al alcance oficial",
+   "priority": "Alta",
+   "status": "draft-ready-for-manual-edit",
+   "consulted_on": "2026-11-27"
+  },
+  {
+   "id": "MV-09",
+   "qid": "Q27866011",
+   "country": "pe",
+   "name": "Museo de la Electricidad",
+   "prop": "P31, P571, P6375",
+   "current": "museo (Q33506)",
+   "proposed": "museo tecnológico (Q2398990); P571 1994-08-09; P6375 «Av. Pedro de Osma 105, Barranco»",
+   "problem": "Museo de ciencia y tecnología con clasificación genérica.",
+   "source": "Guía de Museos e Instituciones Museales del Perú 2023, p. 289 (Ciencia y tecnología; Electroperú).",
+   "url": "http://www.electroperu.com.pe",
+   "why": "La guía oficial lo clasifica como ciencia y tecnología.",
+   "mv": "CA05 · CN01, CA02",
+   "impact": "Entra al alcance oficial",
+   "priority": "Media",
+   "status": "draft-ready-for-manual-edit",
+   "consulted_on": "2026-11-27"
+  },
+  {
+   "id": "MV-10",
+   "qid": "Q137921910",
+   "country": "pe",
+   "name": "Museo de Zoología Juan Ormea Rodríguez",
+   "prop": "P31, P571, P6375, P131",
+   "current": "museo (Q33506); P131 departamento de La Libertad",
+   "proposed": "museo zoológico (Q26959059); P571 1938; P6375 «Jr. San Martín 368, Trujillo»; P131 Trujillo",
+   "problem": "Museo zoológico universitario con clasificación genérica.",
+   "source": "Gutiérrez Ramos, J. N., revista Sciéndo (Universidad Nacional de Trujillo): museo fundado en 1938.",
+   "url": "https://revistas.unitru.edu.pe/index.php/SCIENDO/article/download/951/pdf_18/2588",
+   "why": "Publicación académica independiente documenta su fundación y colección.",
+   "mv": "CN03 · CN07",
+   "impact": "Entra al alcance oficial",
+   "priority": "Media",
+   "status": "draft-ready-for-manual-edit",
+   "consulted_on": "2026-11-27"
+  }
+ ],
+ "observations": [
+  {
+   "country": "ve",
+   "qid": "Q43008193 / Q5761575",
+   "name": "Centro de Arte La Estancia",
+   "finding": "Posible duplicado: dos fichas con el mismo nombre en Chacao.",
+   "action": "Revisar fusión"
+  },
+  {
+   "country": "ec",
+   "qid": "Q23072880 / Q56569631",
+   "name": "Museo Ecuatoriano de Ciencias Naturales / INABIO",
+   "finding": "Misma dirección (Rumipamba 341). Posible sucesión institucional.",
+   "action": "Documentar P1366/P1365"
+  },
+  {
+   "country": "ve",
+   "qid": "Q31871570",
+   "name": "Antiguo Museo Histórico Militar",
+   "finding": "Ficha sin P31 (solo coordenadas y país).",
+   "action": "Añadir P31"
+  },
+  {
+   "country": "ve",
+   "qid": "Q106205136",
+   "name": "Hacienda La Trinidad",
+   "finding": "Descripción dice «museo», pero no tiene P31.",
+   "action": "Añadir P31"
+  },
+  {
+   "country": "pe",
+   "qid": "Q107281614",
+   "name": "Planetario S.A.C",
+   "finding": "Clasificado como «negocio»; verificar si es un planetario abierto al público.",
+   "action": "Verificar"
+  },
+  {
+   "country": "ec",
+   "qid": "Q22111683",
+   "name": "Museo de Zoología QCAZ",
+   "finding": "Sin etiqueta es ni coordenadas; P31 genérico.",
+   "action": "P31 museo zoológico"
+  },
+  {
+   "country": "ve",
+   "qid": "Q112859116",
+   "name": "Museo de Ciencia y Tecnología de Mérida",
+   "finding": "P31 genérico «museo».",
+   "action": "P31 centro de ciencias (Q3499307)"
+  }
+ ]
+}

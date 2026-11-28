@@ -1,0 +1,74 @@
+{
+  "generated_at": "2026-11-27T23:23:14.110308+00:00",
+  "countries": {
+    "ec": {
+      "validated_at": "2026-11-27T23:21:10.641630+00:00",
+      "queries": {
+        "table": {
+          "status": "validated",
+          "unique_institutions": 2,
+          "without_coordinates": 1,
+          "optional_coordinates": true,
+          "retrieved_at": "2026-11-27T23:21:39.970202+00:00"
+        },
+        "map": {
+          "status": "validated",
+          "unique_institutions": 2,
+          "without_coordinates": 1,
+          "optional_coordinates": true,
+          "retrieved_at": "2026-11-27T23:21:44.632674+00:00"
+        }
+      },
+      "queries_text": {
+        "table": "#defaultView:Table\nPREFIX wd: <http://www.wikidata.org/entity/>\nPREFIX wdt: <http://www.wikidata.org/prop/direct/>\nPREFIX wikibase: <http://wikiba.se/ontology#>\nPREFIX bd: <http://www.bigdata.com/rdf#>\nSELECT DISTINCT ?item ?itemLabel ?type ?typeLabel ?root ?coord WHERE {\n  VALUES ?root { wd:Q588140 wd:Q148319 }\n  ?item wdt:P31 ?type .\n  ?type wdt:P279* ?root .\n  { ?item wdt:P17 wd:Q736 }\n  UNION { ?item wdt:P131+/wdt:P17 wd:Q736 }\n  OPTIONAL { ?item wdt:P625 ?coord }\n  SERVICE wikibase:label { bd:serviceParam wikibase:language \"es,en\". }\n}\nORDER BY ?item\n",
+        "map": "#defaultView:Map\nPREFIX wd: <http://www.wikidata.org/entity/>\nPREFIX wdt: <http://www.wikidata.org/prop/direct/>\nPREFIX wikibase: <http://wikiba.se/ontology#>\nPREFIX bd: <http://www.bigdata.com/rdf#>\nSELECT DISTINCT ?item ?itemLabel ?type ?typeLabel ?root ?coord WHERE {\n  VALUES ?root { wd:Q588140 wd:Q148319 }\n  ?item wdt:P31 ?type .\n  ?type wdt:P279* ?root .\n  { ?item wdt:P17 wd:Q736 }\n  UNION { ?item wdt:P131+/wdt:P17 wd:Q736 }\n  OPTIONAL { ?item wdt:P625 ?coord }\n  SERVICE wikibase:label { bd:serviceParam wikibase:language \"es,en\". }\n}\nORDER BY ?item\n"
+      }
+    },
+    "ve": {
+      "validated_at": "2026-11-27T23:21:44.635078+00:00",
+      "queries": {
+        "table": {
+          "status": "validated",
+          "unique_institutions": 7,
+          "without_coordinates": 3,
+          "optional_coordinates": true,
+          "retrieved_at": "2026-11-27T23:21:50.166088+00:00"
+        },
+        "map": {
+          "status": "validated",
+          "unique_institutions": 7,
+          "without_coordinates": 3,
+          "optional_coordinates": true,
+          "retrieved_at": "2026-11-27T23:21:56.091875+00:00"
+        }
+      },
+      "queries_text": {
+        "table": "#defaultView:Table\nPREFIX wd: <http://www.wikidata.org/entity/>\nPREFIX wdt: <http://www.wikidata.org/prop/direct/>\nPREFIX wikibase: <http://wikiba.se/ontology#>\nPREFIX bd: <http://www.bigdata.com/rdf#>\nSELECT DISTINCT ?item ?itemLabel ?type ?typeLabel ?root ?coord WHERE {\n  VALUES ?root { wd:Q588140 wd:Q148319 }\n  ?item wdt:P31 ?type .\n  ?type wdt:P279* ?root .\n  { ?item wdt:P17 wd:Q717 }\n  UNION { ?item wdt:P131+/wdt:P17 wd:Q717 }\n  OPTIONAL { ?item wdt:P625 ?coord }\n  SERVICE wikibase:label { bd:serviceParam wikibase:language \"es,en\". }\n}\nORDER BY ?item\n",
+        "map": "#defaultView:Map\nPREFIX wd: <http://www.wikidata.org/entity/>\nPREFIX wdt: <http://www.wikidata.org/prop/direct/>\nPREFIX wikibase: <http://wikiba.se/ontology#>\nPREFIX bd: <http://www.bigdata.com/rdf#>\nSELECT DISTINCT ?item ?itemLabel ?type ?typeLabel ?root ?coord WHERE {\n  VALUES ?root { wd:Q588140 wd:Q148319 }\n  ?item wdt:P31 ?type .\n  ?type wdt:P279* ?root .\n  { ?item wdt:P17 wd:Q717 }\n  UNION { ?item wdt:P131+/wdt:P17 wd:Q717 }\n  OPTIONAL { ?item wdt:P625 ?coord }\n  SERVICE wikibase:label { bd:serviceParam wikibase:language \"es,en\". }\n}\nORDER BY ?item\n"
+      }
+    },
+    "pe": {
+      "validated_at": "2026-11-27T23:21:56.100041+00:00",
+      "queries": {
+        "table": {
+          "status": "validated",
+          "unique_institutions": 14,
+          "without_coordinates": 3,
+          "optional_coordinates": true,
+          "retrieved_at": "2026-11-27T23:22:45.272474+00:00"
+        },
+        "map": {
+          "status": "validated",
+          "unique_institutions": 14,
+          "without_coordinates": 3,
+          "optional_coordinates": true,
+          "retrieved_at": "2026-11-27T23:23:14.105110+00:00"
+        }
+      },
+      "queries_text": {
+        "table": "#defaultView:Table\nPREFIX wd: <http://www.wikidata.org/entity/>\nPREFIX wdt: <http://www.wikidata.org/prop/direct/>\nPREFIX wikibase: <http://wikiba.se/ontology#>\nPREFIX bd: <http://www.bigdata.com/rdf#>\nSELECT DISTINCT ?item ?itemLabel ?type ?typeLabel ?root ?coord WHERE {\n  VALUES ?root { wd:Q588140 wd:Q148319 }\n  ?item wdt:P31 ?type .\n  ?type wdt:P279* ?root .\n  { ?item wdt:P17 wd:Q419 }\n  UNION { ?item wdt:P131+/wdt:P17 wd:Q419 }\n  OPTIONAL { ?item wdt:P625 ?coord }\n  SERVICE wikibase:label { bd:serviceParam wikibase:language \"es,en\". }\n}\nORDER BY ?item\n",
+        "map": "#defaultView:Map\nPREFIX wd: <http://www.wikidata.org/entity/>\nPREFIX wdt: <http://www.wikidata.org/prop/direct/>\nPREFIX wikibase: <http://wikiba.se/ontology#>\nPREFIX bd: <http://www.bigdata.com/rdf#>\nSELECT DISTINCT ?item ?itemLabel ?type ?typeLabel ?root ?coord WHERE {\n  VALUES ?root { wd:Q588140 wd:Q148319 }\n  ?item wdt:P31 ?type .\n  ?type wdt:P279* ?root .\n  { ?item wdt:P17 wd:Q419 }\n  UNION { ?item wdt:P131+/wdt:P17 wd:Q419 }\n  OPTIONAL { ?item wdt:P625 ?coord }\n  SERVICE wikibase:label { bd:serviceParam wikibase:language \"es,en\". }\n}\nORDER BY ?item\n"
+      }
+    }
+  }
+}

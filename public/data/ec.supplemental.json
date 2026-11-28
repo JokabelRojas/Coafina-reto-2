@@ -1,0 +1,1320 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-11-27T23:18:09.793068+00:00",
+  "records": [
+    {
+      "qid": "Q106460870",
+      "labels": {
+        "es": "Museo Interactivo de Ciencias e Innovación de Nayarit",
+        "en": "Museo Interactivo de Ciencias e Innovación de Nayarit"
+      },
+      "descriptions": {
+        "es": "Museo en Tepic",
+        "en": "Museum in Tepic"
+      },
+      "aliases": {
+        "es": [
+          "Museo Interactivo de Ciencias e Innovación de Nayarit"
+        ],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [
+        {
+          "latitude": 21.48161111111111,
+          "longitude": -104.8495,
+          "precision": 2.777777777777778e-05,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "value"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "value"
+        ],
+        "P571": [
+          "value"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "value"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 2379619875,
+      "modified": "2025-07-14T19:10:28Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q736",
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q96",
+          "label": "México"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q207972",
+          "label": "Tepic"
+        }
+      ],
+      "addresses": [
+        {
+          "text": "63173",
+          "language": "es"
+        }
+      ],
+      "websites": [],
+      "images": [
+        "Museo Interactivo.jpg"
+      ],
+      "inception": [
+        {
+          "time": "+2011-08-11T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 11,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      ],
+      "operators": [],
+      "subjects": [
+        {
+          "qid": "Q34104",
+          "label": "ciencia y tecnología"
+        }
+      ],
+      "country_membership": "search-unconfirmed",
+      "discovery_method": "name-search; country and identity not confirmed",
+      "entity_role": "instance-candidate"
+    },
+    {
+      "qid": "Q135418095",
+      "labels": {
+        "es": "Museo Paleontológico",
+        "en": null
+      },
+      "descriptions": {
+        "es": "museo de Coahuila",
+        "en": null
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [
+        {
+          "latitude": 25.51547,
+          "longitude": -101.3268,
+          "precision": 1e-05,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "value"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "no_statement"
+        ],
+        "P571": [
+          "value"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "value"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 2381783929,
+      "modified": "2025-07-19T17:25:19Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q736",
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q96",
+          "label": "México"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q49969480",
+          "label": "Rincón Colorado"
+        }
+      ],
+      "addresses": [
+        {
+          "text": "Km.43.5 de la Carr. Saltillo-Torreón, 25950",
+          "language": "es"
+        }
+      ],
+      "websites": [],
+      "images": [],
+      "inception": [
+        {
+          "time": "+1994-11-25T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 11,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      ],
+      "operators": [],
+      "subjects": [
+        {
+          "qid": "Q34104",
+          "label": "ciencia y tecnología"
+        }
+      ],
+      "country_membership": "search-unconfirmed",
+      "discovery_method": "name-search; country and identity not confirmed",
+      "entity_role": "instance-candidate"
+    },
+    {
+      "qid": "Q138547166",
+      "labels": {
+        "es": "Museo del Observatorio Astronómico de Córdoba",
+        "en": null
+      },
+      "descriptions": {
+        "es": "museo en Córdoba, Argentina",
+        "en": "museum in Argentina"
+      },
+      "aliases": {
+        "es": [
+          "Museo del Observatorio Astronómico de la UNC",
+          "MOA"
+        ],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "no_statement"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "no_statement"
+        ],
+        "P571": [
+          "no_statement"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "no_statement"
+        ]
+      },
+      "revision_id": 2499312823,
+      "modified": "2026-05-29T21:25:54Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q736",
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q414",
+          "label": "Argentina"
+        }
+      ],
+      "territories": [],
+      "addresses": [],
+      "websites": [],
+      "images": [],
+      "inception": [],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "search-unconfirmed",
+      "discovery_method": "name-search; country and identity not confirmed",
+      "entity_role": "instance-candidate"
+    },
+    {
+      "qid": "Q2001178",
+      "labels": {
+        "es": "Instituto Nacional de Biodiversidad",
+        "en": "National Biodiversity Institute"
+      },
+      "descriptions": {
+        "es": "instituto de biodiversidad en Costa Rica",
+        "en": "private institution in Santo Domingo, Costa Rica"
+      },
+      "aliases": {
+        "es": [
+          "INBio"
+        ],
+        "en": [
+          "Instituto Nacional de Biodiversidad",
+          "INBio"
+        ]
+      },
+      "scope_roots": [],
+      "coordinates": [],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "no_statement"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "value"
+        ],
+        "P18": [
+          "no_statement"
+        ],
+        "P571": [
+          "value"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "no_statement"
+        ]
+      },
+      "revision_id": 2532134174,
+      "modified": "2026-08-16T23:13:33Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q736",
+      "types": [
+        {
+          "qid": "Q31855",
+          "label": "instituto de investigación"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q800",
+          "label": "Costa Rica"
+        }
+      ],
+      "territories": [],
+      "addresses": [],
+      "websites": [
+        "http://www.inbio.ac.cr/",
+        "http://www.inbio.eas.ualberta.ca/en/default.html",
+        "http://www.inbio.eas.ualberta.ca/es/default.html"
+      ],
+      "images": [],
+      "inception": [
+        {
+          "time": "+1989-00-00T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 9,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      ],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "search-unconfirmed",
+      "discovery_method": "name-search; country and identity not confirmed",
+      "entity_role": "instance-candidate"
+    },
+    {
+      "qid": "Q20749380",
+      "labels": {
+        "es": "Museo Paleontológico Fray Manuel Torres",
+        "en": "Paleontology Museum Fray Manuel Torres"
+      },
+      "descriptions": {
+        "es": "museo en la provincia de Buenos Aires",
+        "en": "museum in the Buenos Aires province"
+      },
+      "aliases": {
+        "es": [
+          "Museo Paleontológico",
+          "Museo Paleontologico Fray Manuel Torres",
+          "Museo Paleontologico"
+        ],
+        "en": [
+          "Paleontology Museum"
+        ]
+      },
+      "scope_roots": [
+        "Q588140"
+      ],
+      "coordinates": [
+        {
+          "latitude": -33.6751119,
+          "longitude": -59.6617083,
+          "precision": 1e-07,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "value"
+        ],
+        "P856": [
+          "value"
+        ],
+        "P18": [
+          "no_statement"
+        ],
+        "P571": [
+          "value"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 1641897859,
+      "modified": "2022-05-18T23:05:42Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q736",
+      "types": [
+        {
+          "qid": "Q65611482",
+          "label": "museo paleontológico"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q414",
+          "label": "Argentina"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q1925048",
+          "label": "Partido de San Pedro"
+        },
+        {
+          "qid": "Q44754",
+          "label": "Provincia de Buenos Aires"
+        }
+      ],
+      "addresses": [
+        {
+          "text": "Carlos Pellegrini 145",
+          "language": "es"
+        }
+      ],
+      "websites": [
+        "https://gcfsanpedro.wordpress.com/"
+      ],
+      "images": [],
+      "inception": [
+        {
+          "time": "+2003-00-00T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 9,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      ],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "search-unconfirmed",
+      "discovery_method": "name-search; country and identity not confirmed",
+      "entity_role": "instance-candidate"
+    },
+    {
+      "qid": "Q27450178",
+      "labels": {
+        "es": "Museo Paleontológico Megaterio",
+        "en": "Paleontological Museum Megatherium"
+      },
+      "descriptions": {
+        "es": null,
+        "en": "palaeontological museum in Ecuador"
+      },
+      "aliases": {
+        "es": [
+          "Museo Paleontologico Megaterio"
+        ],
+        "en": []
+      },
+      "scope_roots": [
+        "Q588140"
+      ],
+      "coordinates": [
+        {
+          "latitude": -2.23216,
+          "longitude": -80.87804,
+          "precision": 1e-05,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "no_statement"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "no_statement"
+        ],
+        "P571": [
+          "no_statement"
+        ],
+        "P137": [
+          "value"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 2483369186,
+      "modified": "2026-04-20T09:52:55Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q736",
+      "types": [
+        {
+          "qid": "Q65611482",
+          "label": "museo paleontológico"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q736",
+          "label": "Ecuador"
+        }
+      ],
+      "territories": [],
+      "addresses": [],
+      "websites": [],
+      "images": [],
+      "inception": [],
+      "operators": [
+        {
+          "qid": "Q16644462",
+          "label": "Universidad Estatal Península de Santa Elena"
+        }
+      ],
+      "subjects": [],
+      "country_membership": "search-unconfirmed",
+      "discovery_method": "name-search; country and identity not confirmed",
+      "entity_role": "instance-candidate"
+    },
+    {
+      "qid": "Q30296386",
+      "labels": {
+        "es": null,
+        "en": "South African National Biodiversity Institute"
+      },
+      "descriptions": {
+        "es": null,
+        "en": "statutory body of South Africa"
+      },
+      "aliases": {
+        "es": [],
+        "en": [
+          "SANBI",
+          "National Botanical Institute",
+          "Botanical Research Institute",
+          "Division of Botany, Department of Agriculture",
+          "Herbarium PRE"
+        ]
+      },
+      "scope_roots": [],
+      "coordinates": [
+        {
+          "latitude": -25.737216,
+          "longitude": 28.275968,
+          "precision": 1e-06,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "value"
+        ],
+        "P18": [
+          "no_statement"
+        ],
+        "P571": [
+          "value"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 2573931875,
+      "modified": "2026-11-23T04:46:38Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q736",
+      "types": [
+        {
+          "qid": "Q31855",
+          "label": "instituto de investigación"
+        },
+        {
+          "qid": "Q699386",
+          "label": "corporación de derecho público"
+        },
+        {
+          "qid": "Q8513",
+          "label": "base de datos"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q258",
+          "label": "Sudáfrica"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q3926",
+          "label": "Pretoria"
+        }
+      ],
+      "addresses": [],
+      "websites": [
+        "http://www.sanbi.org/"
+      ],
+      "images": [],
+      "inception": [
+        {
+          "time": "+2004-01-01T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 9,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      ],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "search-unconfirmed",
+      "discovery_method": "name-search; country and identity not confirmed",
+      "entity_role": "instance-candidate"
+    },
+    {
+      "qid": "Q55369998",
+      "labels": {
+        "es": null,
+        "en": "Museo paleontologico"
+      },
+      "descriptions": {
+        "es": "museo en Italia",
+        "en": "museum in Italy"
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [
+        "Q588140"
+      ],
+      "coordinates": [
+        {
+          "latitude": 40.120003,
+          "longitude": 18.302982,
+          "precision": 1e-05,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "value"
+        ],
+        "P856": [
+          "value"
+        ],
+        "P18": [
+          "value"
+        ],
+        "P571": [
+          "no_statement"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 2203461180,
+      "modified": "2024-07-13T21:29:16Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q736",
+      "types": [
+        {
+          "qid": "Q3329412",
+          "label": "museo arqueológico"
+        },
+        {
+          "qid": "Q12104174",
+          "label": "museo etnográfico"
+        },
+        {
+          "qid": "Q1970365",
+          "label": "museo de historia natural"
+        },
+        {
+          "qid": "Q124830213",
+          "label": "museo de un ente público"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q38",
+          "label": "Italia"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q52153",
+          "label": "Maglie"
+        }
+      ],
+      "addresses": [
+        {
+          "text": "Via Vittorio Emanuele II 117, 73024 Maglie",
+          "language": "it"
+        },
+        {
+          "text": "Via Vittorio Emanuele Ii 117, 73024 Maglie",
+          "language": "it"
+        }
+      ],
+      "websites": [
+        "http://www.comune.maglie.le.it"
+      ],
+      "images": [
+        "Maglie (LE) - Museo paleontologico.JPG"
+      ],
+      "inception": [],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "search-unconfirmed",
+      "discovery_method": "name-search; country and identity not confirmed",
+      "entity_role": "instance-candidate"
+    },
+    {
+      "qid": "Q56569631",
+      "labels": {
+        "es": "Instituto Nacional de Biodiversidad",
+        "en": "National Biodiversity Institute"
+      },
+      "descriptions": {
+        "es": "institución pública de investigación en Ecuador",
+        "en": "public research institution in Ecuador"
+      },
+      "aliases": {
+        "es": [
+          "INABIO",
+          "MECN",
+          "QCNE",
+          "Museo Ecuatoriano de Ciencias Naturales",
+          "Herbario Nacional"
+        ],
+        "en": [
+          "INABIO",
+          "MECN",
+          "QCNE"
+        ]
+      },
+      "scope_roots": [],
+      "coordinates": [
+        {
+          "latitude": -0.185714,
+          "longitude": -78.485669,
+          "precision": 1e-06,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "no_statement"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "value"
+        ],
+        "P18": [
+          "no_statement"
+        ],
+        "P571": [
+          "value"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 2572773814,
+      "modified": "2026-11-20T18:18:16Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q736",
+      "types": [
+        {
+          "qid": "Q43229",
+          "label": "organización"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q736",
+          "label": "Ecuador"
+        }
+      ],
+      "territories": [],
+      "addresses": [],
+      "websites": [
+        "http://inabio.biodiversidad.gob.ec"
+      ],
+      "images": [],
+      "inception": [
+        {
+          "time": "+2014-01-01T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 9,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      ],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "search-unconfirmed",
+      "discovery_method": "name-search; country and identity not confirmed",
+      "entity_role": "instance-candidate"
+    },
+    {
+      "qid": "Q6034022",
+      "labels": {
+        "es": "Museo de Historia Natural Gustavo Orcés V.",
+        "en": "Gustavo Orcés V. Natural History Museum"
+      },
+      "descriptions": {
+        "es": null,
+        "en": "natural history museum in Quito, Ecuador"
+      },
+      "aliases": {
+        "es": [
+          "Museo de Historia Natural Gustavo Orces V."
+        ],
+        "en": [
+          "Gustavo Orces V. Natural History Museum",
+          "MEPN",
+          "Museo de Historia Natural Gustavo Orcés V."
+        ]
+      },
+      "scope_roots": [],
+      "coordinates": [
+        {
+          "latitude": -0.210394,
+          "longitude": -78.492844,
+          "precision": 1e-07,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "no_statement"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "value"
+        ],
+        "P571": [
+          "value"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 2492211494,
+      "modified": "2026-05-15T20:26:24Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q736",
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q736",
+          "label": "Ecuador"
+        }
+      ],
+      "territories": [],
+      "addresses": [],
+      "websites": [],
+      "images": [
+        "Gustavo Orcés Natural History Museum in Quito, Ecuador. 001.JPG",
+        "The Gustavo Orcés Natural History Museum is on the campus of The National Polytechnic School in Quito, Ecuador..JPG",
+        "Inside the (Gustavo Orcés Natural History Museum) on the campus of The National Polytechnic School, Quito.JPG"
+      ],
+      "inception": [
+        {
+          "time": "+2005-00-00T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 9,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      ],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "search-unconfirmed",
+      "discovery_method": "name-search; country and identity not confirmed",
+      "entity_role": "instance-candidate"
+    },
+    {
+      "qid": "Q65611482",
+      "labels": {
+        "es": "museo paleontológico",
+        "en": "paleontological museum"
+      },
+      "descriptions": {
+        "es": "museo especializado en paleontología",
+        "en": "museum specialized in paleontology"
+      },
+      "aliases": {
+        "es": [
+          "museo de paleontología"
+        ],
+        "en": [
+          "fossil museum",
+          "paleontology museum"
+        ]
+      },
+      "scope_roots": [],
+      "coordinates": [],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "no_statement"
+        ],
+        "P131": [
+          "no_statement"
+        ],
+        "P6375": [
+          "no_statement"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "no_statement"
+        ],
+        "P571": [
+          "no_statement"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "value"
+        ],
+        "P625": [
+          "no_statement"
+        ]
+      },
+      "revision_id": 2528949383,
+      "modified": "2026-08-08T22:44:11Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q736",
+      "types": [
+        {
+          "qid": "Q63982911",
+          "label": "tipo de museo"
+        }
+      ],
+      "countries": [],
+      "territories": [],
+      "addresses": [],
+      "websites": [],
+      "images": [],
+      "inception": [],
+      "operators": [],
+      "subjects": [
+        {
+          "qid": "Q7205",
+          "label": "paleontología"
+        }
+      ],
+      "country_membership": "search-unconfirmed",
+      "discovery_method": "name-search; country and identity not confirmed",
+      "entity_role": "class"
+    },
+    {
+      "qid": "Q6940985",
+      "labels": {
+        "es": "Museo Paleontológico Egidio Feruglio",
+        "en": "Museum of Paleontology Egidio Feruglio"
+      },
+      "descriptions": {
+        "es": "museo en Trelew, Chubut, Argentina",
+        "en": "museum in Trelew, Chubut, Argentina"
+      },
+      "aliases": {
+        "es": [
+          "Museo Paleontologico Egidio Feruglio",
+          "Museo Egidio Feruglio"
+        ],
+        "en": []
+      },
+      "scope_roots": [
+        "Q588140"
+      ],
+      "coordinates": [
+        {
+          "latitude": -43.2491,
+          "longitude": -65.3074,
+          "precision": 1e-06,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "value"
+        ],
+        "P856": [
+          "value"
+        ],
+        "P18": [
+          "value"
+        ],
+        "P571": [
+          "value"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 2474450360,
+      "modified": "2026-03-22T07:00:17Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q736",
+      "types": [
+        {
+          "qid": "Q65611482",
+          "label": "museo paleontológico"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q414",
+          "label": "Argentina"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q1009276",
+          "label": "Trelew"
+        }
+      ],
+      "addresses": [
+        {
+          "text": "Av. Fontana 140",
+          "language": "es"
+        }
+      ],
+      "websites": [
+        "http://www.mef.org.ar/"
+      ],
+      "images": [
+        "Museoferuglio01.jpg"
+      ],
+      "inception": [
+        {
+          "time": "+1990-00-00T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 9,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        },
+        {
+          "time": "+1999-01-01T00:00:00Z",
+          "timezone": 0,
+          "before": 0,
+          "after": 0,
+          "precision": 9,
+          "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        }
+      ],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "search-unconfirmed",
+      "discovery_method": "name-search; country and identity not confirmed",
+      "entity_role": "instance-candidate"
+    },
+    {
+      "qid": "Q84522247",
+      "labels": {
+        "es": "Museo Interactivo De Ciencias Puerto Ciencia",
+        "en": null
+      },
+      "descriptions": {
+        "es": "museo en Paraná, Entre Ríos, Argentina",
+        "en": "museum in Argentina"
+      },
+      "aliases": {
+        "es": [],
+        "en": []
+      },
+      "scope_roots": [],
+      "coordinates": [
+        {
+          "latitude": -31.74596,
+          "longitude": -60.528707,
+          "precision": 1e-06,
+          "globe": "http://www.wikidata.org/entity/Q2"
+        }
+      ],
+      "claim_states": {
+        "P31": [
+          "value"
+        ],
+        "P17": [
+          "value"
+        ],
+        "P131": [
+          "value"
+        ],
+        "P6375": [
+          "value"
+        ],
+        "P856": [
+          "no_statement"
+        ],
+        "P18": [
+          "no_statement"
+        ],
+        "P571": [
+          "no_statement"
+        ],
+        "P137": [
+          "no_statement"
+        ],
+        "P921": [
+          "no_statement"
+        ],
+        "P625": [
+          "value"
+        ]
+      },
+      "revision_id": 2499310858,
+      "modified": "2026-05-29T21:19:37Z",
+      "review_status": "unreviewed",
+      "selection_country_qid": "Q736",
+      "types": [
+        {
+          "qid": "Q33506",
+          "label": "museo"
+        }
+      ],
+      "countries": [
+        {
+          "qid": "Q414",
+          "label": "Argentina"
+        }
+      ],
+      "territories": [
+        {
+          "qid": "Q44213",
+          "label": "Paraná"
+        }
+      ],
+      "addresses": [
+        {
+          "text": "B. Racedo y Pascual Palma",
+          "language": "es"
+        }
+      ],
+      "websites": [],
+      "images": [],
+      "inception": [],
+      "operators": [],
+      "subjects": [],
+      "country_membership": "search-unconfirmed",
+      "discovery_method": "name-search; country and identity not confirmed",
+      "entity_role": "instance-candidate"
+    }
+  ],
+  "notice": "Wikidata search candidates, not part of the country's validated inventory. No automatic merging."
+}

@@ -1,0 +1,436 @@
+{
+  "head" : {
+    "vars" : [ "item", "itemLabel", "type", "typeLabel", "root", "coord" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q111733579"
+      },
+      "itemLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Planetario Nacional Peruano Japonés Mutsumi Ishitsuka"
+      },
+      "type" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q148319"
+      },
+      "typeLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "planetario"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q148319"
+      },
+      "coord" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-76.9444 -12.05514)"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q133279031"
+      },
+      "itemLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Museo Yavarí"
+      },
+      "type" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q575727"
+      },
+      "typeLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "barco museo"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q141943015"
+      },
+      "itemLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Parque de la Imaginación"
+      },
+      "type" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "typeLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo científico"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "coord" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-77.082192695 -12.068446783)"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q16609778"
+      },
+      "itemLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Museo Histórico de Ciencias Físicas"
+      },
+      "type" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "typeLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo científico"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "coord" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-77.0817 -12.0601)"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q16609830"
+      },
+      "itemLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Museo Naval del Perú"
+      },
+      "type" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q26958661"
+      },
+      "typeLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo naval"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "coord" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-77.148833333 -12.060194444)"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1684512"
+      },
+      "itemLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Museo de Historia Natural"
+      },
+      "type" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1970365"
+      },
+      "typeLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo de historia natural"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "coord" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-77.083333333 -12.058333333)"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1684512"
+      },
+      "itemLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Museo de Historia Natural"
+      },
+      "type" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1970365"
+      },
+      "typeLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo de historia natural"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "coord" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-77.037334 -12.077436)"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q20013372"
+      },
+      "itemLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "BAP América"
+      },
+      "type" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q575727"
+      },
+      "typeLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "barco museo"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "coord" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-73.239326 -3.732555)"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4834615"
+      },
+      "itemLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "BAP Abtao"
+      },
+      "type" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q575727"
+      },
+      "typeLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "barco museo"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "coord" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-77.150597 -12.059547)"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6077638"
+      },
+      "itemLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Planetario Morro Solar"
+      },
+      "type" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q148319"
+      },
+      "typeLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "planetario"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q148319"
+      },
+      "coord" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-77.033528 -12.169333)"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q65161201"
+      },
+      "itemLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Museo Paleontológico de Sacaco"
+      },
+      "type" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q65611482"
+      },
+      "typeLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo paleontológico"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "coord" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-74.732099217 -15.544486776)"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q68736714"
+      },
+      "itemLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Museo de Minerales Andres del Castillo"
+      },
+      "type" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q26958726"
+      },
+      "typeLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo geológico"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q6975186"
+      },
+      "itemLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Museo Ferroviario Nacional de Tacna"
+      },
+      "type" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q18704634"
+      },
+      "typeLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo del ferrocarril"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "coord" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-70.254478982 -18.012918183)"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q91588975"
+      },
+      "itemLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Museo Naval Casa Grau"
+      },
+      "type" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q26958661"
+      },
+      "typeLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo naval"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "coord" : {
+        "datatype" : "http://www.opengis.net/ont/geosparql#wktLiteral",
+        "type" : "literal",
+        "value" : "Point(-77.033416666 -12.047527777)"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q96748166"
+      },
+      "itemLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Museo de la Fuerza de Aviación Naval"
+      },
+      "type" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4828724"
+      },
+      "typeLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo de aviación"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      }
+    }, {
+      "item" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q96748166"
+      },
+      "itemLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Museo de la Fuerza de Aviación Naval"
+      },
+      "type" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q26958661"
+      },
+      "typeLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo naval"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      }
+    } ]
+  }
+}

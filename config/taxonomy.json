@@ -1,0 +1,125 @@
+{
+  "version": "1.0",
+  "note": "Taxonomía educativa propia de Mapa Vivo. Los identificadores CN, CS, CA, CF, PL y MD son internos: no son QID de Wikidata ni una clasificación oficial de UNESCO o Wikimedia.",
+  "branches": [
+    {
+      "id": "CN", "name": "Ciencias naturales", "color": "#16A34A", "icon": "Leaf",
+      "disciplines": [
+        {"id": "CN01", "name": "Física", "icon": "Atom"},
+        {"id": "CN02", "name": "Química", "icon": "FlaskConical"},
+        {"id": "CN03", "name": "Biología", "icon": "Microscope"},
+        {"id": "CN04", "name": "Astronomía", "icon": "Telescope"},
+        {"id": "CN05", "name": "Geografía física y ciencias de la Tierra", "icon": "Mountain"},
+        {"id": "CN06", "name": "Oceanografía", "icon": "Waves"},
+        {"id": "CN07", "name": "Paleontología e historia natural", "icon": "Bone"},
+        {"id": "CN08", "name": "Ecología y ciencias ambientales", "icon": "Sprout"}
+      ]
+    },
+    {
+      "id": "CS", "name": "Ciencias humanas y sociales", "color": "#9333EA", "icon": "Users",
+      "disciplines": [
+        {"id": "CS01", "name": "Sociología", "icon": "Handshake"},
+        {"id": "CS02", "name": "Antropología", "icon": "PersonStanding"},
+        {"id": "CS03", "name": "Economía", "icon": "Coins"},
+        {"id": "CS04", "name": "Psicología", "icon": "Brain"},
+        {"id": "CS05", "name": "Arqueología", "icon": "Shovel"},
+        {"id": "CS06", "name": "Historia", "icon": "Landmark"},
+        {"id": "CS07", "name": "Geografía humana", "icon": "Map"},
+        {"id": "CS08", "name": "Lingüística", "icon": "Languages"}
+      ]
+    },
+    {
+      "id": "CA", "name": "Ciencias aplicadas y tecnología", "color": "#2563EB", "icon": "Cpu",
+      "disciplines": [
+        {"id": "CA01", "name": "Medicina y salud", "icon": "Stethoscope"},
+        {"id": "CA02", "name": "Ingeniería", "icon": "Cog"},
+        {"id": "CA03", "name": "Informática", "icon": "Monitor"},
+        {"id": "CA04", "name": "Robótica", "icon": "Bot"},
+        {"id": "CA05", "name": "Energía e industria", "icon": "Zap"},
+        {"id": "CA06", "name": "Transporte", "icon": "TrainFront"},
+        {"id": "CA07", "name": "Ciencias agropecuarias", "icon": "Wheat"},
+        {"id": "CA08", "name": "Tecnología espacial", "icon": "Rocket"}
+      ]
+    },
+    {
+      "id": "CF", "name": "Ciencias formales", "color": "#D97706", "icon": "Calculator",
+      "disciplines": [
+        {"id": "CF01", "name": "Matemáticas", "icon": "Sigma"},
+        {"id": "CF02", "name": "Estadística", "icon": "ChartColumn"},
+        {"id": "CF03", "name": "Lógica", "icon": "Binary"},
+        {"id": "CF04", "name": "Computación teórica", "icon": "Code"}
+      ]
+    }
+  ],
+  "complementary": [
+    {"id": "PL", "name": "Planetario", "color": "#4F46E5", "icon": "Orbit", "relatedDiscipline": "CN04", "description": "Tipo institucional independiente, relacionado temáticamente con astronomía (CN04)."},
+    {"id": "MD", "name": "Multidisciplinario", "color": "#64748B", "icon": "Layers", "description": "Aborda varias ramas de manera sustantiva. No sustituye sus clasificaciones individuales."}
+  ],
+  "pending": {"id": "PEND", "name": "Clasificación pendiente", "color": "#78716C", "icon": "CircleHelp", "description": "Sin evidencia suficiente para asignar una disciplina."},
+  "wikidataClassRules": {
+    "note": "Correspondencia entre clases de Wikidata y disciplinas. La clase declarada en Wikidata es la evidencia.",
+    "rules": [
+      {"qid": "Q148319", "label": "planetario", "type": "PL", "disciplines": ["CN04"]},
+      {"qid": "Q26958712", "label": "museo astronómico", "disciplines": ["CN04"]},
+      {"qid": "Q1254933", "label": "observatorio astronómico", "disciplines": ["CN04"]},
+      {"qid": "Q65611482", "label": "museo paleontológico", "disciplines": ["CN07", "CN03", "CN05"]},
+      {"qid": "Q1970365", "label": "museo de historia natural", "disciplines": ["CN07", "CN03"]},
+      {"qid": "Q26959059", "label": "museo zoológico", "disciplines": ["CN03", "CN07"]},
+      {"qid": "Q63161001", "label": "museo entomológico", "disciplines": ["CN03"]},
+      {"qid": "Q26959050", "label": "museo botánico", "disciplines": ["CN03"]},
+      {"qid": "Q132734330", "label": "museo biológico", "disciplines": ["CN03"]},
+      {"qid": "Q181916", "label": "herbario", "disciplines": ["CN03"]},
+      {"qid": "Q167346", "label": "jardín botánico", "disciplines": ["CN03", "CN08"]},
+      {"qid": "Q43501", "label": "zoológico", "disciplines": ["CN03"]},
+      {"qid": "Q2281788", "label": "acuario público", "disciplines": ["CN03", "CN06"]},
+      {"qid": "Q473972", "label": "área protegida", "disciplines": ["CN08"]},
+      {"qid": "Q26958726", "label": "museo geológico", "disciplines": ["CN05"]},
+      {"qid": "Q4294133", "label": "museo de mineralogía", "disciplines": ["CN05"]},
+      {"qid": "Q36169996", "label": "museo vulcanológico", "disciplines": ["CN05"]},
+      {"qid": "Q58483009", "label": "museo meteorológico", "disciplines": ["CN05"]},
+      {"qid": "Q819426", "label": "museo de minería", "disciplines": ["CA05", "CN05"]},
+      {"qid": "Q64581368", "label": "museo de la energía", "disciplines": ["CA05"]},
+      {"qid": "Q3329663", "label": "museo médico", "disciplines": ["CA01"]},
+      {"qid": "Q26958703", "label": "museo anatómico", "disciplines": ["CA01", "CN03"]},
+      {"qid": "Q26959029", "label": "museo patológico", "disciplines": ["CA01"]},
+      {"qid": "Q26959023", "label": "museo farmacéutico", "disciplines": ["CA01", "CN02"]},
+      {"qid": "Q123584934", "label": "museo de odontología", "disciplines": ["CA01"]},
+      {"qid": "Q31087820", "label": "hospital museo", "disciplines": ["CA01"]},
+      {"qid": "Q2398990", "label": "museo tecnológico", "disciplines": ["CA02"]},
+      {"qid": "Q1093436", "label": "museo de informática", "disciplines": ["CA03"]},
+      {"qid": "Q52987314", "label": "museo de telecomunicaciones", "disciplines": ["CA03"]},
+      {"qid": "Q4828724", "label": "museo de aviación", "disciplines": ["CA06"]},
+      {"qid": "Q18704634", "label": "museo del ferrocarril", "disciplines": ["CA06"]},
+      {"qid": "Q2516357", "label": "museo de transporte", "disciplines": ["CA06"]},
+      {"qid": "Q787934", "label": "museo automovilístico", "disciplines": ["CA06"]},
+      {"qid": "Q26958661", "label": "museo naval", "disciplines": ["CA06", "CS06"]},
+      {"qid": "Q1863818", "label": "museo marítimo", "disciplines": ["CA06"]},
+      {"qid": "Q575727", "label": "barco museo", "disciplines": ["CA06"]},
+      {"qid": "Q26959070", "label": "museo astronáutico", "disciplines": ["CA08"]},
+      {"qid": "Q110582532", "label": "museo de matemáticas", "disciplines": ["CF01"]},
+      {"qid": "Q110582464", "label": "museo de historia de la ciencia", "disciplines": ["CS06"]},
+      {"qid": "Q3329412", "label": "museo arqueológico", "disciplines": ["CS05"]},
+      {"qid": "Q3363945", "label": "parque arqueológico", "disciplines": ["CS05"]},
+      {"qid": "Q839954", "label": "yacimiento arqueológico", "disciplines": ["CS05"]},
+      {"qid": "Q5473425", "label": "museo antropológico", "disciplines": ["CS02"]},
+      {"qid": "Q12104174", "label": "museo etnográfico", "disciplines": ["CS02"]},
+      {"qid": "Q16735822", "label": "museo de historia", "disciplines": ["CS06"]},
+      {"qid": "Q2772772", "label": "museo militar", "disciplines": ["CS06"]}
+    ]
+  },
+  "externalTypologyRules": {
+    "note": "Correspondencia con la tipología original de los directorios externos (texto normalizado, sin tildes).",
+    "rules": [
+      {"pattern": "paleontolog", "disciplines": ["CN07"]},
+      {"pattern": "historia natural", "disciplines": ["CN07"]},
+      {"pattern": "ciencias naturales|colecciones naturales", "branch": "CN"},
+      {"pattern": "entomolog", "disciplines": ["CN03"]},
+      {"pattern": "arqueolog", "disciplines": ["CS05"]},
+      {"pattern": "antropolog", "disciplines": ["CS02"]},
+      {"pattern": "etnograf|etnolog", "disciplines": ["CS02"]},
+      {"pattern": "histori", "disciplines": ["CS06"]},
+      {"pattern": "industrial", "disciplines": ["CA05"]},
+      {"pattern": "ciencia y tecnologia|museos de ciencia", "branch": null}
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"Local review proposal v2",
+  "type":"object",
+  "required":["id","qid","institution_name","property","current_value","proposed_value","source_urls","evidence","justification","status","reviewer","reviewed_at","review_history","identity_confirmed","independent_source_confirmed","source_content_checked"],
+  "properties":{
+    "id":{"type":"string","minLength":1},"qid":{"type":["string","null"],"pattern":"^Q[1-9][0-9]*$"},
+    "status":{"enum":["automatic-candidate","pending-investigation","needs-evidence","team-verified","rejected","ready-manual","edited-manual"]},
+    "source_urls":{"type":"array","items":{"type":"string","format":"uri"}},
+    "review_history":{"type":"array","items":{"type":"object","required":["reviewer","reviewed_at","justification","status","proposed_value"]}},
+    "reviewer":{"type":"string"},"reviewed_at":{"type":["string","null"]},
+    "identity_confirmed":{"type":"boolean"},"independent_source_confirmed":{"type":"boolean"},"source_content_checked":{"type":"boolean"}
+  },
+  "$comment":"Frontend runtime additionally enforces documented human decisions, evidence, valid entity values and matching reviewed value before verification. JSON Schema alone is not an approval system."
+}

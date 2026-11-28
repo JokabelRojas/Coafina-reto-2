@@ -1,0 +1,9 @@
+{
+  "scienceRoots": ["Q588140", "Q148319"],
+  "museumRoot": "Q33506",
+  "endpoint": "https://query.wikidata.org/sparql",
+  "entityEndpoint": "https://www.wikidata.org/w/api.php",
+  "userAgent": "MapaVivoHackathon/0.1 (research prototype; explicit snapshot extraction)",
+  "tileUrl": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+  "tileAttribution": "&copy; <a href=\"https://www.openstreetmap.org/copyright\">OpenStreetMap</a> contributors"
+}

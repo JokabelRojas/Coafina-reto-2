@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mapa-vivo.invalid/schemas/institution.schema.json",
+  "title": "Institution v1",
+  "type": "object",
+  "required": ["qid", "labels", "descriptions", "aliases", "types", "scope_roots", "countries", "territories", "addresses", "coordinates", "claim_states", "review_status", "revision_id"],
+  "properties": {
+    "qid": {"type":"string", "pattern":"^Q[1-9][0-9]*$"},
+    "labels": {"$ref":"#/$defs/texts"},
+    "descriptions": {"$ref":"#/$defs/texts"},
+    "aliases": {"type":"object", "required":["es","en"], "properties":{"es":{"type":"array","items":{"type":"string"}},"en":{"type":"array","items":{"type":"string"}}}},
+    "types": {"type":"array", "items":{"$ref":"#/$defs/entity"}},
+    "countries": {"type":"array", "items":{"$ref":"#/$defs/entity"}},
+    "territories": {"type":"array", "items":{"$ref":"#/$defs/entity"}},
+    "scope_roots": {"type":"array", "uniqueItems":true, "items":{"type":"string","enum":["Q588140","Q148319"]}},
+    "addresses": {"type":"array", "items":{"type":"object","required":["text","language"],"properties":{"text":{"type":"string"},"language":{"type":"string"}}}},
+    "coordinates": {"type":"array", "items":{"type":"object", "required":["latitude","longitude","precision","globe"],"properties":{"latitude":{"type":"number","minimum":-90,"maximum":90},"longitude":{"type":"number","minimum":-180,"maximum":180},"precision":{"type":["number","null"]},"globe":{"const":"http://www.wikidata.org/entity/Q2"}}}},
+    "claim_states": {"type":"object", "additionalProperties":{"type":"array","items":{"enum":["no_statement","value","somevalue","novalue","unknown"]}}},
+    "review_status": {"const":"unreviewed"},
+    "revision_id": {"type":["integer","null"]},
+    "country_membership": {"enum":["declared","territorial-query"]}
+  },
+  "$defs": {
+    "texts": {"type":"object","required":["es","en"],"properties":{"es":{"type":["string","null"]},"en":{"type":["string","null"]}}},
+    "entity": {"type":"object","required":["qid","label"],"properties":{"qid":{"type":"string","pattern":"^Q[1-9][0-9]*$"},"label":{"type":"string"}}}
+  }
+}

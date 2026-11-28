@@ -1,0 +1,18 @@
+# Candidatos para revisión, nunca clasificación científica automática.
+PREFIX wd: <http://www.wikidata.org/entity/>
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX wikibase: <http://wikiba.se/ontology#>
+PREFIX bd: <http://www.bigdata.com/rdf#>
+SELECT DISTINCT ?item ?itemLabel ?type ?typeLabel ?coord WHERE {
+  ?item wdt:P31 wd:Q33506 .
+  { ?item wdt:P17 wd:Q717 }
+  UNION { ?item wdt:P131+/wdt:P17 wd:Q717 }
+  FILTER NOT EXISTS {
+    VALUES ?root { wd:Q588140 wd:Q148319 }
+    ?item wdt:P31/wdt:P279* ?root .
+  }
+  OPTIONAL { ?item wdt:P31 ?type }
+  OPTIONAL { ?item wdt:P625 ?coord }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "es,en". }
+}
+ORDER BY ?item

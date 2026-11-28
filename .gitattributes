@@ -1,0 +1,5 @@
+* text=auto
+data/raw/** -text whitespace=cr-at-eol
+*.rq text eol=lf
+*.ts text eol=lf
+*.py text eol=lf

@@ -1,0 +1,15 @@
+#defaultView:Map
+PREFIX wd: <http://www.wikidata.org/entity/>
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX wikibase: <http://wikiba.se/ontology#>
+PREFIX bd: <http://www.bigdata.com/rdf#>
+SELECT DISTINCT ?item ?itemLabel ?type ?typeLabel ?root ?coord WHERE {
+  VALUES ?root { wd:Q588140 wd:Q148319 }
+  ?item wdt:P31 ?type .
+  ?type wdt:P279* ?root .
+  { ?item wdt:P17 wd:Q736 }
+  UNION { ?item wdt:P131+/wdt:P17 wd:Q736 }
+  OPTIONAL { ?item wdt:P625 ?coord }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "es,en". }
+}
+ORDER BY ?item

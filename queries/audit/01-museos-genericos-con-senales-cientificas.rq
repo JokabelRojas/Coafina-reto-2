@@ -1,0 +1,19 @@
+# Mapa Vivo · Auditoría 01 — Museos genéricos con señales científicas
+# Museos de Ecuador, Perú y Venezuela que NO están en la jerarquía de museo de
+# ciencias (Q588140) ni de planetario (Q148319), pero cuya etiqueta o descripción
+# sugiere una temática científica. Son candidatos a reclasificación, no hallazgos
+# confirmados: cada uno requiere una fuente independiente.
+# Ejecutada el 2026-11-28 (UTC): 21 resultados.
+SELECT DISTINCT ?item ?itemLabel ?country ?countryLabel WHERE {
+  VALUES ?country { wd:Q736 wd:Q419 wd:Q717 }
+  ?item wdt:P31/wdt:P279* wd:Q33506 ; wdt:P17 ?country .
+  FILTER NOT EXISTS { ?item wdt:P31/wdt:P279* wd:Q588140 }
+  FILTER NOT EXISTS { ?item wdt:P31/wdt:P279* wd:Q148319 }
+  OPTIONAL { ?item rdfs:label ?es FILTER(LANG(?es) = "es") }
+  OPTIONAL { ?item rdfs:label ?en FILTER(LANG(?en) = "en") }
+  OPTIONAL { ?item schema:description ?d FILTER(LANG(?d) IN ("es", "en")) }
+  FILTER(REGEX(LCASE(CONCAT(COALESCE(?es, ""), "|", COALESCE(?en, ""), "|", COALESCE(?d, ""))),
+    "cienci|scien|natural|zoolog|paleont|geolog|mineral|botan|herbar|entomolog|biolog|biodivers|astronom|planetar|observator|medicin|cerebro|tecnolog|technolog|electric|fisic|physic|quimic|chemi|petrole|ferrovi|railway"))
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "es,en". }
+}
+ORDER BY ?countryLabel ?itemLabel

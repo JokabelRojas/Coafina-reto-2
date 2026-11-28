@@ -1,0 +1,28 @@
+# Mapa Vivo · Auditoría 03 — Completitud según el marco de Beat Estermann
+# Para cada ficha del alcance oficial: país, etiqueta y descripción (es/en),
+# entidad territorial, dirección, coordenadas y tipo específico de museo.
+# "tipoEspecifico" = false cuando la única clase es museo científico (Q588140).
+SELECT ?item ?itemLabel ?countryLabel
+  (BOUND(?les) AS ?etiquetaEs) (BOUND(?len) AS ?etiquetaEn)
+  (BOUND(?des) AS ?descripcionEs) (BOUND(?den) AS ?descripcionEn)
+  (BOUND(?p131) AS ?entidadTerritorial) (BOUND(?dir) AS ?direccion)
+  (BOUND(?coord) AS ?coordenadas) (?tipos > 0 AS ?tipoEspecifico)
+WHERE {
+  {
+    SELECT ?item ?country (COUNT(DISTINCT ?t) AS ?tipos) WHERE {
+      VALUES ?country { wd:Q736 wd:Q419 wd:Q717 }
+      VALUES ?raiz { wd:Q588140 wd:Q148319 }
+      ?item wdt:P31/wdt:P279* ?raiz ; wdt:P17 ?country .
+      OPTIONAL { ?item wdt:P31 ?t FILTER(?t != wd:Q588140 && ?t != wd:Q33506) }
+    } GROUP BY ?item ?country
+  }
+  OPTIONAL { ?item rdfs:label ?les FILTER(LANG(?les) = "es") }
+  OPTIONAL { ?item rdfs:label ?len FILTER(LANG(?len) = "en") }
+  OPTIONAL { ?item schema:description ?des FILTER(LANG(?des) = "es") }
+  OPTIONAL { ?item schema:description ?den FILTER(LANG(?den) = "en") }
+  OPTIONAL { ?item wdt:P131 ?p131 }
+  OPTIONAL { ?item wdt:P6375 ?dir }
+  OPTIONAL { ?item wdt:P625 ?coord }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "es,en". }
+}
+ORDER BY ?countryLabel ?itemLabel

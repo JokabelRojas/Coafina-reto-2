@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "dataset_id": "ec-20261127T213541870635Z",
+  "country_qid": "Q736",
+  "started_at": "2026-11-27T21:35:41.871288+00:00",
+  "endpoint": "https://query.wikidata.org/sparql",
+  "status": "success",
+  "finished_at": "2026-11-27T21:36:04.544384+00:00",
+  "counts": {
+    "total": 46,
+    "scientific": 2,
+    "with_coordinates": 34,
+    "without_coordinates": 12,
+    "generic_candidates": 39
+  },
+  "requests": [
+    {
+      "name": "scientific-table",
+      "url": "https://query.wikidata.org/sparql?query=%23defaultView%3ATable%0APREFIX+wd%3A+%3Chttp%3A%2F%2Fwww.wikidata.org%2Fentity%2F%3E%0APREFIX+wdt%3A+%3Chttp%3A%2F%2Fwww.wikidata.org%2Fprop%2Fdirect%2F%3E%0APREFIX+wikibase%3A+%3Chttp%3A%2F%2Fwikiba.se%2Fontology%23%3E%0APREFIX+bd%3A+%3Chttp%3A%2F%2Fwww.bigdata.com%2Frdf%23%3E%0ASELECT+DISTINCT+%3Fitem+%3FitemLabel+%3Ftype+%3FtypeLabel+%3Froot+%3Fcoord+WHERE+%7B%0A++VALUES+%3Froot+%7B+wd%3AQ588140+wd%3AQ148319+%7D%0A++%3Fitem+wdt%3AP31+%3Ftype+.%0A++%3Ftype+wdt%3AP279%2A+%3Froot+.%0A++%7B+%3Fitem+wdt%3AP17+wd%3AQ736+%7D%0A++UNION+%7B+%3Fitem+wdt%3AP131%2B%2Fwdt%3AP17+wd%3AQ736+%7D%0A++OPTIONAL+%7B+%3Fitem+wdt%3AP625+%3Fcoord+%7D%0A++SERVICE+wikibase%3Alabel+%7B+bd%3AserviceParam+wikibase%3Alanguage+%22es%2Cen%22.+%7D%0A%7D%0AORDER+BY+%3Fitem%0A&format=json",
+      "retrieved_at": "2026-11-27T21:35:42.217555+00:00",
+      "sha256": "f9c9a915c2de6be55f2b7dab1f7ba112e2694ffd1004be8b9861af0d024432fd"
+    },
+    {
+      "name": "museum-inventory",
+      "url": "https://query.wikidata.org/sparql?query=%23+Inventario+de+investigaci%C3%B3n%3A+no+todos+estos+museos+son+cient%C3%ADficos.%0APREFIX+wd%3A+%3Chttp%3A%2F%2Fwww.wikidata.org%2Fentity%2F%3E%0APREFIX+wdt%3A+%3Chttp%3A%2F%2Fwww.wikidata.org%2Fprop%2Fdirect%2F%3E%0APREFIX+wikibase%3A+%3Chttp%3A%2F%2Fwikiba.se%2Fontology%23%3E%0APREFIX+bd%3A+%3Chttp%3A%2F%2Fwww.bigdata.com%2Frdf%23%3E%0ASELECT+DISTINCT+%3Fitem+%3FitemLabel+%3Ftype+%3FtypeLabel+%3Fcoord+WHERE+%7B%0A++%3Fitem+wdt%3AP31+%3Ftype+.%0A++%3Ftype+wdt%3AP279%2A+wd%3AQ33506+.%0A++%7B+%3Fitem+wdt%3AP17+wd%3AQ736+%7D%0A++UNION+%7B+%3Fitem+wdt%3AP131%2B%2Fwdt%3AP17+wd%3AQ736+%7D%0A++OPTIONAL+%7B+%3Fitem+wdt%3AP625+%3Fcoord+%7D%0A++SERVICE+wikibase%3Alabel+%7B+bd%3AserviceParam+wikibase%3Alanguage+%22es%2Cen%22.+%7D%0A%7D%0AORDER+BY+%3Fitem%0A&format=json",
+      "retrieved_at": "2026-11-27T21:35:43.520712+00:00",
+      "sha256": "b709f92b6b6ffed1c80a018088ccd948d5d2276e521a2c6e0fb73eccbb4b286e"
+    },
+    {
+      "name": "generic-museums",
+      "url": "https://query.wikidata.org/sparql?query=%23+Candidatos+para+revisi%C3%B3n%2C+nunca+clasificaci%C3%B3n+cient%C3%ADfica+autom%C3%A1tica.%0APREFIX+wd%3A+%3Chttp%3A%2F%2Fwww.wikidata.org%2Fentity%2F%3E%0APREFIX+wdt%3A+%3Chttp%3A%2F%2Fwww.wikidata.org%2Fprop%2Fdirect%2F%3E%0APREFIX+wikibase%3A+%3Chttp%3A%2F%2Fwikiba.se%2Fontology%23%3E%0APREFIX+bd%3A+%3Chttp%3A%2F%2Fwww.bigdata.com%2Frdf%23%3E%0ASELECT+DISTINCT+%3Fitem+%3FitemLabel+%3Ftype+%3FtypeLabel+%3Fcoord+WHERE+%7B%0A++%3Fitem+wdt%3AP31+wd%3AQ33506+.%0A++%7B+%3Fitem+wdt%3AP17+wd%3AQ736+%7D%0A++UNION+%7B+%3Fitem+wdt%3AP131%2B%2Fwdt%3AP17+wd%3AQ736+%7D%0A++FILTER+NOT+EXISTS+%7B%0A++++VALUES+%3Froot+%7B+wd%3AQ588140+wd%3AQ148319+%7D%0A++++%3Fitem+wdt%3AP31%2Fwdt%3AP279%2A+%3Froot+.%0A++%7D%0A++OPTIONAL+%7B+%3Fitem+wdt%3AP31+%3Ftype+%7D%0A++OPTIONAL+%7B+%3Fitem+wdt%3AP625+%3Fcoord+%7D%0A++SERVICE+wikibase%3Alabel+%7B+bd%3AserviceParam+wikibase%3Alanguage+%22es%2Cen%22.+%7D%0A%7D%0AORDER+BY+%3Fitem%0A&format=json",
+      "retrieved_at": "2026-11-27T21:35:44.713679+00:00",
+      "sha256": "d448b26cbfdad0198cf94e17d17a20d8414dd070978bffaa623205d12764cd95"
+    },
+    {
+      "name": "counts-by-type",
+      "url": "https://query.wikidata.org/sparql?query=PREFIX+wd%3A+%3Chttp%3A%2F%2Fwww.wikidata.org%2Fentity%2F%3E%0APREFIX+wdt%3A+%3Chttp%3A%2F%2Fwww.wikidata.org%2Fprop%2Fdirect%2F%3E%0APREFIX+wikibase%3A+%3Chttp%3A%2F%2Fwikiba.se%2Fontology%23%3E%0APREFIX+bd%3A+%3Chttp%3A%2F%2Fwww.bigdata.com%2Frdf%23%3E%0ASELECT+%3Ftype+%3FtypeLabel+%3Fcount+WHERE+%7B%0A++%7B+SELECT+%3Ftype+%28COUNT%28DISTINCT+%3Fitem%29+AS+%3Fcount%29+WHERE+%7B%0A++%23+Cohorte+cient%C3%ADfica+seleccionada+por+scientific-table.rq+para+Q736.%0A++%23+El+extractor+inserta+QID+reales%3B+no+se+consulta+todo+el+grafo+al+contar.%0A++VALUES+%3Fitem+%7B+wd%3AQ27450178+wd%3AQ47113507+%7D%0A++VALUES+%3Froot+%7B+wd%3AQ588140+wd%3AQ148319+%7D%0A++%3Fitem+wdt%3AP31+%3Ftype+.%0A++%3Ftype+wdt%3AP279%2A+%3Froot+.%0A++%7D+GROUP+BY+%3Ftype+%7D%0A++SERVICE+wikibase%3Alabel+%7B+bd%3AserviceParam+wikibase%3Alanguage+%22es%2Cen%22.+%7D%0A%7D%0AORDER+BY+DESC%28%3Fcount%29%0A&format=json",
+      "retrieved_at": "2026-11-27T21:35:46.383104+00:00",
+      "sha256": "2e23bf67135b9653e194440ca9627c55cdd757da7f322f7218cc0456361d19a0"
+    },
+    {
+      "name": "classifications",
+      "url": "https://query.wikidata.org/sparql?query=PREFIX+wd%3A+%3Chttp%3A%2F%2Fwww.wikidata.org%2Fentity%2F%3E%0APREFIX+wdt%3A+%3Chttp%3A%2F%2Fwww.wikidata.org%2Fprop%2Fdirect%2F%3E%0APREFIX+wikibase%3A+%3Chttp%3A%2F%2Fwikiba.se%2Fontology%23%3E%0APREFIX+bd%3A+%3Chttp%3A%2F%2Fwww.bigdata.com%2Frdf%23%3E%0ASELECT+DISTINCT+%3Fclass+%3FclassLabel+%3Froot+%3Fparent+WHERE+%7B%0A++VALUES+%3Froot+%7B+wd%3AQ588140+wd%3AQ148319+%7D%0A++%3Fclass+wdt%3AP279%2A+%3Froot+.%0A++OPTIONAL+%7B+%3Fclass+wdt%3AP279+%3Fparent+%7D%0A++SERVICE+wikibase%3Alabel+%7B+bd%3AserviceParam+wikibase%3Alanguage+%22es%2Cen%22.+%7D%0A%7D%0A&format=json",
+      "retrieved_at": "2026-11-27T21:36:00.787997+00:00",
+      "sha256": "26fe59174754106d0974d5b6747a026700f035bf0a55cb87075a9cc3e3f994a6"
+    },
+    {
+      "name": "institutions-000",
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q111109459%7CQ111164741%7CQ122840060%7CQ126546688%7CQ130397525%7CQ132860479%7CQ134729719%7CQ136269032%7CQ136291371%7CQ136291378%7CQ15640735%7CQ15961584%7CQ17374407%7CQ18416960%7CQ18416972%7CQ19896440%7CQ21869596%7CQ22111683%7CQ22671183%7CQ23020418%7CQ23072880%7CQ23759598%7CQ23816850%7CQ27450178%7CQ2822134%7CQ41101318%7CQ41101321%7CQ47113507%7CQ48790709%7CQ50327423%7CQ5334343%7CQ55698489%7CQ56324110%7CQ56383882%7CQ5640065%7CQ6033170%7CQ6033487%7CQ6033546%7CQ6033733%7CQ6033890&format=json&languages=es%7Cen&props=labels%7Cdescriptions%7Caliases%7Cclaims%7Cinfo",
+      "retrieved_at": "2026-11-27T21:36:01.662270+00:00",
+      "sha256": "439104132c4a7ce5d86b28fa9eeadae02a298c5ad103fc4c27c53ca17f3b49e7"
+    },
+    {
+      "name": "institutions-001",
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q6034022%7CQ62057696%7CQ6940456%7CQ87759025%7CQ87849726%7CQ97182567&format=json&languages=es%7Cen&props=labels%7Cdescriptions%7Caliases%7Cclaims%7Cinfo",
+      "retrieved_at": "2026-11-27T21:36:02.493671+00:00",
+      "sha256": "570c9c32e521cff5a3defaf4100d27db3d1dd7f65cb9deee2a777e0f22c4fb53"
+    },
+    {
+      "name": "related-000",
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q11786880%7CQ1352795%7CQ135864%7CQ16560%7CQ16644462%7CQ16970%7CQ17431399%7CQ1807204%7CQ1970365%7CQ207694%7CQ2085381%7CQ23498%7CQ272586%7CQ2900%7CQ2977%7CQ3329412%7CQ33506%7CQ379338%7CQ40357%7CQ43509%7CQ44613%7CQ478675%7CQ54886%7CQ629038%7CQ65611482%7CQ676931%7CQ736%7CQ9055813%7CQ944697%7CQ98116669%7CQ990716&format=json&languages=es%7Cen&props=labels%7Cdescriptions%7Caliases%7Cclaims%7Cinfo",
+      "retrieved_at": "2026-11-27T21:36:04.542300+00:00",
+      "sha256": "d7b19d18aa6ded77f72acb757766e80de751a636cb9f9294b98137827b121d41"
+    }
+  ]
+}

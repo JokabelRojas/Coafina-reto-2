@@ -1,0 +1,13 @@
+# Mapa Vivo · Auditoría 02 — Alcance oficial sin coordenadas
+# Museos de ciencias (y subclases) y planetarios sin P625. Siguen en la tabla,
+# pero no aparecen en el mapa. Cambia los países en VALUES.
+SELECT DISTINCT ?item ?itemLabel ?countryLabel ?territorioLabel ?direccion WHERE {
+  VALUES ?country { wd:Q736 wd:Q419 wd:Q717 }
+  VALUES ?raiz { wd:Q588140 wd:Q148319 }
+  ?item wdt:P31/wdt:P279* ?raiz ; wdt:P17 ?country .
+  FILTER NOT EXISTS { ?item wdt:P625 [] }
+  OPTIONAL { ?item wdt:P131 ?territorio }
+  OPTIONAL { ?item wdt:P6375 ?direccion }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "es,en". }
+}
+ORDER BY ?countryLabel ?itemLabel

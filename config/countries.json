@@ -1,0 +1,5 @@
+[
+  {"code":"ec","name":"Ecuador","qid":"Q736","center":[-1.6,-78.2],"zoom":6,"externalDirectory":"available-unreviewed","verifiedAudit":false},
+  {"code":"ve","name":"Venezuela","qid":"Q717","center":[7,-66],"zoom":6,"externalDirectory":"not-imported","verifiedAudit":false},
+  {"code":"pe","name":"Perú","qid":"Q419","center":[-9.2,-75],"zoom":5,"externalDirectory":"not-imported","verifiedAudit":false}
+]

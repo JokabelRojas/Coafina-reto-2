@@ -1,0 +1,1859 @@
+{
+  "head" : {
+    "vars" : [ "class", "classLabel", "root", "parent" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q141017810"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q866133"
+      },
+      "classLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "medical university museum"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q141017810"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3329663"
+      },
+      "classLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "medical university museum"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q136759901"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3499307"
+      },
+      "classLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "West Yakut Scientific Center"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2945276"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "classLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "scientific, technic and industrial culture center"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1614140"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q18704634"
+      },
+      "classLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "tramway museum"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2945276"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3152824"
+      },
+      "classLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "scientific, technic and industrial culture center"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q123584934"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3329663"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo de odontología"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q328720"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q148319"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4006"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "esfera armilar"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1093436"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2398990"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo de informática"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q110534846"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2398990"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo tipográfico"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q110534846"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q16735822"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo tipográfico"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11649671"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q18704634"
+      },
+      "classLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "railway park"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3329663"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo médico"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q26958703"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo anatómico"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q26958661"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1863818"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo naval"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q26958712"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo astronómico"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q26958661"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2772772"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo naval"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q26958726"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1970365"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo geológico"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q26959070"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo astronáutico"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q26959050"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1970365"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo botánico"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q26959059"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1970365"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo zoológico"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q26959023"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3329663"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo farmacéutico"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q26959029"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3329663"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo patológico"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q26959070"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4828724"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo astronáutico"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1590906"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5341295"
+      },
+      "classLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Haus des Waldes"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1590906"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q26944989"
+      },
+      "classLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Haus des Waldes"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1863818"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2516357"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo marítimo"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q28837381"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q55488"
+      },
+      "classLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "train station museum"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1759299"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q148319"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q148319"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "planetario mecánico"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1759299"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q148319"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1941852"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "planetario mecánico"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1759299"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q148319"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q42622779"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "planetario mecánico"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q136400108"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q18704634"
+      },
+      "classLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Fullerton Train Museum"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1954802"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2516357"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "bus museo"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q110907415"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4828724"
+      },
+      "classLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Vliegend Museum Seppe"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q121914203"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q18704634"
+      },
+      "classLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Pöstlingbergbahn Museum"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2868533"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q148319"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5275"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Astrario"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1634637"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q27827383"
+      },
+      "classLabel" : {
+        "type" : "literal",
+        "value" : "Q1634637"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q18704634"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2516357"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo del ferrocarril"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11898323"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2516357"
+      },
+      "classLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "tractor museum"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11898323"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q19890860"
+      },
+      "classLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "tractor museum"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q575727"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2516357"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "barco museo"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q575727"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q130326199"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "barco museo"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q58483009"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo meteorológico"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q119351997"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q207694"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo de horología"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q123125353"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo cartográfico"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q119351997"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2398990"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo de horología"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q119351997"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q62098611"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo de horología"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1302694"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q148319"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1759299"
+      },
+      "classLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Eidouranion"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q36169996"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q26958726"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo vulcanológico"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q110582532"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo de matemáticas"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2945276"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q41176"
+      },
+      "classLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "scientific, technic and industrial culture center"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q133305501"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2516357"
+      },
+      "classLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "bicycle museum"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q133305501"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q17000324"
+      },
+      "classLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "bicycle museum"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q28555351"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q259037"
+      },
+      "classLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "adventure mine"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q28555351"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1506469"
+      },
+      "classLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "adventure mine"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2176201"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2398990"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo de la radiodifusión"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q328720"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q148319"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q751997"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "esfera armilar"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q328720"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q148319"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1759299"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "esfera armilar"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q20057228"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q148319"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q148319"
+      },
+      "classLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "digital planetarium"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q128803101"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2516357"
+      },
+      "classLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "automotive museum"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q11649671"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q22698"
+      },
+      "classLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "railway park"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q64581368"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2398990"
+      },
+      "classLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "energy museum"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q126194536"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q63161001"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo de apicultura"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q65611482"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1970365"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo paleontológico"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q110582464"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo de historia de la ciencia"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q110582464"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q16735822"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo de historia de la ciencia"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q28837381"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q18704634"
+      },
+      "classLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "train station museum"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q63161001"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1438075"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo entomológico"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q63161001"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q26959059"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo entomológico"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4828724"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2516357"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo de aviación"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q133279031"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1863818"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Museo Yavarí"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q33506"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo científico"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q28837381"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q142093739"
+      },
+      "classLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "train station museum"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q17153811"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1954802"
+      },
+      "classLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Amsterdam museum buses"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q132734330"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1970365"
+      },
+      "classLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "biological museum"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1954802"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5638"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "bus museo"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2516357"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2398990"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo de transporte"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q787934"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q128803101"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo automovilístico"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q27827383"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2516357"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo de carruajes"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q31087820"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3329663"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "hospital museo"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2868533"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q148319"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1759299"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "Astrario"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q148319"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q148319"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q17350442"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "planetario"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q87267402"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1970365"
+      },
+      "classLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "trailside museum"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q148319"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q148319"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q114961210"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "planetario"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q20811758"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1863818"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo del faro"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q4294133"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q26958726"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo de mineralogía"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1506469"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q819426"
+      },
+      "classLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "show mine"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1506469"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q820477"
+      },
+      "classLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "show mine"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q106775899"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q5341295"
+      },
+      "classLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "forest experience center"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q106775899"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q26944989"
+      },
+      "classLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "forest experience center"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q106678683"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q819426"
+      },
+      "classLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "exhibition mine"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q106678683"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q820477"
+      },
+      "classLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "exhibition mine"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q15408570"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q148319"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q148319"
+      },
+      "classLabel" : {
+        "type" : "literal",
+        "value" : "Q15408570"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q113590231"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3499307"
+      },
+      "classLabel" : {
+        "type" : "literal",
+        "value" : "Q113590231"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2398990"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo tecnológico"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3499307"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "centro de ciencias"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q52987300"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q3329663"
+      },
+      "classLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "nursery museum"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q52987314"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2398990"
+      },
+      "classLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "telecommunications museum"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1970365"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo de historia natural"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1970365"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q16735822"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo de historia natural"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q819426"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1662089"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo de minería"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q819426"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q2398990"
+      },
+      "classLabel" : {
+        "xml:lang" : "es",
+        "type" : "literal",
+        "value" : "museo de minería"
+      }
+    }, {
+      "class" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q26944989"
+      },
+      "root" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q588140"
+      },
+      "parent" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q1970365"
+      },
+      "classLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "forestry museum"
+      }
+    } ]
+  }
+}

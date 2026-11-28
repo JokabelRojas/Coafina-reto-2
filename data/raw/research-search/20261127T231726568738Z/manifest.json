@@ -1,0 +1,177 @@
+{
+  "generated_at": "2026-11-27T23:18:09.795044+00:00",
+  "requests": [
+    {
+      "name": "search-00",
+      "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Museo+Paleontol%C3%B3gico&language=es&uselang=es&limit=5&type=item&format=json",
+      "retrieved_at": "2026-11-27T23:17:27.036486+00:00",
+      "sha256": "c2d7f29d4f73bf2811f731a94bffcce5586e438ca50721b1cd89540a7333c5f4"
+    },
+    {
+      "name": "search-01",
+      "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Museo+H%C3%A9ctor+V%C3%A1squez+Salazar&language=es&uselang=es&limit=5&type=item&format=json",
+      "retrieved_at": "2026-11-27T23:17:28.203524+00:00",
+      "sha256": "af60f5b41592e26f220c00fae392b1b4d9ec42a7251c2f5ab1e33aa76a2e3bf5"
+    },
+    {
+      "name": "search-02",
+      "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Museo+de+Ballenas&language=es&uselang=es&limit=5&type=item&format=json",
+      "retrieved_at": "2026-11-27T23:17:29.367503+00:00",
+      "sha256": "15caffc54864825a7f746e4717c30f1852135f955323b56d42f0e12d8fac7342"
+    },
+    {
+      "name": "search-03",
+      "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Museo+Paleontol%C3%B3gico+Megaterio&language=es&uselang=es&limit=5&type=item&format=json",
+      "retrieved_at": "2026-11-27T23:17:30.555157+00:00",
+      "sha256": "1c4c4864c5b116f060069f7c833847850d09d18e7733fbe6a56b96c81cd03be5"
+    },
+    {
+      "name": "search-04",
+      "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Museo+de+la+Medicina+Guillermo+Aguilar+Maldonado&language=es&uselang=es&limit=5&type=item&format=json",
+      "retrieved_at": "2026-11-27T23:17:31.738246+00:00",
+      "sha256": "d85b07b077aa9f7af0fea0a41670f8d37f42fb59eed7fb0e2eaf957e8f20cc8c"
+    },
+    {
+      "name": "search-05",
+      "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Museo+de+Historia+Natural+Gustavo+Orc%C3%A9s+V.&language=es&uselang=es&limit=5&type=item&format=json",
+      "retrieved_at": "2026-11-27T23:17:32.973822+00:00",
+      "sha256": "c0050339341d1ad2430b8d39b995f5bb5476a5f222049503bb14d9520c95c58c"
+    },
+    {
+      "name": "search-06",
+      "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Museo+del+Observatorio+Astron%C3%B3mico&language=es&uselang=es&limit=5&type=item&format=json",
+      "retrieved_at": "2026-11-27T23:17:34.167996+00:00",
+      "sha256": "4aeafa71c3d6a879150f4f4d9e525032507577a543953fb31b5fe8273f7eab7c"
+    },
+    {
+      "name": "search-07",
+      "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Instituto+Nacional+de+Biodiversidad&language=es&uselang=es&limit=5&type=item&format=json",
+      "retrieved_at": "2026-11-27T23:17:35.386658+00:00",
+      "sha256": "b08cf1b0c75441044c98af810d27e6cc050abdb01030cfd5bad08b158485367c"
+    },
+    {
+      "name": "search-08",
+      "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Museo+Interactivo+de+Ciencia+%28MIC%29&language=es&uselang=es&limit=5&type=item&format=json",
+      "retrieved_at": "2026-11-27T23:17:36.583235+00:00",
+      "sha256": "7cf30c7e289ec95d8268259bd4c7f0e90d6b9f1d4fafb819b1ea3fb795a764c9"
+    },
+    {
+      "name": "search-08-without-acronym",
+      "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Museo+Interactivo+de+Ciencia&language=es&uselang=es&limit=5&type=item&format=json",
+      "retrieved_at": "2026-11-27T23:17:37.792320+00:00",
+      "sha256": "0dec253bd7370c6b89ec0d59f26e4540d2559f5e7068b9887b1396f73703cb27"
+    },
+    {
+      "name": "search-09",
+      "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Museo+Nacional+de+la+Historia+de+la+Medicina+Eduardo+Estrella&language=es&uselang=es&limit=5&type=item&format=json",
+      "retrieved_at": "2026-11-27T23:18:03.261233+00:00",
+      "sha256": "e9475f3a7b8c84c0373c2ec2fc89cbcbee8a447519a2590fe68faa252183c51e"
+    },
+    {
+      "name": "search-10",
+      "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Centro+Cultural+-+Planetario+del+Instituto+Geogr%C3%A1fico+Militar&language=es&uselang=es&limit=5&type=item&format=json",
+      "retrieved_at": "2026-11-27T23:18:04.497996+00:00",
+      "sha256": "5586c779a3d08c4171c3d4afb66d2f4f2ded3d2de1264a2214aed97873c4f1c3"
+    },
+    {
+      "name": "search-11",
+      "url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Yaku+Parque+Museo+del+Agua&language=es&uselang=es&limit=5&type=item&format=json",
+      "retrieved_at": "2026-11-27T23:18:05.683078+00:00",
+      "sha256": "90a80446e6e9feceb28de472d0096ecba40ad4454e32cc651d1616aa182373ee"
+    },
+    {
+      "name": "entities-000",
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q106460870%7CQ135418095%7CQ138547166%7CQ2001178%7CQ20749380%7CQ27450178%7CQ30296386%7CQ55369998%7CQ56569631%7CQ6034022%7CQ65611482%7CQ6940985%7CQ84522247&format=json&languages=es%7Cen&props=labels%7Cdescriptions%7Caliases%7Cclaims%7Cinfo",
+      "retrieved_at": "2026-11-27T23:18:07.197595+00:00",
+      "sha256": "d2515e576bf61fd3ec578a97d8c1a1281739890e064fbb188d329c93ac67e615"
+    },
+    {
+      "name": "related-000",
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q1009276%7CQ12104174%7CQ124830213%7CQ16644462%7CQ1925048%7CQ1970365%7CQ207972%7CQ258%7CQ31855%7CQ3329412%7CQ33506%7CQ34104%7CQ38%7CQ3926%7CQ414%7CQ43229%7CQ44213%7CQ44754%7CQ49969480%7CQ52153%7CQ63982911%7CQ65611482%7CQ699386%7CQ7205%7CQ736%7CQ800%7CQ8513%7CQ96&format=json&languages=es%7Cen&props=labels%7Cdescriptions%7Caliases%7Cclaims%7Cinfo",
+      "retrieved_at": "2026-11-27T23:18:09.788645+00:00",
+      "sha256": "3aceb2468fe9d65f68da67b806f93e41b636a7099477ce50125ac6b10f214720"
+    }
+  ],
+  "searches": [
+    {
+      "external_id": "science-selection:EC003",
+      "query": "Museo Paleontológico",
+      "ids": [
+        "Q65611482",
+        "Q20749380",
+        "Q135418095",
+        "Q55369998",
+        "Q6940985"
+      ]
+    },
+    {
+      "external_id": "science-selection:EC037",
+      "query": "Museo Héctor Vásquez Salazar",
+      "ids": []
+    },
+    {
+      "external_id": "science-selection:EC061",
+      "query": "Museo de Ballenas",
+      "ids": []
+    },
+    {
+      "external_id": "science-selection:EC065",
+      "query": "Museo Paleontológico Megaterio",
+      "ids": [
+        "Q27450178"
+      ]
+    },
+    {
+      "external_id": "science-selection:EC070",
+      "query": "Museo de la Medicina Guillermo Aguilar Maldonado",
+      "ids": []
+    },
+    {
+      "external_id": "science-selection:EC130",
+      "query": "Museo de Historia Natural Gustavo Orcés V.",
+      "ids": [
+        "Q6034022"
+      ]
+    },
+    {
+      "external_id": "science-selection:EC139",
+      "query": "Museo del Observatorio Astronómico",
+      "ids": [
+        "Q138547166"
+      ]
+    },
+    {
+      "external_id": "science-selection:EC150",
+      "query": "Instituto Nacional de Biodiversidad",
+      "ids": [
+        "Q2001178",
+        "Q56569631",
+        "Q30296386"
+      ]
+    },
+    {
+      "external_id": "science-selection:EC151",
+      "query": "Museo Interactivo de Ciencia (MIC)",
+      "ids": [
+        "Q106460870",
+        "Q84522247"
+      ]
+    },
+    {
+      "external_id": "science-selection:EC159",
+      "query": "Museo Nacional de la Historia de la Medicina Eduardo Estrella",
+      "ids": []
+    },
+    {
+      "external_id": "science-selection:EC162",
+      "query": "Centro Cultural - Planetario del Instituto Geográfico Militar",
+      "ids": []
+    },
+    {
+      "external_id": "science-selection:EC168",
+      "query": "Yaku Parque Museo del Agua",
+      "ids": []
+    }
+  ],
+  "records": 13
+}

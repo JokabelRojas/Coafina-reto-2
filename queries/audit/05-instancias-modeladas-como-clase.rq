@@ -1,0 +1,10 @@
+# Mapa Vivo · Auditoría 05 — Instituciones modeladas como clase
+# Fichas con país declarado que usan P279 (subclase de) hacia la jerarquía de museo.
+# Una institución concreta debe usar P31; con P279 contamina las consultas P279*.
+# Ejemplo hallado: Museo Yavarí (Q133279031), P279 museo marítimo.
+SELECT DISTINCT ?item ?itemLabel ?countryLabel ?claseLabel WHERE {
+  VALUES ?country { wd:Q736 wd:Q419 wd:Q717 }
+  ?item wdt:P17 ?country ; wdt:P279 ?clase .
+  ?clase wdt:P279* wd:Q33506 .
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "es,en". }
+}

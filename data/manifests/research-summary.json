@@ -1,0 +1,46 @@
+{
+  "generated_at": "2026-11-28T00:28:58.319416+00:00",
+  "sources": [
+    {
+      "source_id": "national-2019",
+      "file": "museos_ecuador_2019.xlsx",
+      "sha256": "8d7db49a4945dc18046c9cdcb6653fb032d4c289b88fe17def4373f37a2eb4ef",
+      "records": 175,
+      "license": "unverified",
+      "kind": "directory"
+    },
+    {
+      "source_id": "rmi-ecuador",
+      "file": "Descarga Resultados.xlsx",
+      "sha256": "04e0aa9d99a08a174cf46d7850f43a1b1fcca4703365b02f86b89949b538652b",
+      "records": 148,
+      "license": "unverified",
+      "kind": "directory"
+    },
+    {
+      "source_id": "previous-comparison",
+      "file": "comparacion_museos_ecuador_RMI.xlsx",
+      "sha256": "d1c69871aa90add3cb5ad0f3d7f21feec832f7549f32fc5c3cf03b63ba91b967",
+      "records": 175,
+      "license": "unverified",
+      "kind": "derived-analysis"
+    },
+    {
+      "source_id": "science-selection",
+      "file": "museos_ciencia_planetarios_ecuador.xlsx",
+      "sha256": "af1a82768d119b2e1b5ad8debd1db19950de2f71636dc888807ca41e6d2e20d1",
+      "records": 12,
+      "license": "unverified",
+      "kind": "operational-selection"
+    }
+  ],
+  "source_records": 510,
+  "directory_records": 323,
+  "selection_records": 12,
+  "matches": 159,
+  "unmatched_records": 222,
+  "automatic_proposals": 10,
+  "verified_proposals": 0,
+  "license": "external-content-not-cleared",
+  "note": "Counts are source rows, not confirmed unique institutions. Directory and RMI share institutional provenance; matches are unconfirmed."
+}

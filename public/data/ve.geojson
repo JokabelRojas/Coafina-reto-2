@@ -1,0 +1,557 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "Q109476388:0",
+      "properties": {
+        "qid": "Q109476388",
+        "name": "Museo del Táchira",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.200137,
+          7.798156
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q112859116:0",
+      "properties": {
+        "qid": "Q112859116",
+        "name": "Museo de Ciencia y Tecnología de Mérida",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.19008333333333,
+          8.563055555555556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q116766598:0",
+      "properties": {
+        "qid": "Q116766598",
+        "name": "Museo Jacobo Borges",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.93811111111111,
+          10.514611111111112
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q137685071:0",
+      "properties": {
+        "qid": "Q137685071",
+        "name": "Q137685071",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.98755545100613,
+          10.460033929534408
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q16491682:0",
+      "properties": {
+        "qid": "Q16491682",
+        "name": "Museo Histórico Militar",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.926667,
+          10.507222
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q16494152:0",
+      "properties": {
+        "qid": "Q16494152",
+        "name": "Museo Alejandro Otero",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.92825904907835,
+          10.433648470770803
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q18417000:0",
+      "properties": {
+        "qid": "Q18417000",
+        "name": "Museo de Arte Contemporáneo Mario Abreu",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -67.610055555556,
+          10.248805555556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q1876154:0",
+      "properties": {
+        "qid": "Q1876154",
+        "name": "Museo de Ciencias de Caracas",
+        "scope_roots": [
+          "Q588140"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.89747222222222,
+          10.500027777777778
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q19368118:0",
+      "properties": {
+        "qid": "Q19368118",
+        "name": "Museo Gran Mariscal de Ayacucho",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.17615451072827,
+          10.465698676703832
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q212281:0",
+      "properties": {
+        "qid": "Q212281",
+        "name": "Galería de Arte Nacional",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.9025,
+          10.50055556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q21501387:0",
+      "properties": {
+        "qid": "Q21501387",
+        "name": "The Sephardic Museum of Caracas",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.8883,
+          10.499
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q2184071:0",
+      "properties": {
+        "qid": "Q2184071",
+        "name": "Museo de Arte Contemporáneo de Caracas",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.899623,
+          10.498527
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q24289299:0",
+      "properties": {
+        "qid": "Q24289299",
+        "name": "Casa de Las Primeras Letras",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.91388888888889,
+          10.508055555555556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q25410785:0",
+      "properties": {
+        "qid": "Q25410785",
+        "name": "Museo Alberto Arvelo Torrealba",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.21161111111111,
+          8.632888888888889
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q2630111:0",
+      "properties": {
+        "qid": "Q2630111",
+        "name": "Museo de Bellas Artes de Caracas",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.89697222222222,
+          10.500638888888888
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q26308703:0",
+      "properties": {
+        "qid": "Q26308703",
+        "name": "Museo de Arte Moderno de Caracas",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.8728497,
+          10.4805353
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q2920273:0",
+      "properties": {
+        "qid": "Q2920273",
+        "name": "Sinagoga de Coro",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.676396,
+          11.407993
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q3816296:0",
+      "properties": {
+        "qid": "Q3816296",
+        "name": "Museo Aeronáutico Cnel. (AV) \"Luis Hernán Paredes\"",
+        "scope_roots": [
+          "Q588140"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -67.59444444444445,
+          10.252638888888889
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q42978223:0",
+      "properties": {
+        "qid": "Q42978223",
+        "name": "Museo de Barquisimeto",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.31630555555556,
+          10.061722222222222
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q43008193:0",
+      "properties": {
+        "qid": "Q43008193",
+        "name": "Centro de Arte La Estancia",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.8472825,
+          10.4947963
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q43018773:0",
+      "properties": {
+        "qid": "Q43018773",
+        "name": "Museo de Arte Contemporáneo Francisco Narváez",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.847466,
+          10.957206
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q47164669:0",
+      "properties": {
+        "qid": "Q47164669",
+        "name": "Museo de Historia Natural La Salle",
+        "scope_roots": [
+          "Q588140"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.88398333333333,
+          10.512219444444444
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q5037563:0",
+      "properties": {
+        "qid": "Q5037563",
+        "name": "Ateneo de Caracas",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.8983,
+          10.5001
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q51077695:0",
+      "properties": {
+        "qid": "Q51077695",
+        "name": "Museo de Arte de Coro",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.676833333333,
+          11.408138888889
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q54387174:0",
+      "properties": {
+        "qid": "Q54387174",
+        "name": "Colección Ornitológica William Phelps",
+        "scope_roots": [
+          "Q588140"
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.87441666666666,
+          10.492694444444444
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q6033185:0",
+      "properties": {
+        "qid": "Q6033185",
+        "name": "Museo Bolivariano",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.91318664085064,
+          10.504728644535717
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q6033193:0",
+      "properties": {
+        "qid": "Q6033193",
+        "name": "Museo Carlos Cruz Díez",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.90782804645711,
+          10.500412462176358
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q6033230:0",
+      "properties": {
+        "qid": "Q6033230",
+        "name": "Museo Casa de los Celis",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.0075,
+          10.180111111111112
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q6033823:0",
+      "properties": {
+        "qid": "Q6033823",
+        "name": "Museo de Anzoátegui",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -64.68394444444445,
+          10.13375
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q6033872:0",
+      "properties": {
+        "qid": "Q6033872",
+        "name": "Museo de Arte Contemporáneo del Zulia",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.632404300009,
+          10.6767288
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q6062000:0",
+      "properties": {
+        "qid": "Q6062000",
+        "name": "Parque Arqueológico Piedra Pintada",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -67.887,
+          10.301
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q6188666:0",
+      "properties": {
+        "qid": "Q6188666",
+        "name": "Museo de Arte Moderno Jesús Soto",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.536944444444444,
+          8.1325
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q6940526:0",
+      "properties": {
+        "qid": "Q6940526",
+        "name": "Museo de Arte Acarigua-Araure",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.21481,
+          9.56214
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "Q87603947:0",
+      "properties": {
+        "qid": "Q87603947",
+        "name": "Museo de Arte Afroamericano de Caracas",
+        "scope_roots": []
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.8946898,
+          10.5138366
+        ]
+      }
+    }
+  ]
+}
